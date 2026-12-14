@@ -7,7 +7,6 @@ import heagic from './logos/heagic.svg'
 import ingic from './logos/ingic.svg'
 import loomgicDark from './logos/loomgic-dark.svg'
 import loomgic from './logos/loomgic.svg'
-import loregicDark from './logos/loregic-dark.svg'
 import loregic from './logos/loregic.svg'
 import pargic from './logos/pargic.svg'
 import verogic from './logos/verogic.svg'
@@ -18,7 +17,7 @@ const LOGOS: Record<Product, { light: string, dark?: string }> = {
   pargic:  { light: pargic },
   daygic:  { light: daygic },
   ingic:   { light: ingic },
-  loregic: { light: loregic, dark: loregicDark },
+  loregic: { light: loregic },
   loomgic: { light: loomgic, dark: loomgicDark },
   ennegic: { light: ennegic },
   heagic:  { light: heagic },
