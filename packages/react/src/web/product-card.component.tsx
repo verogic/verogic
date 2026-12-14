@@ -11,13 +11,14 @@ export interface ProductCardProps {
   href:         string
   /** Replaces the catalogue tagline. */
   description?: string
-  /** Replaces the catalogue stage. */
-  stage?:       string
+  /** Replaces the catalogue stage. `false` shows no stage. */
+  stage?:       string | false
   className?:   string
 }
 
 /**
- * The ProductCard pattern: a linked card with a brand band, the logo, the name, one sentence and the stage.
+ * The ProductCard pattern: a linked card with a brand band, the logo, the name, one sentence and the stage, unless
+ * `stage` is `false`.
  *
  * @param props - Product, link, and optional copy.
  * @returns The card link.
@@ -39,7 +40,7 @@ export function ProductCard ({ product, href, description, stage, className }: P
           <span className='font-display text-2xl font-extrabold italic text-brand-text'>{entry.name}</span>
           <span className='text-[13px] leading-normal text-muted-foreground'>{description ?? entry.tagline}</span>
         </span>
-        <Badge variant='outline' className='self-start'>{stage ?? entry.stage}</Badge>
+        {stage !== false && <Badge variant='outline' className='self-start'>{stage ?? entry.stage}</Badge>}
       </span>
     </a>
   )
