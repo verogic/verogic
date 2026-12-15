@@ -188,6 +188,62 @@ export const PinnedHeaderAndStatusBar: Story = {
   ),
 }
 
+/** Bands in strong and dark colours, so the glass shows the worst content under the bar. */
+const GLASS_BANDS = ['bg-violet-500 text-on-violet-500', 'bg-black text-white', 'bg-amber-300 text-on-amber-300', 'bg-teal-600 text-on-teal-600', 'bg-white text-black border', 'bg-pink-500 text-on-pink-500']
+
+/**
+ * A shell whose glass top bar floats over the page.
+ *
+ * @returns The shell.
+ */
+function GlassShell () {
+  return (
+    <AppShell
+      product='daygic'
+      brand='logo'
+      nav={NAV}
+      translucentTopBar
+      breadcrumb={(
+        <Breadcrumb>
+          <BreadcrumbList>
+            <BreadcrumbItem><BreadcrumbLink href='#'>Timeline</BreadcrumbLink></BreadcrumbItem>
+            <BreadcrumbSeparator />
+            <BreadcrumbItem><BreadcrumbPage>This week</BreadcrumbPage></BreadcrumbItem>
+          </BreadcrumbList>
+        </Breadcrumb>
+      )}
+      topActions={<><Button variant='ghost' size='icon' aria-label='Notifications'><Bell /></Button><Button variant='ghost' size='icon' aria-label='Help'><CircleHelp /></Button></>}
+    >
+      <PageHeader title='This week' description='Scroll: the page passes under the top bar, blurred.' />
+      {Array.from({ length: 12 }, (_, index) => (
+        <div key={index} className={`flex h-24 items-end rounded-xl p-4 font-semibold ${GLASS_BANDS[index % GLASS_BANDS.length]}`}>Block {index + 1}</div>
+      ))}
+    </AppShell>
+  )
+}
+
+/**
+ * `translucentTopBar` turns the top bar into glass that floats over the page. The shell pads the top of the page by
+ * the bar's height, so the first line starts under the bar and the rest scrolls under it. The page needs no padding of
+ * its own.
+ *
+ * ```tsx
+ * <AppShell product='daygic' brand='logo' nav={nav} breadcrumb={…} topActions={…} translucentTopBar>…</AppShell>
+ * ```
+ */
+export const TranslucentTopBar: Story = {
+  // The shell fills its window, so on the Docs page it gets its own frame.
+  parameters: { layout: 'fullscreen', docs: { story: { inline: false, iframeHeight: 640 } } },
+  render:     () => <GlassShell />,
+}
+
+/** The glass top bar in the dark scheme. */
+export const TranslucentTopBarDark: Story = {
+  parameters: { layout: 'fullscreen', docs: { story: { inline: false, iframeHeight: 640 } } },
+  globals:    { theme: 'dark' },
+  render:     () => <GlassShell />,
+}
+
 /**
  * The SplitView pattern: a list and a detail side by side under a pinned page header. Put the view as the only child
  * of an AppShellBody. Each pane scrolls on its own, and the header with its action stays in place. Drag the handle,

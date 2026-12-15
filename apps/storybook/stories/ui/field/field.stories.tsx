@@ -5,7 +5,7 @@ import { Input } from '@verogic/react'
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@verogic/react'
 import { Textarea } from '@verogic/react'
 import { NumberInput, PasswordInput, PasswordStrength, type PasswordScore } from '@verogic/react'
-import { Button, Editable, InputAddon, InputGroup, PinInput, TimeInput } from '@verogic/react'
+import { Button, Editable, InputAddon, InputGroup, PinInput, Switch, TimeInput } from '@verogic/react'
 import { useState } from 'react'
 
 const meta = {
@@ -136,6 +136,36 @@ export const InPlaceAndTime: Story = {
     <div className='grid max-w-2xl grid-cols-2 gap-4'>
       <Field label='Activity'><Editable defaultValue='Cook dinner' placeholder='Name the activity' /></Field>
       <Field label='Start time' hint='Your local time.'><TimeInput defaultValue='09:30' /></Field>
+    </div>
+  ),
+}
+
+/**
+ * `orientation='horizontal'` puts the label at the start and the control at the end of one line, for short controls.
+ * The label wraps; the control keeps its natural width, or the width its own `className` gives. The hint and the
+ * error go under both. The frame is 320 px wide, the narrowest phone.
+ *
+ * ```tsx
+ * <Field orientation='horizontal' label='Servings'><NumberInput defaultValue={2} min={1} /></Field>
+ * ```
+ */
+export const Horizontal: Story = {
+  parameters: { density: 'mob' },
+  render:     () => (
+    <div className='flex w-[320px] flex-col gap-5 border p-4'>
+      <Field orientation='horizontal' label='Servings' hint='For the whole week.'><NumberInput defaultValue={2} min={1} /></Field>
+      <Field orientation='horizontal' label='Format'>
+        <Select defaultValue='csv'>
+          <SelectTrigger><SelectValue /></SelectTrigger>
+          <SelectContent>
+            <SelectItem value='csv'>CSV</SelectItem>
+            <SelectItem value='json'>JSON Lines</SelectItem>
+          </SelectContent>
+        </Select>
+      </Field>
+      <Field orientation='horizontal' label='Remind me every morning before the first meeting' error='Pick a time before 12:00.'><TimeInput defaultValue='13:30' /></Field>
+      <Field orientation='horizontal' id='notify-failure' label='Notify on failure'><Switch id='notify-failure' defaultChecked /></Field>
+      <Field orientation='horizontal' label='Name'><Input defaultValue='Weekly plan' className='w-36' /></Field>
     </div>
   ),
 }

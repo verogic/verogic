@@ -28,6 +28,36 @@ describe('Field', () => {
     expect(screen.getByLabelText('Start URL')).toHaveAttribute('id', 'start-url')
   })
 
+  it('keeps the same wiring when the label sits beside the control', () => {
+    render(<Field orientation='horizontal' label='Servings' hint='For the whole week.' error='Use 1 or more.'><Input /></Field>)
+
+    const input = screen.getByRole('textbox', { name: 'Servings' })
+
+    expect(input).toHaveAttribute('aria-invalid', 'true')
+    expect(input).toHaveAccessibleDescription('For the whole week. Use 1 or more.')
+  })
+
+  it('puts the label and the control on one line and the hint and error under both', () => {
+    const { container } = render(<Field orientation='horizontal' label='Servings' hint='For the whole week.' error='Use 1 or more.'><Input /></Field>)
+
+    const field = container.querySelector('[data-slot=field]')
+
+    expect(field).toHaveAttribute('data-orientation', 'horizontal')
+    expect(field).toHaveClass('grid', 'items-center')
+    expect(screen.getByText('For the whole week.')).toHaveClass('col-span-full')
+    expect(screen.getByText('Use 1 or more.')).toHaveClass('col-span-full')
+  })
+
+  it('stacks the label above the control by default', () => {
+    const { container } = render(<Field label='Start URL'><Input /></Field>)
+
+    const field = container.querySelector('[data-slot=field]')
+
+    expect(field).toHaveAttribute('data-orientation', 'vertical')
+    expect(field).toHaveClass('flex-col')
+    expect(container.querySelector('[data-slot=field-control]')).toBeNull()
+  })
+
   it('leaves a control outside a field alone', () => {
     render(<Input aria-label='Search runs' />)
 

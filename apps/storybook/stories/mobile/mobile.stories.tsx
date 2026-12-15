@@ -39,6 +39,51 @@ function Phone ({ children }: { children: ReactNode }) {
 /** The tab bar. */
 export const Tabs: Story = { render: () => <div className='w-[390px]'><BottomNav items={TABS} /></div> }
 
+/**
+ * A feed that scrolls under a glass tab bar. The bar is fixed to the bottom of the screen, and the feed pads its end
+ * by the bar's height, so its last item clears the bar.
+ *
+ * ```tsx
+ * <main className='pb-[calc(4rem+env(safe-area-inset-bottom))]'>…</main>
+ * <BottomNav items={tabs} translucent className='fixed inset-x-0 bottom-0' />
+ * ```
+ *
+ * @returns The phone with the feed and the bar.
+ */
+function GlassTabs () {
+  return (
+    <Phone>
+      <div className='relative min-h-0 flex-1'>
+        <div className='flex h-full flex-col gap-3 overflow-y-auto px-4 pt-14 pb-[calc(4rem+env(safe-area-inset-bottom))]'>
+          <span className='type-display text-[32px]'>Timeline</span>
+          {HUE_CARDS.map((card) => (
+            <div key={card.title} className={`flex h-28 shrink-0 flex-col justify-end rounded-2xl p-4 ${card.className}`}>
+              <span className='text-[15px] font-semibold'>{card.title}</span>
+            </div>
+          ))}
+        </div>
+        <BottomNav items={TABS} translucent className='absolute inset-x-0 bottom-0' />
+      </div>
+    </Phone>
+  )
+}
+
+/** Cards in strong and dark colours, so the glass shows the worst content under the bar. */
+const HUE_CARDS = [
+  { title: 'Standup with the data team', className: 'bg-violet-500 text-on-violet-500' },
+  { title: 'Call with Northwind', className: 'bg-black text-white' },
+  { title: 'Lunch notes, Lisbon trip', className: 'bg-amber-300 text-on-amber-300' },
+  { title: 'Focus block', className: 'bg-teal-600 text-on-teal-600' },
+  { title: 'Review of the price list', className: 'bg-white text-black border' },
+  { title: 'Gym', className: 'bg-pink-500 text-on-pink-500' },
+]
+
+/** A glass tab bar over a scrolling feed, in the light scheme. Scroll the feed to see it under the bar. */
+export const TranslucentTabs: Story = { parameters: { layout: 'centered' }, render: () => <GlassTabs /> }
+
+/** The same glass tab bar in the dark scheme. */
+export const TranslucentTabsDark: Story = { parameters: { layout: 'centered' }, globals: { theme: 'dark' }, render: () => <GlassTabs /> }
+
 /** The recording card, in each state. */
 export const Recording: Story = {
   render: function RecordingStory () {
