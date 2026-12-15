@@ -10,6 +10,7 @@ import loomgic from './logos/loomgic.svg'
 import loregic from './logos/loregic.svg'
 import pargic from './logos/pargic.svg'
 import verogic from './logos/verogic.svg'
+import voigic from './logos/voigic.svg'
 import { PRODUCT_CATALOGUE } from './product-catalogue.content'
 
 const LOGOS: Record<Product, { light: string, dark?: string }> = {
@@ -21,6 +22,7 @@ const LOGOS: Record<Product, { light: string, dark?: string }> = {
   loomgic: { light: loomgic, dark: loomgicDark },
   ennegic: { light: ennegic },
   heagic:  { light: heagic },
+  voigic:  { light: voigic },
 }
 
 /** Props of {@link ProductLogo}. */

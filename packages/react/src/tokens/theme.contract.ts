@@ -1,5 +1,5 @@
 /** The products of the verogic family. Each one takes one hue of the family palette. */
-export const PRODUCTS = ['verogic', 'pargic', 'daygic', 'ingic', 'loregic', 'loomgic', 'ennegic', 'heagic'] as const
+export const PRODUCTS = ['verogic', 'pargic', 'daygic', 'ingic', 'loregic', 'loomgic', 'ennegic', 'heagic', 'voigic'] as const
 
 /** A product of the verogic family. */
 export type Product = typeof PRODUCTS[number]

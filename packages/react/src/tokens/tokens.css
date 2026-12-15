@@ -9,7 +9,7 @@
  *
  * Switches, all on any element (usually <html>):
  *   .dark                         dark theme
- *   data-product="pargic"         the product's accent (verogic, pargic, daygic, ingic, loregic, loomgic, ennegic, heagic)
+ *   data-product="pargic"         the product's accent (verogic, pargic, daygic, ingic, loregic, loomgic, ennegic, heagic, voigic)
  *   data-hue="pink"               any family hue; wins over data-product on the same element
  *   .d-web .d-app .d-desk .d-mob  control density for the surface
  */
@@ -800,6 +800,16 @@
   --hue-on-500: var(--color-on-sky-500);
   --hue-700: var(--color-sky-700);
   --hue-950: var(--color-sky-950);
+}
+[data-product="voigic"] {
+  --hue-100: var(--color-pink-100);
+  --hue-300: var(--color-pink-300);
+  --hue-400: var(--color-pink-400);
+  --hue-500: var(--color-pink-500);
+  --hue-on-400: var(--color-on-pink-400);
+  --hue-on-500: var(--color-on-pink-500);
+  --hue-700: var(--color-pink-700);
+  --hue-950: var(--color-pink-950);
 }
 
 [data-hue="red"] {
