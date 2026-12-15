@@ -22,8 +22,8 @@ export interface SliderProps extends ComponentProps<typeof SliderPrimitive.Root>
 const THUMB_INSET = '0.5rem'
 
 /**
- * The shadcn/ui Slider, with one thumb per value: give two values for a range. A click on the track glides the thumb
- * and the fill to that point; a drag follows the pointer at once. Give it an `aria-label` or label it with a
+ * The shadcn/ui Slider, with one thumb per value: give two values for a range. A click on the track, or within the
+ * 32 px band around it, glides the thumb and the fill to that point; a drag follows the pointer at once. Give it an `aria-label` or label it with a
  * {@link Label}. `orientation='vertical'` stands it up; give its container a height.
  *
  * @param props - `marks`, `showValue`, `formatValue` and any Radix Slider props.
@@ -51,6 +51,8 @@ export function Slider ({ className, value, defaultValue, min = 0, max = 100, ma
       onPointerUp={(event) => { setDragging(false); onPointerUp?.(event) }}
       className={cn(
         'group/slider relative flex touch-none select-none items-center data-disabled:opacity-50',
+        // A 32 px band takes the pointer, not only the 6 px track, so a click near the track moves the thumb.
+        'cursor-pointer data-disabled:cursor-default data-[orientation=horizontal]:min-h-8 data-[orientation=vertical]:min-w-8',
         'data-[orientation=horizontal]:w-full data-[orientation=vertical]:h-full data-[orientation=vertical]:min-h-32 data-[orientation=vertical]:flex-col',
         // Room for the value labels above the thumbs and the mark labels beside the track.
         showValue && 'data-[orientation=horizontal]:mt-6',
