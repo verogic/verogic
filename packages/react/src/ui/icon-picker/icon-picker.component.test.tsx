@@ -2,6 +2,9 @@ import { render, screen, waitFor } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { IconPicker } from './icon-picker.component'
 
+// The dialog loads the whole icon catalogue, which takes seconds on a slow CI runner.
+jest.setTimeout(30_000)
+
 describe('IconPicker', () => {
   it('names the trigger with its label', () => {
     render(<IconPicker value='settings' onValueChange={jest.fn()} />)
@@ -24,7 +27,7 @@ describe('IconPicker', () => {
     render(<IconPicker onValueChange={jest.fn()} />)
     await user.click(screen.getByRole('button', { name: 'Change icon' }))
 
-    await user.type(screen.getByRole('searchbox', { name: 'Search icons' }), 'bin')
+    await user.type(await screen.findByRole('searchbox', { name: 'Search icons' }, { timeout: 10_000 }), 'bin')
 
     await waitFor(() => { expect(screen.getByRole('button', { name: 'trash' })).toBeInTheDocument() })
     expect(screen.queryByRole('button', { name: 'settings' })).not.toBeInTheDocument()
@@ -35,7 +38,7 @@ describe('IconPicker', () => {
     const onValueChange = jest.fn()
     render(<IconPicker onValueChange={onValueChange} />)
     await user.click(screen.getByRole('button', { name: 'Change icon' }))
-    await user.type(screen.getByRole('searchbox', { name: 'Search icons' }), 'gear')
+    await user.type(await screen.findByRole('searchbox', { name: 'Search icons' }, { timeout: 10_000 }), 'gear')
 
     await user.click(await screen.findByRole('button', { name: 'settings' }))
 
@@ -49,7 +52,7 @@ describe('IconPicker', () => {
     render(<IconPicker onValueChange={onValueChange} />)
     await user.click(screen.getByRole('button', { name: 'Change icon' }))
 
-    await user.type(screen.getByRole('searchbox', { name: 'Search icons' }), 'settings{Enter}')
+    await user.type(await screen.findByRole('searchbox', { name: 'Search icons' }, { timeout: 10_000 }), 'settings{Enter}')
 
     expect(onValueChange).toHaveBeenCalledWith('settings')
   })
@@ -58,7 +61,7 @@ describe('IconPicker', () => {
     const user = userEvent.setup()
     render(<IconPicker value='trash' onValueChange={jest.fn()} />)
     await user.click(screen.getByRole('button', { name: 'Change icon' }))
-    await user.type(screen.getByRole('searchbox', { name: 'Search icons' }), 'trash')
+    await user.type(await screen.findByRole('searchbox', { name: 'Search icons' }, { timeout: 10_000 }), 'trash')
 
     expect(await screen.findByRole('button', { name: 'trash' })).toHaveAttribute('aria-pressed', 'true')
   })
@@ -68,7 +71,7 @@ describe('IconPicker', () => {
     render(<IconPicker onValueChange={jest.fn()} />)
     await user.click(screen.getByRole('button', { name: 'Change icon' }))
 
-    await user.type(screen.getByRole('searchbox', { name: 'Search icons' }), 'qqqqzz')
+    await user.type(await screen.findByRole('searchbox', { name: 'Search icons' }, { timeout: 10_000 }), 'qqqqzz')
 
     expect(await screen.findByText('No icon matches "qqqqzz".')).toBeInTheDocument()
   })

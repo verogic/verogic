@@ -22,6 +22,16 @@ export const SingleDay: Story = {
   },
 }
 
+/** A day log: today in the product colour, the days with records faded, and no day after today. */
+export const DayLog: Story = {
+  render: function DayLogStory () {
+    const [day, setDay] = useState<Date | undefined>(TODAY)
+    const marked = [1, 2, 4, 5].map((date) => new Date(2026, 11, date))
+
+    return <Card className='w-fit'><Calendar mode='single' selected={day} onSelect={setDay} defaultMonth={TODAY} today={TODAY} weekStartsOn={1} highlightToday markedDays={marked} disableFuture /></Card>
+  },
+}
+
 /** A range of days, over two months, in Portuguese. */
 export const Range: Story = {
   render: function RangeStory () {
