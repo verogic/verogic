@@ -1,7 +1,7 @@
 import type { Meta, StoryObj } from '@storybook/react-vite'
 import { useState, type CSSProperties, type ReactElement } from 'react'
 import type { IconTone } from '@verogic/icons'
-import { DynamicIcon, ICON_CATEGORIES, ICON_NAMES, ICONS, type IconName } from '@verogic/icons/catalogue'
+import { DynamicIcon, ICON_CATEGORIES, ICON_NAMES, ICONS, type IconName, searchIcons } from '@verogic/icons/catalogue'
 
 const meta = {
   title:      'Foundations/Icons',
@@ -29,9 +29,8 @@ function Gallery (): ReactElement {
   const [size, setSize] = useState(24)
   const [tone, setTone] = useState<IconTone>('brand')
   const [copied, setCopied] = useState('')
-  const words = query.trim().toLowerCase()
   const names: readonly IconName[] = category === ALL ? ICON_NAMES : (ICON_CATEGORIES[category] ?? [])
-  const shown = names.filter((name) => name.includes(words))
+  const shown = searchIcons(query, names)
 
   const copy = (name: IconName): void => {
     const line = `import { ${ICONS[name].displayName ?? ''} } from '@verogic/icons'`

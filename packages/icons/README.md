@@ -82,6 +82,24 @@ import { DynamicIcon, ICON_CATEGORIES, ICONS, isIconName } from '@verogic/icons/
 | `ICON_CATEGORIES` | The icon names of each category, for example `arrows` or `files`. |
 | `ICON_NAMES` | Every icon name. `IconName` is the type of one name. |
 | `isIconName` | Tells if a string is an icon name, for example a stored value. |
+| `searchIcons` | Finds icons by a search text, best match first. See [Search](#search). |
+| `iconSearchTerms` | The words and terms that find one icon. |
+| `WORD_TERMS` | The search terms of each name word, for example `trash` gives `bin`, `delete` and `remove`. |
+
+## Search
+
+`searchIcons(query)` does not need the exact icon name. Every word of the query must match a word of the
+icon name, one of its terms or its category, by the whole word, its start or a part of three letters or more.
+A word of four letters or more may have one typing error. Exact names come first, then name words, then terms.
+
+```ts
+searchIcons('bin')       // ['trash', 'trash-x', ..., 'recycle', ...]
+searchIcons('gear')      // ['cog', 'settings', ...]
+searchIcons('sertings')  // ['settings', ...]
+```
+
+To make a search find an icon by a new word, add the word to the name word's list in
+`src/icon-search/icon-terms.content.ts`.
 
 ## Add an icon
 
@@ -105,6 +123,7 @@ import { DynamicIcon, ICON_CATEGORIES, ICONS, isIconName } from '@verogic/icons/
 | `src/icon/` | `Icon`, `createIcon` and the tone colours. |
 | `src/glyphs/` | Generated: one component per icon, in `glyph-icons.component.tsx`. |
 | `src/icon-catalogue/` | `DynamicIcon` and the generated catalogue, `icon-catalogue.content.ts`. |
+| `src/icon-search/` | `searchIcons` and the hand-written search terms, `icon-terms.content.ts`. |
 
 Do not edit the generated files. Run `npm run icons` instead.
 
@@ -113,7 +132,7 @@ Do not edit the generated files. Run `npm run icons` instead.
 - Path: `src/catalogue.ts`.
 - Rule waived: only `index.ts` and `main.ts` sit at the root of `src` (`vertical-slices/file-role`).
 - Constraint: the file is the second package entry, `@verogic/icons/catalogue`. The package export map and
-  the Storybook alias name this path. It only re-exports the `icon-catalogue` slice.
+  the Storybook alias name this path. It only re-exports the `icon-catalogue` and `icon-search` slices.
 - Owner: the verogic design system. Permanent while the package has two entries.
 
 ## License
