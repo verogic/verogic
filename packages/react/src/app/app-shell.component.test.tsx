@@ -46,6 +46,16 @@ describe('AppShell', () => {
     expect(screen.getByRole('button', { name: 'daygic: expand sidebar' })).toHaveAttribute('aria-expanded', 'false')
   })
 
+  it('puts the footer entries in their own group after the main entries', () => {
+    render(<AppShell product='daygic' brand='logo' nav={nav} footerNav={[{ label: 'Settings', href: '/settings', icon: null }]}>page</AppShell>)
+    const settings = screen.getByRole('link', { name: 'Settings' })
+    const group = settings.closest('[data-slot="app-shell-footer-nav"]')
+
+    expect(group).not.toBeNull()
+    expect(group).not.toContainElement(screen.getByRole('link', { name: 'Runs' }))
+    expect(screen.getByRole('link', { name: 'Runs' }).compareDocumentPosition(settings) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy()
+  })
+
   it('puts the note last in the sidebar foot, under the collapse button', () => {
     render(<AppShell product='daygic' brand='logo' nav={nav} sidebarNote='version 0.6.4'>page</AppShell>)
     const note = screen.getByText('version 0.6.4').closest('[data-slot="sidebar-note"]')
