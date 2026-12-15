@@ -119,14 +119,14 @@ export function MobileMenu ({ links, actions, label = 'Main', className, separat
             )}
           >
             <div className='pointer-events-auto absolute inset-y-0 end-0 flex w-[min(340px,86vw)] flex-col gap-1 overflow-y-auto overscroll-contain border-s bg-popover px-5 pt-14 pb-8 text-popover-foreground shadow-[0_0_1px_rgb(20_18_26/0.4),-12px_16px_36px_rgb(20_18_26/0.4)] dark:shadow-[0_0_1px_rgb(255_255_255/0.45),-12px_16px_36px_rgb(0_0_0/0.7)]'>
-              <nav aria-label={label} className={cn('flex flex-col', separators ? 'divide-y divide-border' : 'gap-0.5')}>
+              <nav aria-label={label} className={cn('flex flex-col', separators ? 'divide-y divide-border' : 'gap-px')}>
                 {links.map((link, index) => (
                   <a
                     key={link.href}
                     href={link.href}
                     onClick={() => changeOpen(false)}
                     style={{ animationDelay: `${120 + index * 45}ms` }}
-                    className='animate-menu-item-in rounded-md px-2 py-2.5 text-base font-medium text-foreground no-underline outline-none transition-colors duration-150 hover:bg-accent focus-visible:ring-2 focus-visible:ring-ring motion-reduce:animate-fade-in'
+                    className='animate-menu-item-in rounded-md px-2 py-[7.5px] text-base font-medium text-foreground no-underline outline-none transition-colors duration-150 hover:bg-accent focus-visible:ring-2 focus-visible:ring-ring motion-reduce:animate-fade-in'
                   >
                     {link.label}
                   </a>
