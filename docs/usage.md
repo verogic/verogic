@@ -1,6 +1,6 @@
 # Use the verogic components in a product
 
-This guide sets up a product (pargic, daygic, ingic, loregic, loomgic, ennegic, heagic or the website) to use the verogic design
+This guide sets up a product (pargic, daygic, ingic, loregic, loomgic, ennegic, heagic, voigic or the website) to use the verogic design
 system. The last part replaces Chakra UI in an app that uses it today, such as the pargic Studio and portal.
 
 The package is `@verogic/react`, public on the npm registry. It needs no token or registry setting.

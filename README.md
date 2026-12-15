@@ -49,7 +49,7 @@ Every switch is an attribute or a class, on `<html>` for a whole app or on any e
 
 | Switch | Values | Effect |
 |---|---|---|
-| `data-product` | `verogic`, `pargic`, `daygic`, `ingic`, `loregic`, `loomgic`, `ennegic`, `heagic` | The product accent: `--brand`, `--primary`, `--ring`, `--brand-text`, `--brand-soft` |
+| `data-product` | `verogic`, `pargic`, `daygic`, `ingic`, `loregic`, `loomgic`, `ennegic`, `heagic`, `voigic` | The product accent: `--brand`, `--primary`, `--ring`, `--brand-text`, `--brand-soft` |
 | `data-hue` | the 12 family hues | An accent for a product with no name yet. It wins over `data-product` on the same element |
 | `.dark` | present or not | The dark theme |
 | `.d-web`, `.d-app`, `.d-desk`, `.d-mob` | one per surface | Control height 44, 36, 28 or 48 px, read by every component recipe |
