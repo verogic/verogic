@@ -143,9 +143,10 @@ under both. The ARIA wiring is the same in both orientations.
 ### Glass bars
 
 `BottomNav` takes `translucent`, and `AppShell` takes `translucentTopBar`. The bar becomes glass: the background
-token at 88 %, blurred and saturated behind. Where the browser has no `backdrop-filter`, the bar is solid. At 88 %
-the muted and brand labels of every product keep WCAG AA contrast over any content, in light and dark. Set
-`--glass-bar-opacity` on the bar or a parent to change the opacity. At 80 % the labels pass only over mid-tone content.
+token at 70 %, blurred by 10 px and saturated behind, like the iOS bars. Where the browser has no `backdrop-filter`,
+the bar is solid. At 70 % the muted and brand labels keep WCAG AA contrast over mid-tone content. Set
+`--glass-bar-opacity` and `--glass-bar-blur` on the bar or a parent to change them. At 88 % the labels keep AA over any
+content, in light and dark.
 
 The content must scroll under the bar:
 

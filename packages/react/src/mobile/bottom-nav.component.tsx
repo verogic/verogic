@@ -15,8 +15,8 @@ export interface BottomNavProps {
   /** Three to five tabs. */
   items:        readonly BottomNavItem[]
   /**
-   * Glass instead of the solid background: the background token at 88 % (`--glass-bar-opacity`), blurred behind,
-   * and solid where the browser has no backdrop-filter. Default false. For content to scroll under the bar, fix it
+   * Glass instead of the solid background: the background token at 70 % (`--glass-bar-opacity`), blurred by
+   * 10 px (`--glass-bar-blur`) behind, and solid where the browser has no backdrop-filter. Default false. For content to scroll under the bar, fix it
    * to the bottom (`className='fixed inset-x-0 bottom-0'`) and pad the end of the scrolling content by the bar's
    * height, `pb-[calc(4rem+env(safe-area-inset-bottom))]`.
    */
