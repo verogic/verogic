@@ -29,3 +29,31 @@ export interface IconComponent {
   /** The component name, for example `ArrowRightIcon`. */
   displayName?: string
 }
+
+/**
+ * Finds icons by name at run time. The `@verogic/icons/catalogue` entry and the `@verogic/icons/loader` entry
+ * both have this shape, so an app can choose one entry and keep the same code.
+ */
+export interface IconLibrary {
+  /**
+   * Tells if a string is the name of an icon.
+   *
+   * @param name - The string to check.
+   * @returns `true` when the library has an icon with this name.
+   */
+  isIconName: (name: string) => boolean
+  /**
+   * Gives an icon that is ready to draw now.
+   *
+   * @param name - The icon name.
+   * @returns The icon component, or `undefined` when the icon is not loaded or no icon has this name.
+   */
+  loadedIcon: (name: string) => IconComponent | undefined
+  /**
+   * Loads an icon.
+   *
+   * @param name - The icon name.
+   * @returns The icon component, or `undefined` when no icon has this name.
+   */
+  loadIcon:   (name: string) => Promise<IconComponent | undefined>
+}
