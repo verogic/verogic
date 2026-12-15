@@ -90,7 +90,7 @@ export const MobileMenu: Story = {
   globals:    { viewport: { value: 'mobile2', isRotated: false } },
   render:     () => (
     <div className='text-base'>
-      <SiteHeader nav={NAV} actions={ACTIONS} />
+      <SiteHeader nav={NAV} actions={ACTIONS} menuSeparators />
       <Hero
         eyebrow='Human focused automations'
         title='Automation people can read, check and trust.'

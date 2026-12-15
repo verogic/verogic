@@ -29,22 +29,24 @@ export interface SiteNavEntry {
 /** Props of {@link SiteHeader}. */
 export interface SiteHeaderProps {
   /** The main navigation. */
-  nav:        readonly SiteNavEntry[]
+  nav:             readonly SiteNavEntry[]
   /** The actions at the end, such as Sign in and Talk to us. */
-  actions?:   ReactNode
+  actions?:        ReactNode
   /** The brand at the start. Default the verogic symbol and name, linking home. */
-  brand?:     ReactNode
-  className?: string
+  brand?:          ReactNode
+  className?:      string
+  /** Draw a thin line between the links of the mobile menu. Default false. */
+  menuSeparators?: boolean
 }
 
 /**
  * The SiteHeader pattern: a sticky, blurred bar with the brand, the main navigation and the actions. Below
  * 768 px the navigation moves into the animated {@link MobileMenu}.
  *
- * @param props - Navigation, actions and brand.
+ * @param props - Navigation, actions, brand and the mobile menu's separators option.
  * @returns The header.
  */
-export function SiteHeader ({ nav, actions, brand, className }: SiteHeaderProps) {
+export function SiteHeader ({ nav, actions, brand, className, menuSeparators }: SiteHeaderProps) {
   const home = brand ?? (
     <a href='/' className='flex items-center gap-2 no-underline' aria-label='verogic home'>
       <ProductLogo product='verogic' alt='' className='size-7' />
@@ -88,6 +90,7 @@ export function SiteHeader ({ nav, actions, brand, className }: SiteHeaderProps)
           className='ms-auto md:hidden'
           links={nav.flatMap((entry) => entry.links ?? [{ label: entry.label, href: entry.href ?? '#' }])}
           actions={actions}
+          separators={menuSeparators}
         />
       </div>
     </header>
