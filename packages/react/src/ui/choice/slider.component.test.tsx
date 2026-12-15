@@ -18,4 +18,10 @@ describe('Slider', () => {
     expect(screen.getByText('Mid')).toBeInTheDocument()
     expect(screen.getByText('Max')).toBeInTheDocument()
   })
+
+  it('takes the pointer in a 32 px band around the track, not only on the track', () => {
+    const { container } = render(<Slider aria-label='Volume' defaultValue={[40]} />)
+
+    expect(container.querySelector('[data-slot="slider"]')).toHaveClass('data-[orientation=horizontal]:min-h-8', 'cursor-pointer')
+  })
 })
