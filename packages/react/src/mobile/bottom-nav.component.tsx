@@ -13,23 +13,31 @@ export interface BottomNavItem {
 /** Props of {@link BottomNav}. */
 export interface BottomNavProps {
   /** Three to five tabs. */
-  items:      readonly BottomNavItem[]
-  className?: string
+  items:        readonly BottomNavItem[]
+  /**
+   * Glass instead of the solid background: the background token at 88 % (`--glass-bar-opacity`), blurred behind,
+   * and solid where the browser has no backdrop-filter. Default false. For content to scroll under the bar, fix it
+   * to the bottom (`className='fixed inset-x-0 bottom-0'`) and pad the end of the scrolling content by the bar's
+   * height, `pb-[calc(4rem+env(safe-area-inset-bottom))]`.
+   */
+  translucent?: boolean
+  className?:   string
 }
 
 /**
  * The BottomNav pattern of a mobile app: a tab bar with 48 px targets, above the home indicator safe area.
- * The current tab takes the brand text colour.
+ * The current tab takes the brand text colour. With `translucent`, the content shows blurred through the bar.
  *
- * @param props - The tabs.
+ * @param props - The tabs, the glass switch and extra classes.
  * @returns The tab bar.
  */
-export function BottomNav ({ items, className }: BottomNavProps) {
+export function BottomNav ({ items, translucent = false, className }: BottomNavProps) {
   return (
     <nav
       data-slot='bottom-nav'
       aria-label='Tabs'
-      className={cn('grid shrink-0 border-t bg-background px-2 pt-1.5 pb-[max(env(safe-area-inset-bottom),8px)]', className)}
+      data-translucent={translucent || undefined}
+      className={cn('grid shrink-0 border-t px-2 pt-1.5 pb-[max(env(safe-area-inset-bottom),8px)]', translucent ? 'glass-bar' : 'bg-background', className)}
       style={{ gridTemplateColumns: `repeat(${items.length}, minmax(0, 1fr))` }}
     >
       {items.map((item) => (

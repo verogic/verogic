@@ -98,4 +98,30 @@ describe('AppShell', () => {
 
     expect(screen.getByText('Morning briefing')).toHaveClass('[&>*]:shrink-0')
   })
+
+  it('keeps the top bar solid and in the flow by default', () => {
+    const { container } = render(<AppShell product='daygic' nav={nav} topActions={<button type='button'>Help</button>}>page</AppShell>)
+    const bar = container.querySelector('[data-slot=app-top-bar]')
+
+    expect(bar).not.toHaveClass('glass-bar')
+    expect(bar).not.toHaveClass('absolute')
+    expect(bar).not.toHaveAttribute('data-translucent')
+  })
+
+  it('floats a glass top bar over the page and pads the page by its height', () => {
+    const { container } = render(<AppShell product='daygic' nav={nav} topActions={<button type='button'>Help</button>} translucentTopBar>page</AppShell>)
+    const bar = container.querySelector('[data-slot=app-top-bar]')
+    const column = bar?.parentElement
+
+    expect(bar).toHaveClass('glass-bar', 'absolute', 'top-0')
+    expect(bar).toHaveAttribute('data-translucent', 'true')
+    expect(column).toHaveClass('[--app-top-bar-height:3.5rem]', '[&>[data-slot=app-shell-page]]:pt-[calc(var(--app-top-bar-height)+1.5rem)]')
+    expect(column).not.toHaveClass('md:[--app-top-bar-height:0px]')
+  })
+
+  it('drops the top padding on wide screens when the glass top bar shows only on small ones', () => {
+    const { container } = render(<AppShell product='daygic' nav={nav} translucentTopBar>page</AppShell>)
+
+    expect(container.querySelector('[data-slot=app-top-bar]')?.parentElement).toHaveClass('md:[--app-top-bar-height:0px]')
+  })
 })

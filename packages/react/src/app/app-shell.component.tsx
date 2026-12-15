@@ -54,6 +54,17 @@ const pageClassName = [
   'has-[>[data-slot=app-shell-body]]:gap-0 has-[>[data-slot=app-shell-body]]:overflow-hidden has-[>[data-slot=app-shell-body]]:p-0',
 ].join(' ')
 
+/**
+ * The content column under a translucent top bar: `--app-top-bar-height` is the bar's height, or 0 where the bar is
+ * hidden. The page adds it to its top padding and scroll padding, so its first line and anchor targets start under
+ * the bar. A page with an {@link AppShellBody} has no padding, so it starts under the bar and the body scrolls there.
+ */
+const translucentColumnClassName = [
+  '[--app-top-bar-height:3.5rem]',
+  '[&>[data-slot=app-shell-page]]:pt-[calc(var(--app-top-bar-height)+1.5rem)] [&>[data-slot=app-shell-page]]:scroll-pt-(--app-top-bar-height)',
+  '[&>[data-slot=app-shell-page]]:has-[>[data-slot=app-shell-body]]:pt-(--app-top-bar-height)',
+].join(' ')
+
 /** Props of {@link AppShellHeader} and {@link AppShellBody}. */
 export interface AppShellPartProps {
   children:   ReactNode
@@ -131,6 +142,13 @@ export interface AppShellProps {
   statusBar?:          ReactNode
   /** The commands of the palette, opened with ⌘K or Ctrl+K. Without commands, the search button and shortcut are hidden. */
   commands?:           readonly AppCommand[]
+  /**
+   * Glass for the top bar: the background token at 88 % (`--glass-bar-opacity`), blurred behind, and solid where the
+   * browser has no backdrop-filter. Default false. The bar then floats over the page, and the page scrolls under it:
+   * the shell adds the bar's height to the page's top padding, so the page needs no padding of its own. With an
+   * {@link AppShellBody}, the header and body start under the bar instead, because the body scrolls on its own.
+   */
+  translucentTopBar?:  boolean
   /** The placeholder of the palette's search field. Default: "Type a command or search…". */
   commandPlaceholder?: string
   /** The text the palette shows when no command matches. Default: "No results.". */
@@ -146,15 +164,16 @@ export interface AppShellProps {
  * card and the user, beside a top bar and the page. The sidebar collapses to its icons; on a phone it opens in a
  * sheet from the top bar. ⌘K or Ctrl+K opens the command palette; the search shows the one for the user's system.
  *
- * @param props - Product, navigation, user, top bar, commands with their palette texts, and the page.
+ * @param props - Product, navigation, user, top bar and its glass switch, commands with their palette texts, and the page.
  * @returns The shell.
  */
-export function AppShell ({ product, brand = 'switcher', workspace, onProductChange, nav, secondaryNav, sidebarFooter, sidebarNote, user, breadcrumb, topActions, statusBar, commands, commandPlaceholder = 'Type a command or search…', commandEmpty = 'No results.', children, className }: AppShellProps) {
+export function AppShell ({ product, brand = 'switcher', workspace, onProductChange, nav, secondaryNav, sidebarFooter, sidebarNote, user, breadcrumb, topActions, statusBar, translucentTopBar = false, commands, commandPlaceholder = 'Type a command or search…', commandEmpty = 'No results.', children, className }: AppShellProps) {
   const [paletteOpen, setPaletteOpen] = useState(false)
   const openPalette = useCallback(() => setPaletteOpen(true), [])
   useCommandShortcut(openPalette, Boolean(commands?.length))
   const shortcut = useCommandShortcutLabel()
   const groups = [...new Set(commands?.map((command) => command.group))]
+  const topBarHiddenOnMd = !breadcrumb && !topActions
   const link = (item: AppNavItem) => (
     <SidebarItem key={item.href} asChild title={item.label} icon={item.icon} badge={item.count} active={item.current}>
       <a href={item.href}>{item.label}</a>
@@ -196,8 +215,12 @@ export function AppShell ({ product, brand = 'switcher', workspace, onProductCha
       <Sidebar variant='nav' label='Workspace' className='h-dvh max-md:hidden'>
         {sidebarBody}
       </Sidebar>
-      <div className='relative flex min-h-0 min-w-0 flex-1 flex-col'>
-        <div data-slot='app-top-bar' className={cn('flex h-14 shrink-0 flex-wrap items-center gap-3 border-b px-6', !breadcrumb && !topActions && 'md:hidden')}>
+      <div className={cn('relative flex min-h-0 min-w-0 flex-1 flex-col', translucentTopBar && translucentColumnClassName, translucentTopBar && topBarHiddenOnMd && 'md:[--app-top-bar-height:0px]')}>
+        <div
+          data-slot='app-top-bar'
+          data-translucent={translucentTopBar || undefined}
+          className={cn('flex h-14 shrink-0 flex-wrap items-center gap-3 border-b px-6', translucentTopBar && 'glass-bar absolute inset-x-0 top-0 z-10', topBarHiddenOnMd && 'md:hidden')}
+        >
           <SidebarSheet label='Workspace' className='-ms-2 md:hidden'>
             <Sidebar variant='nav' label='Workspace' collapsed={false} className='w-full'>{sidebarBody}</Sidebar>
           </SidebarSheet>

@@ -126,6 +126,39 @@ Browse every component, its props and full example screens in the Storybook at
 <https://verogic.github.io/verogic/>, or run it locally with `smith dev -p storybook` in
 the verogic repo. Each story has the code that renders it.
 
+### Fields with the label beside the control
+
+`Field` puts the label above the control. For a short control (a number input, a select, a time input, a switch),
+`orientation='horizontal'` puts the label at the start and the control at the end of one line. The label wraps;
+the control keeps its natural width. Give a text input a width with its own `className`. The hint and the error go
+under both. The ARIA wiring is the same in both orientations.
+
+```tsx
+<Field orientation='horizontal' label='Servings' hint='For the whole week.'>
+  <NumberInput defaultValue={2} min={1} />
+</Field>
+<Field orientation='horizontal' label='Name'><Input className='w-36' /></Field>
+```
+
+### Glass bars
+
+`BottomNav` takes `translucent`, and `AppShell` takes `translucentTopBar`. The bar becomes glass: the background
+token at 88 %, blurred and saturated behind. Where the browser has no `backdrop-filter`, the bar is solid. At 88 %
+the muted and brand labels of every product keep WCAG AA contrast over any content, in light and dark. Set
+`--glass-bar-opacity` on the bar or a parent to change the opacity. At 80 % the labels pass only over mid-tone content.
+
+The content must scroll under the bar:
+
+- `AppShell` does it for you. It floats the bar over the page and adds the bar's height (56 px) to the page's top
+  padding. The page needs no padding of its own. With `AppShellBody`, the header and body start under the bar.
+- `BottomNav` does not position itself. Fix it to the bottom, and pad the end of the scrolling content by its height
+  and the safe area:
+
+```tsx
+<main className='pb-[calc(4rem+env(safe-area-inset-bottom))]'>…</main>
+<BottomNav items={tabs} translucent className='fixed inset-x-0 bottom-0' />
+```
+
 ## 5. Replace Chakra UI
 
 pargic Studio uses Chakra UI v3 in about 375 files, with its own theme in `src/shared/pargic-theme`. Replace it
