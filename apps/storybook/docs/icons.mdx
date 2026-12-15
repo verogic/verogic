@@ -34,6 +34,11 @@ bleached tint (`--brand-soft`). Set `--icon-primary` and `--icon-secondary` on a
 `@verogic/icons/catalogue` exports `ICONS`, `ICON_CATEGORIES` and `DynamicIcon`, for an icon picker such as the
 pargic project icon. It loads every icon, so import it only where a picker needs it.
 
+`searchIcons(query)` finds icons without the exact name: it matches name words, their search terms and the
+category, accepts one typing error, and ranks the best match first. "bin" finds `trash`, "gear" finds
+`settings`. `IconPicker` in `@verogic/react` is the ready-made picker: a click opens a dialog with the search
+field focused.
+
 ## Add an icon
 
 Read `packages/icons/STYLE.md`, draw the SVG in `svg/<category>/<name>.svg`, then run `npm run icons -w

@@ -5,7 +5,8 @@
       "vite/client",
       "jest",
       "@testing-library/jest-dom"
-    ]
+    ],
+    "allowImportingTsExtensions": true
   },
   "include": [
     "src",
