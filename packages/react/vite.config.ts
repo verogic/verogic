@@ -7,7 +7,7 @@ import packageJson from './package.json' with { type: 'json' }
 const external = [...Object.keys(packageJson.dependencies), ...Object.keys(packageJson.peerDependencies)]
 
 /**
- * Library build: ES modules for the components. The compiled stylesheet is a separate Tailwind CLI step
+ * Library build: ES modules for the components, one file per source module. The compiled stylesheet is a separate Tailwind CLI step
  * (`build:css`). Storybook reuses this config, so it keeps the React and Tailwind plugins.
  */
 export default defineConfig(({ command }) => {
@@ -26,6 +26,9 @@ export default defineConfig(({ command }) => {
       sourcemap:     true,
       rollupOptions: {
         external: (id) => external.some((name) => id === name || id.startsWith(`${name}/`)),
+        // One file per source module, so an app's bundler never reads a component that the app does not
+        // import, nor the libraries of that component.
+        output:   { preserveModules: true, preserveModulesRoot: 'src', entryFileNames: '[name].js' },
       },
     },
   }
