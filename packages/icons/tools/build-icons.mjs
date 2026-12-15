@@ -1,7 +1,7 @@
 // Validates every svg/<category>/<name>.svg against STYLE.md and generates the icon modules under src.
 // Usage: node tools/build-icons.mjs   (npm run icons). Exits with code 1 and a list of every problem.
 // Node 24 strips the TypeScript types of the imported validator, so the tool needs no build first.
-import { existsSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
+import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { toComponentName, validateGlyphNames, validateGlyphSource } from '../src/glyph-source/index.ts'
 
@@ -52,6 +52,17 @@ const objectLines = (entries) => {
   return entries.map(([, value], index) => `  ${(keys[index] ?? '').padEnd(width)} ${value},`)
 }
 
+/** The module of one icon for the loader entry: the same shapes as the catalogue, alone in a file. */
+const glyphFile = ({ category, name, nodes }) => [
+  HEADER,
+  'import { createIcon } from \'../../icon/index.ts\'',
+  '',
+  `/** The \`${name}\` icon, in the ${category} category. */`,
+  `export const icon = /* #__PURE__ */ createIcon('${name}', [`,
+  ...nodes.map((node) => shape(node)),
+  '])',
+]
+
 /** Writes a generated file only when its text changes, so the file time stays for unchanged output. */
 const write = (path, lines) => {
   const text = `${lines.join('\n')}\n`
@@ -68,8 +79,7 @@ if (problems.length > 0) {
     : [HEADER, 'import { createIcon } from \'../icon/index.ts\'', ...icons.flatMap((icon) => component(icon))])
   write(join(root, 'src/icon-catalogue/icon-catalogue.content.ts'), [
     HEADER,
-    'import * as glyphs from \'../glyphs/index.ts\'',
-    'import type { IconComponent } from \'../icon/index.ts\'',
+    'import { createIcon, type IconComponent } from \'../icon/index.ts\'',
     '',
     '/** The name of every icon, in category order. */',
     'export const ICON_NAMES = [',
@@ -79,14 +89,42 @@ if (problems.length > 0) {
     '/** The kebab-case name of an icon. */',
     'export type IconName = typeof ICON_NAMES[number]',
     '',
-    '/** Every icon component, by icon name. */',
+    '/**',
+    ' * Every icon component, by icon name. The catalogue has its own copy of the shapes, so an app that imports a few',
+    ' * icons from the main entry and loads the catalogue later keeps the catalogue out of its first file.',
+    ' */',
     'export const ICONS: Readonly<Record<IconName, IconComponent>> = {',
-    ...objectLines(icons.map(({ name }) => [name, `glyphs.${toComponentName(name)}`])),
+    ...icons.flatMap(({ name, nodes }) => [
+      `  ${quote(name)}: /* #__PURE__ */ createIcon('${name}', [`,
+      ...nodes.map((node) => `  ${shape(node)}`),
+      '  ]),',
+    ]),
     '}',
     '',
     '/** The icon names of each category, in name order. */',
     'export const ICON_CATEGORIES: Readonly<Record<string, readonly IconName[]>> = {',
     ...objectLines([...categories].map(([category, members]) => [category, `[${members.map(({ name }) => `'${name}'`).join(', ')}]`])),
+    '}',
+  ])
+  const glyphFolder = join(root, 'src/icon-loader/glyph-files')
+  mkdirSync(glyphFolder, { recursive: true })
+  const kept = new Set(icons.map(({ name }) => `${name}.content.ts`))
+  for (const file of readdirSync(glyphFolder)) if (!kept.has(file)) rmSync(join(glyphFolder, file))
+  for (const icon of icons) write(join(glyphFolder, `${icon.name}.content.ts`), glyphFile(icon))
+  write(join(root, 'src/icon-loader/icon-loaders.content.ts'), [
+    HEADER,
+    '/* eslint-disable vertical-slices/no-deep-import -- one import per icon file, so a bundler splits them: see the exception in README.md. */',
+    'import type { IconComponent } from \'../icon/index.ts\'',
+    '',
+    '/** The module of one icon. */',
+    'export interface GlyphModule {',
+    '  /** The icon component. */',
+    '  icon: IconComponent',
+    '}',
+    '',
+    '/** A loader of each icon, by name. Each icon is its own module, so a bundler puts each in its own small file. */',
+    'export const ICON_LOADERS: Readonly<Record<string, () => Promise<GlyphModule>>> = {',
+    ...objectLines(icons.map(({ name }) => [name, `async () => import('./glyph-files/${name}.content.ts')`])),
     '}',
   ])
   console.log(`Generated ${String(icons.length)} icons in ${String(categories.size)} categories.`)

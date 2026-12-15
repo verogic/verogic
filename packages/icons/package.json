@@ -33,6 +33,12 @@
       "types": "./dist/catalogue.d.ts",
       "import": "./dist/catalogue.js",
       "default": "./dist/catalogue.js"
+    },
+    "./loader": {
+      "source": "./src/loader.ts",
+      "types": "./dist/loader.d.ts",
+      "import": "./dist/loader.js",
+      "default": "./dist/loader.js"
     }
   },
   "files": [
