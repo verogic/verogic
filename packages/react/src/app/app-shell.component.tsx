@@ -143,8 +143,8 @@ export interface AppShellProps {
   /** The commands of the palette, opened with ⌘K or Ctrl+K. Without commands, the search button and shortcut are hidden. */
   commands?:           readonly AppCommand[]
   /**
-   * Glass for the top bar: the background token at 88 % (`--glass-bar-opacity`), blurred behind, and solid where the
-   * browser has no backdrop-filter. Default false. The bar then floats over the page, and the page scrolls under it:
+   * Glass for the top bar: the background token at 70 % (`--glass-bar-opacity`), blurred by 10 px
+   * (`--glass-bar-blur`) behind, and solid where the browser has no backdrop-filter. Default false. The bar then floats over the page, and the page scrolls under it:
    * the shell adds the bar's height to the page's top padding, so the page needs no padding of its own. With an
    * {@link AppShellBody}, the header and body start under the bar instead, because the body scrolls on its own.
    */
