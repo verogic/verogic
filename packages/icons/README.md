@@ -37,8 +37,9 @@ name and a list of shapes. Use them for an icon that is not in the package.
 Each icon has two layers: a primary layer for the marks that name the icon, and a secondary layer for bodies
 and backgrounds.
 
-- `brand` paints the primary layer in the theme colour `--brand` and the secondary layer in `--brand-soft`.
-  Without these variables, the primary layer uses the text colour and the secondary layer uses 20 % of it.
+- `brand` paints the primary layer in the theme colour `--brand`. The secondary layer mixes 30 % of `--brand`
+  into `--brand-soft`, so it shows on light and dark backgrounds. Without these variables, the primary layer
+  uses the text colour and the secondary layer uses 30 % of it.
 - `current` paints the primary layer in the text colour and the secondary layer in 18 % of the text colour.
   Use it in buttons, menus and text, where the icon must follow the text colour.
 

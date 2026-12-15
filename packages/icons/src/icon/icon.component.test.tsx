@@ -13,7 +13,7 @@ describe('Icon', () => {
     const { container } = render(<Icon nodes={nodes} />)
     const [rect, path, circle] = container.querySelectorAll('rect, path, circle')
 
-    expect(rect).toHaveAttribute('fill', 'var(--icon-secondary, var(--brand-soft, color-mix(in oklab, currentColor 20%, transparent)))')
+    expect(rect).toHaveAttribute('fill', 'var(--icon-secondary, color-mix(in oklab, var(--brand, currentColor) 30%, var(--brand-soft, transparent)))')
     expect(circle).toHaveAttribute('fill', 'var(--icon-primary, var(--brand, currentColor))')
     expect(path).toHaveAttribute('stroke', 'var(--icon-primary, var(--brand, currentColor))')
   })

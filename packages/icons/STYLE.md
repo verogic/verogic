@@ -12,7 +12,7 @@ Every icon has two colour layers. A layer is a CSS class on an SVG element. The 
 |---|---|---|---|
 | `p` | primary fill | the theme colour (`--brand`) | the marks that name the icon: arrowheads, symbols, a face, a lid |
 | `pk` | primary bar | the theme colour | thick bars with round ends: arrow shafts, ticks, crosses, rings |
-| `s` | secondary fill | the bleached tint of the theme colour (`--brand-soft`) | bodies, planes, backgrounds: the page of a file, the envelope, the screen |
+| `s` | secondary fill | 30 % of the theme colour mixed into its bleached tint (`--brand-soft`) | bodies, planes, backgrounds: the page of a file, the envelope, the screen |
 | `sk` | secondary bar | the bleached tint | a secondary bar, rarely |
 
 The silhouette can be in the secondary layer. The primary layer holds the detail that names the icon. With
