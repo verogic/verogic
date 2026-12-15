@@ -119,6 +119,11 @@ export interface AppShellProps {
   nav:                 readonly AppNavItem[]
   /** A titled second group, such as Workspace settings. */
   secondaryNav?:       { title: string, items: readonly AppNavItem[] }
+  /**
+   * Entries at the bottom of the sidebar, under a line, such as Settings and Account. They stay at the bottom when the
+   * main entries are few.
+   */
+  footerNav?:          readonly AppNavItem[]
   /** A card at the bottom of the sidebar, such as plan usage. */
   sidebarFooter?:      ReactNode
   /**
@@ -164,10 +169,10 @@ export interface AppShellProps {
  * card and the user, beside a top bar and the page. The sidebar collapses to its icons; on a phone it opens in a
  * sheet from the top bar. ⌘K or Ctrl+K opens the command palette; the search shows the one for the user's system.
  *
- * @param props - Product, navigation, user, top bar and its glass switch, commands with their palette texts, and the page.
+ * @param props - Product, navigation (main, titled second group, and bottom `footerNav`), user, top bar and its glass switch, commands with their palette texts, and the page.
  * @returns The shell.
  */
-export function AppShell ({ product, brand = 'switcher', workspace, onProductChange, nav, secondaryNav, sidebarFooter, sidebarNote, user, breadcrumb, topActions, statusBar, translucentTopBar = false, commands, commandPlaceholder = 'Type a command or search…', commandEmpty = 'No results.', children, className }: AppShellProps) {
+export function AppShell ({ product, brand = 'switcher', workspace, onProductChange, nav, secondaryNav, footerNav, sidebarFooter, sidebarNote, user, breadcrumb, topActions, statusBar, translucentTopBar = false, commands, commandPlaceholder = 'Type a command or search…', commandEmpty = 'No results.', children, className }: AppShellProps) {
   const [paletteOpen, setPaletteOpen] = useState(false)
   const openPalette = useCallback(() => setPaletteOpen(true), [])
   useCommandShortcut(openPalette, Boolean(commands?.length))
@@ -192,6 +197,9 @@ export function AppShell ({ product, brand = 'switcher', workspace, onProductCha
           : null}
         <div className='flex flex-col gap-0.5'>{nav.map((item) => link(item))}</div>
         {secondaryNav && <SidebarGroup title={secondaryNav.title}>{secondaryNav.items.map((item) => link(item))}</SidebarGroup>}
+        {footerNav?.length
+          ? <div data-slot='app-shell-footer-nav' className='mt-auto flex flex-col gap-0.5 border-t border-sidebar-border pt-3'>{footerNav.map((item) => link(item))}</div>
+          : null}
       </SidebarContent>
       <SidebarFooter>
         {sidebarFooter && <div className={fadingLabelClassName}>{sidebarFooter}</div>}

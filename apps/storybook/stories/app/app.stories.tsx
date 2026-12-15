@@ -136,12 +136,12 @@ export const Settings: Story = {
   ),
 }
 
-/** A single-product app such as daygic: no product switcher; the symbol collapses the sidebar, and collapsed shows only the symbol. The version slides away under the collapse button. */
+/** A single-product app such as daygic: no product switcher; the symbol collapses the sidebar, and collapsed shows only the symbol. `footerNav` keeps Settings and Account at the bottom. The version slides away under the collapse button. */
 export const SingleProductApp: Story = {
   // The shell fills its window, so on the Docs page it gets its own frame.
   parameters: { layout: 'fullscreen', docs: { story: { inline: false, iframeHeight: 640 } } },
   render:     () => (
-    <AppShell product='daygic' brand='logo' nav={NAV} user={{ name: 'Ed R.', initials: 'ER' }} sidebarNote='version 0.6.4'>
+    <AppShell product='daygic' brand='logo' nav={NAV} footerNav={SETTINGS_NAV.items} user={{ name: 'Ed R.', initials: 'ER' }} sidebarNote='version 0.6.4'>
       <PageHeader title='Today' description='Click the daygic symbol to collapse the sidebar.' />
     </AppShell>
   ),
