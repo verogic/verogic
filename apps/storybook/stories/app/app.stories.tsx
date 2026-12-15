@@ -295,6 +295,44 @@ export const MasterDetail: Story = {
   },
 }
 
+/**
+ * A flush SplitView: each pane gives its whole height to its content, with no padding and no scroll of its own. The
+ * list keeps its filter at the top and its action at the foot, and only the rows between them scroll.
+ *
+ * ```tsx
+ * <SplitView flush listLabel='Voices' detailLabel='Voice' list={<MixerWithFooter />} detail={<Inspector … />} />
+ * ```
+ */
+export const MasterDetailFlush: Story = {
+  parameters: { layout: 'fullscreen', docs: { story: { inline: false, iframeHeight: 640 } } },
+  render:     () => (
+    <AppShell product='daygic' brand='logo' nav={NAV}>
+      <AppShellBody>
+        <SplitView
+          flush
+          listLabel='Voices'
+          detailLabel='Voice'
+          list={(
+            <>
+              <div className='border-b p-3 text-sm font-medium'>All voices</div>
+              <div className='min-h-0 flex-1 overflow-y-auto p-3'>
+                {Array.from({ length: 40 }, (_, index) => <p key={index} className='m-0 py-1 text-sm'>Voice {index + 1}</p>)}
+              </div>
+              <div className='border-t p-3'><Button variant='outline' className='w-full'>Surprise me</Button></div>
+            </>
+          )}
+          detail={(
+            <>
+              <div className='min-h-0 flex-1 overflow-y-auto p-3 text-sm text-muted-foreground'>The settings scroll here.</div>
+              <div className='m-3 rounded-md bg-muted p-3 text-sm'>The footer stays at the bottom.</div>
+            </>
+          )}
+        />
+      </AppShellBody>
+    </AppShell>
+  ),
+}
+
 /** The whole portal page: shell, header, stats and the runs table. Press ⌘K or Ctrl K for the palette. */
 export const Portal: Story = {
   // The shell fills its window, so on the Docs page it gets its own frame.

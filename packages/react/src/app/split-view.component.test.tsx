@@ -91,4 +91,13 @@ describe('SplitView', () => {
     await nextFrame()
     expect(onListSizeChange).toHaveBeenCalledTimes(1)
   })
+
+  it('gives each pane its whole height and no padding when it is flush', () => {
+    render(<SplitView flush listLabel='Voices' detailLabel='Voice' list={<p>Emma</p>} detail={<p>Blend</p>} />)
+
+    const list = screen.getByRole('region', { name: 'Voices' })
+    expect(list).toHaveClass('flex-1', 'min-h-0')
+    expect(list.parentElement).not.toHaveClass('p-6')
+    expect(list.parentElement).toHaveStyle({ overflow: 'hidden' })
+  })
 })
