@@ -20,13 +20,15 @@ export interface MobileMenuLink {
 
 /** Props of {@link MobileMenu}. */
 export interface MobileMenuProps {
-  links:      readonly MobileMenuLink[]
+  links:       readonly MobileMenuLink[]
   /** The actions at the foot of the panel, such as Sign in and Talk to us. */
-  actions?:   ReactNode
+  actions?:    ReactNode
   /** The accessible name of the navigation. Default "Main". */
-  label?:     string
+  label?:      string
   /** Classes for the toggle button, such as `md:hidden`. */
-  className?: string
+  className?:  string
+  /** Draw a thin line between the links. Default false. */
+  separators?: boolean
 }
 
 /** How long the menu takes to close: the hold animation of its content (menu-hold, 400 ms). */
@@ -52,10 +54,10 @@ interface ToggleBox {
  * grey, and the links fade in one after another. The toggle twirls into an X and back. With reduced motion, the
  * panel and the backdrop only fade.
  *
- * @param props - Links, actions, the navigation label and the toggle's classes.
+ * @param props - Links, actions, the navigation label, the toggle's classes and the separators option.
  * @returns The toggle, and the menu while it is open.
  */
-export function MobileMenu ({ links, actions, label = 'Main', className }: MobileMenuProps) {
+export function MobileMenu ({ links, actions, label = 'Main', className, separators = false }: MobileMenuProps) {
   const [open, setOpen] = useState(false)
   const [toggle, setToggle] = useState<ToggleBox>()
   // True from the open until the close animation ends. The page's toggle hides its own icon all that time, so only
@@ -116,15 +118,15 @@ export function MobileMenu ({ links, actions, label = 'Main', className }: Mobil
               'motion-reduce:animate-fade-in motion-reduce:group-data-[state=closed]/menu:animate-fade-out',
             )}
           >
-            <div className='pointer-events-auto absolute inset-y-0 end-0 flex w-[min(340px,86vw)] flex-col gap-1 overflow-y-auto overscroll-contain border-s bg-popover px-5 pt-21 pb-8 text-popover-foreground shadow-[0_0_1px_rgb(20_18_26/0.4),-12px_16px_36px_rgb(20_18_26/0.4)] dark:shadow-[0_0_1px_rgb(255_255_255/0.45),-12px_16px_36px_rgb(0_0_0/0.7)]'>
-              <nav aria-label={label} className='flex flex-col gap-1'>
+            <div className='pointer-events-auto absolute inset-y-0 end-0 flex w-[min(340px,86vw)] flex-col gap-1 overflow-y-auto overscroll-contain border-s bg-popover px-5 pt-14 pb-8 text-popover-foreground shadow-[0_0_1px_rgb(20_18_26/0.4),-12px_16px_36px_rgb(20_18_26/0.4)] dark:shadow-[0_0_1px_rgb(255_255_255/0.45),-12px_16px_36px_rgb(0_0_0/0.7)]'>
+              <nav aria-label={label} className={cn('flex flex-col', separators ? 'divide-y divide-border' : 'gap-0.5')}>
                 {links.map((link, index) => (
                   <a
                     key={link.href}
                     href={link.href}
                     onClick={() => changeOpen(false)}
                     style={{ animationDelay: `${120 + index * 45}ms` }}
-                    className='animate-menu-item-in rounded-md px-2 py-3 text-base font-medium text-foreground no-underline outline-none transition-colors duration-150 hover:bg-accent focus-visible:ring-2 focus-visible:ring-ring motion-reduce:animate-fade-in'
+                    className='animate-menu-item-in rounded-md px-2 py-2.5 text-base font-medium text-foreground no-underline outline-none transition-colors duration-150 hover:bg-accent focus-visible:ring-2 focus-visible:ring-ring motion-reduce:animate-fade-in'
                   >
                     {link.label}
                   </a>

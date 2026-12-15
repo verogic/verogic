@@ -18,6 +18,17 @@ describe('MobileMenu', () => {
     expect(close.querySelector('[data-slot="menu-icon"]')).toHaveAttribute('data-state', 'open')
   })
 
+  it('draws lines between the links only with separators', async () => {
+    const { unmount } = render(<MobileMenu links={links} />)
+    await userEvent.click(screen.getByRole('button', { name: 'Open menu' }))
+    expect(screen.getByRole('navigation', { name: 'Main' })).not.toHaveClass('divide-y')
+    unmount()
+
+    render(<MobileMenu links={links} separators />)
+    await userEvent.click(screen.getByRole('button', { name: 'Open menu' }))
+    expect(screen.getByRole('navigation', { name: 'Main' })).toHaveClass('divide-y')
+  })
+
   it('reveals the panel from the toggle', async () => {
     render(<MobileMenu links={links} />)
     await userEvent.click(screen.getByRole('button', { name: 'Open menu' }))
