@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <path class="p" fill-rule="evenodd" d="M2.5 12c4-3 15-3 19 0-4 3-15 3-19 0z M14.4 12a2.4 1.1 0 1 1-4.8 0a2.4 1.1 0 1 1 4.8 0z"/>
+  <path class="pk" stroke-width="2" d="M6.4 20 17.6 4"/>
+  <ellipse class="p" cx="11.5" cy="22.8" rx="1.6" ry="2.6" transform="rotate(35 12 12)"/>
+  <ellipse class="p" cx="12.5" cy="1.2" rx="1.6" ry="2.6" transform="rotate(35 12 12)"/>
+</svg>

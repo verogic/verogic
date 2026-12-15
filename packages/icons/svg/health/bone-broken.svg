@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <path class="p" d="M4.6 9.4h6.8l-1.2 1.6 1.4 1.4-1 2.2h-6z" transform="rotate(-45 12 12)"/>
+  <path class="p" d="M12.6 14.6l1-2.2-1.4-1.4 1.2-1.6h6v5.2z" transform="rotate(-45 12 12)"/>
+  <circle class="p" cx="4.6" cy="9.4" r="2.6" transform="rotate(-45 12 12)"/>
+  <circle class="p" cx="4.6" cy="14.6" r="2.6" transform="rotate(-45 12 12)"/>
+  <circle class="p" cx="19.4" cy="9.4" r="2.6" transform="rotate(-45 12 12)"/>
+  <circle class="p" cx="19.4" cy="14.6" r="2.6" transform="rotate(-45 12 12)"/>
+</svg>

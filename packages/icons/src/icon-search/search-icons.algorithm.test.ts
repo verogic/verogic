@@ -11,6 +11,17 @@ describe('searchIcons', () => {
     expect(searchIcons('settings')[0]).toBe('settings')
   })
 
+  it.each([
+    ['loo', 'toilet'],
+    ['soccer', 'football'],
+    ['exhausted', 'face-tired'],
+    ['medicine', 'pill'],
+    ['sweep', 'broom'],
+    ['spoon', 'spoon'],
+  ])('finds the activity icon for "%s"', (query, name) => {
+    expect(searchIcons(query).slice(0, 5)).toContain(name)
+  })
+
   it('finds an icon by a term that is not in its name', () => {
     expect(searchIcons('bin')).toContain('trash')
     expect(searchIcons('gear')).toContain('settings')

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <rect class="s" x="6" y="5" width="12" height="12.5" rx="4.5"/>
+  <path class="pk" stroke-width="2.6" d="M6.4 6.8C4.2 6.6 3 5.2 3 3.2M17.6 6.8c2.2-.2 3.4-1.6 3.4-3.6"/>
+  <ellipse class="p" cx="3.6" cy="10" rx="1.6" ry="1.2"/>
+  <ellipse class="p" cx="20.4" cy="10" rx="1.6" ry="1.2"/>
+  <circle class="p" cx="9.4" cy="10" r="1.1"/>
+  <circle class="p" cx="14.6" cy="10" r="1.1"/>
+  <path class="p" fill-rule="evenodd" d="M12 13.8c3.2 0 5.6 1.6 5.6 3.8s-2.4 3.9-5.6 3.9-5.6-1.7-5.6-3.9 2.4-3.8 5.6-3.8zM9.6 16.8a1 1 0 1 0 0 2 1 1 0 1 0 0-2zM14.4 16.8a1 1 0 1 0 0 2 1 1 0 1 0 0-2z"/>
+</svg>
