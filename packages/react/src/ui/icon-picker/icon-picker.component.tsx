@@ -1,9 +1,10 @@
-import { DynamicIcon, isIconName, type IconName, searchIcons } from '@verogic/icons/catalogue'
+import type { IconName } from '@verogic/icons/catalogue'
 import { ImagePlus, Pencil, Search } from 'lucide-react'
 import { type KeyboardEvent, type ReactElement, useDeferredValue, useRef, useState } from 'react'
 import { cn } from '../../class-names'
 import { Input } from '../field'
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle, DialogTrigger } from '../overlay'
+import { useIconCatalogue } from './icon-catalogue.hook'
 
 /** Props of {@link IconPicker}. */
 export interface IconPickerProps {
@@ -29,7 +30,8 @@ export interface IconPickerProps {
  * A click opens a dialog with the search field focused. The grid filters as the person types, with
  * `searchIcons` from `@verogic/icons/catalogue`, so "bin" finds the trash icons. Enter picks the first match.
  *
- * The picker loads every icon of `@verogic/icons`. Use it where the icon is data, such as a project icon.
+ * The picker loads every icon of `@verogic/icons`, in its own file, when it first shows. Until then the trigger
+ * keeps its size and the dialog says that the icons load. Use it where the icon is data, such as a project icon.
  *
  * @param props - `value`, `onValueChange`, `label`, `title`, `size`, `tone`, `disabled` and a `className`.
  * @returns The trigger and its dialog.
@@ -48,8 +50,10 @@ export function IconPicker ({
   const [query, setQuery] = useState('')
   const deferred = useDeferredValue(query)
   const searchRef = useRef<HTMLInputElement>(null)
-  const shown = searchIcons(deferred)
-  const chosen = value !== undefined && isIconName(value) ? value : undefined
+  const catalogue = useIconCatalogue()
+  const shown = catalogue === null ? [] : catalogue.searchIcons(deferred)
+  const chosen = catalogue !== null && value !== undefined && catalogue.isIconName(value) ? value : undefined
+  const waiting = catalogue === null && value !== undefined && value !== ''
 
   const changeOpen = (next: boolean): void => {
     setOpen(next)
@@ -62,8 +66,8 @@ export function IconPicker ({
   }
 
   const pickFirst = (event: KeyboardEvent<HTMLInputElement>): void => {
-    if (event.key !== 'Enter') return
-    const first = searchIcons(query)[0]
+    if (catalogue === null || event.key !== 'Enter') return
+    const first = catalogue.searchIcons(query)[0]
     if (first === undefined) return
     event.preventDefault()
     pick(first)
@@ -81,9 +85,11 @@ export function IconPicker ({
           className,
         )}
       >
-        {chosen
-          ? <DynamicIcon name={chosen} size={size} tone={tone} />
-          : <ImagePlus aria-hidden='true' className='text-muted-foreground' style={{ width: size, height: size }} />}
+        {chosen === undefined || catalogue === null
+          ? (waiting
+              ? <span aria-hidden='true' style={{ width: size, height: size }} />
+              : <ImagePlus aria-hidden='true' className='text-muted-foreground' style={{ width: size, height: size }} />)
+          : <catalogue.DynamicIcon name={chosen} size={size} tone={tone} />}
         <span
           aria-hidden='true'
           className={cn(
@@ -125,7 +131,7 @@ export function IconPicker ({
           onKeyDown={pickFirst}
         />
         <p className='m-0 text-xs text-muted-foreground' aria-live='polite'>
-          {shown.length === 0 ? `No icon matches "${deferred}".` : `${String(shown.length)} icons`}
+          {catalogue === null ? 'Loading the icons.' : (shown.length === 0 ? `No icon matches "${deferred}".` : `${String(shown.length)} icons`)}
         </p>
         <div role='list' aria-label='Icons' className='grid max-h-[50vh] grid-cols-[repeat(auto-fill,minmax(44px,1fr))] gap-1 overflow-y-auto'>
           {shown.map((name) => (
@@ -141,7 +147,7 @@ export function IconPicker ({
                   name === chosen && 'bg-brand-soft',
                 )}
               >
-                <DynamicIcon name={name} size={20} tone={tone} />
+                {catalogue === null ? null : <catalogue.DynamicIcon name={name} size={20} tone={tone} />}
               </button>
             </div>
           ))}
