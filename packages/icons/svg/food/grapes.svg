@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <path class="s" d="M18.8 3.2A3 1.6 -20 1 0 13.2 5.2A3 1.6 -20 1 0 18.8 3.2z"/>
+  <path class="pk" stroke-width="2.4" d="M12 6.4V3"/>
+  <circle class="p" cx="7" cy="9" r="2.7"/>
+  <circle class="p" cx="12" cy="9" r="2.7"/>
+  <circle class="p" cx="17" cy="9" r="2.7"/>
+  <circle class="p" cx="9.5" cy="13.5" r="2.7"/>
+  <circle class="p" cx="14.5" cy="13.5" r="2.7"/>
+  <circle class="p" cx="12" cy="18" r="2.7"/>
+</svg>

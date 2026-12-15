@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <rect class="s" x="3.5" y="2.5" width="8" height="16.5" rx="2"/>
+  <rect class="s" x="12.5" y="2.5" width="8" height="16.5" rx="2"/>
+  <rect class="p" x="8.4" y="8.5" width="2" height="4.5" rx="1"/>
+  <rect class="p" x="13.6" y="8.5" width="2" height="4.5" rx="1"/>
+  <rect class="p" x="5" y="19.5" width="3" height="2" rx="1"/>
+  <rect class="p" x="16" y="19.5" width="3" height="2" rx="1"/>
+</svg>

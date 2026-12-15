@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <rect class="s" x="6.4" y="3" width="14.4" height="9.6" rx="1"/>
+  <path class="p" d="M6.4 3h3.6v3.2H6.4zM13.6 3h3.6v3.2h-3.6zM10 6.2h3.6v3.2H10zM17.2 6.2h3.6v3.2h-3.6zM6.4 9.4h3.6v3.2H6.4zM13.6 9.4h3.6v3.2h-3.6z"/>
+  <path class="pk" stroke-width="2.8" d="M5 21.4V3"/>
+</svg>

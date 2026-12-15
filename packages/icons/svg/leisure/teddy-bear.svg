@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <circle class="s" cx="6.2" cy="6.2" r="3.2"/>
+  <circle class="s" cx="17.8" cy="6.2" r="3.2"/>
+  <circle class="s" cx="12" cy="13.2" r="8.2"/>
+  <circle class="p" cx="6.2" cy="6.2" r="1.4"/>
+  <circle class="p" cx="17.8" cy="6.2" r="1.4"/>
+  <circle class="p" cx="9" cy="11.6" r="1.4"/>
+  <circle class="p" cx="15" cy="11.6" r="1.4"/>
+  <ellipse class="p" cx="12" cy="15.2" rx="1.9" ry="1.4"/>
+  <path class="pk" stroke-width="2" d="M10.4 18.2c.9.9 2.3.9 3.2 0"/>
+</svg>

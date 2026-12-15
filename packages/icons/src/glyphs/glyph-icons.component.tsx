@@ -3574,6 +3574,1433 @@ export const StickyNoteIcon = /* #__PURE__ */ createIcon('sticky-note', [
   ['path', 'pk', { strokeWidth: 2.6, d: 'M7 8h10M7 12h6' }],
 ])
 
+/** The `avocado` icon, in the food category. */
+export const AvocadoIcon = /* #__PURE__ */ createIcon('avocado', [
+  ['path', 's', { d: 'M12 2.5c3 0 4.2 3 4.8 5.6.4 1.8 3.2 3.8 3.2 7.4a8 6 0 0 1-16 0c0-3.6 2.8-5.6 3.2-7.4C7.8 5.5 9 2.5 12 2.5z' }],
+  ['circle', 'p', { cx: 12, cy: 15, r: 3.6 }],
+])
+
+/** The `banana` icon, in the food category. */
+export const BananaIcon = /* #__PURE__ */ createIcon('banana', [
+  ['path', 's', { d: 'M2 9c2.5 6.5 12 8 16.5 2 1.5-2 2-5 1.8-8.5h-2.8c0 5.5-3.5 9-8.5 9-2.6 0-5-1-7-2.5z' }],
+  ['path', 'p', { d: 'M3 12.5c2.5 6.5 12 8 16.5 2 1.5-2 2-5 1.8-8.5h-2.8c0 5.5-3.5 9-8.5 9-2.6 0-5-1-7-2.5z' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M19.9 5.5 20.3 2.8' }],
+])
+
+/** The `beer` icon, in the food category. */
+export const BeerIcon = /* #__PURE__ */ createIcon('beer', [
+  ['rect', 's', { x: 4, y: 8, width: 12, height: 13.5, rx: 2 }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M16 11h1.2a2.5 2.5 0 0 1 2.5 2.5v2a2.5 2.5 0 0 1-2.5 2.5H16' }],
+  ['rect', 'p', { x: 3.5, y: 6, width: 13, height: 4, rx: 2 }],
+  ['circle', 'p', { cx: 7, cy: 6, r: 2.6 }],
+  ['circle', 'p', { cx: 12, cy: 5.2, r: 2.7 }],
+])
+
+/** The `bowl` icon, in the food category. */
+export const BowlIcon = /* #__PURE__ */ createIcon('bowl', [
+  ['path', 's', { d: 'M2.5 10h19c0 5.8-4.3 10.5-9.5 10.5S2.5 15.8 2.5 10z' }],
+  ['path', 'pk', { strokeWidth: 3, d: 'M3.5 9.5h17' }],
+])
+
+/** The `bread` icon, in the food category. */
+export const BreadIcon = /* #__PURE__ */ createIcon('bread', [
+  ['path', 's', { d: 'M3 12c0-4 4-6.5 9-6.5s9 2.5 9 6.5v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z' }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M8.3 9.5 6.8 12.5M12.8 9l-1.5 3M17.3 9.5l-1.5 3' }],
+])
+
+/** The `broccoli` icon, in the food category. */
+export const BroccoliIcon = /* #__PURE__ */ createIcon('broccoli', [
+  ['path', 's', { d: 'M10 13h4l.8 7.5a1 1 0 0 1-1 1h-3.6a1 1 0 0 1-1-1z' }],
+  ['circle', 'p', { cx: 7.8, cy: 10, r: 4 }],
+  ['circle', 'p', { cx: 12, cy: 7, r: 4.5 }],
+  ['circle', 'p', { cx: 16.2, cy: 10, r: 4 }],
+])
+
+/** The `burger` icon, in the food category. */
+export const BurgerIcon = /* #__PURE__ */ createIcon('burger', [
+  ['path', 's', { d: 'M3 11c0-4.5 4-8 9-8s9 3.5 9 8z' }],
+  ['rect', 'p', { x: 2.5, y: 12.5, width: 19, height: 3.2, rx: 1.6 }],
+  ['rect', 's', { x: 3.5, y: 17, width: 17, height: 4.5, rx: 2 }],
+])
+
+/** The `cake` icon, in the food category. */
+export const CakeIcon = /* #__PURE__ */ createIcon('cake', [
+  ['rect', 's', { x: 3.5, y: 12, width: 17, height: 9.5, rx: 2 }],
+  ['path', 'p', { d: 'M3.5 14a2 2 0 0 1 2-2h13a2 2 0 0 1 2 2v1.5c-1.4 1.4-2.8 1.4-4.2 0s-2.9-1.4-4.3 0-2.9 1.4-4.3 0-2.8-1.4-4.2 0z' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M12 8.7v2.8' }],
+  ['path', 'p', { d: 'M12 2c.8 1 1.4 1.8 1.4 2.6a1.4 1.4 0 0 1-2.8 0c0-.8.6-1.6 1.4-2.6z' }],
+])
+
+/** The `candy` icon, in the food category. */
+export const CandyIcon = /* #__PURE__ */ createIcon('candy', [
+  ['path', 's', { transform: 'rotate(-30 12 12)', d: 'M3.5 7.5 8.5 12l-5 4.5zM20.5 7.5 15.5 12l5 4.5z' }],
+  ['circle', 'p', { cx: 12, cy: 12, r: 5 }],
+])
+
+/** The `carrot` icon, in the food category. */
+export const CarrotIcon = /* #__PURE__ */ createIcon('carrot', [
+  ['path', 's', { d: 'M17 7c-2-2-5-1-7 1L3 20.5c0 .3.2.5.5.5L16 14c2-2 3-5 1-7z' }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M17.6 6.4l2.8-2.8M16 4.6l.4-2M19.4 8l2-.4' }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M8.8 12.2l1.6 1.6M6.4 15.6l1.4 1.4' }],
+])
+
+/** The `cereal` icon, in the food category. */
+export const CerealIcon = /* #__PURE__ */ createIcon('cereal', [
+  ['path', 's', { d: 'M3 12h18c0 4.8-4 8.6-9 8.6S3 16.8 3 12z' }],
+  ['circle', 'pk', { strokeWidth: 2, cx: 5.5, cy: 9.4, r: 1.3 }],
+  ['circle', 'pk', { strokeWidth: 2, cx: 12, cy: 8.6, r: 1.3 }],
+  ['circle', 'pk', { strokeWidth: 2, cx: 18.5, cy: 9.4, r: 1.3 }],
+])
+
+/** The `cheese` icon, in the food category. */
+export const CheeseIcon = /* #__PURE__ */ createIcon('cheese', [
+  ['path', 's', { fillRule: 'evenodd', d: 'M3 11.5h18V19a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 19zM6.4 16a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0zM14.3 15.5a1.2 1.2 0 1 0 2.4 0a1.2 1.2 0 1 0 -2.4 0z' }],
+  ['path', 'p', { d: 'M3 11.5 15.5 4.5l5.5 7z' }],
+])
+
+/** The `chef-hat` icon, in the food category. */
+export const ChefHatIcon = /* #__PURE__ */ createIcon('chef-hat', [
+  ['path', 's', { d: 'M7 15c-2.5 0-4.5-2-4.5-4.5S4.5 6 7 6c.6-2 2.6-3.5 5-3.5S16.4 4 17 6c2.5 0 4.5 2 4.5 4.5S19.5 15 17 15z' }],
+  ['rect', 'p', { x: 6.5, y: 16.5, width: 11, height: 5, rx: 1.5 }],
+])
+
+/** The `cherry` icon, in the food category. */
+export const CherryIcon = /* #__PURE__ */ createIcon('cherry', [
+  ['path', 's', { d: 'M14 3.5c2-1.5 5-1.5 7 .5-2 1.5-5 1.5-7-.5z' }],
+  ['path', 'pk', { strokeWidth: 2.2, d: 'M7 13.5C8 8.5 10.8 5.5 14 3.5M16.5 12.5C16.2 8.5 15.2 5.8 14 3.5' }],
+  ['circle', 'p', { cx: 7, cy: 17, r: 3.6 }],
+  ['circle', 'p', { cx: 16.5, cy: 16, r: 3.6 }],
+])
+
+/** The `chicken-leg` icon, in the food category. */
+export const ChickenLegIcon = /* #__PURE__ */ createIcon('chicken-leg', [
+  ['path', 's', { d: 'M19.4 4.6A7 5 -45 1 0 9.6 14.4A7 5 -45 1 0 19.4 4.6z' }],
+  ['path', 'pk', { strokeWidth: 3, d: 'M10.5 13.5 5.5 18.5' }],
+  ['circle', 'p', { cx: 6.4, cy: 19.4, r: 1.7 }],
+  ['circle', 'p', { cx: 4.6, cy: 17.6, r: 1.7 }],
+])
+
+/** The `chilli` icon, in the food category. */
+export const ChilliIcon = /* #__PURE__ */ createIcon('chilli', [
+  ['path', 's', { d: 'M8.7 6.7A3 2 -35 1 0 3.7 10.1A3 2 -35 1 0 8.7 6.7z' }],
+  ['path', 'p', { d: 'M4.5 9.5c2-1.5 5-1 7 1.5 2.3 2.8 4 6.5 9.5 9.5-6 1.5-11.5-.5-14.5-4.5-1.5-2-2.5-4.5-2-6.5z' }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M5.8 8.6C5.6 6.3 6.6 4.2 8.8 3' }],
+])
+
+/** The `chocolate` icon, in the food category. */
+export const ChocolateIcon = /* #__PURE__ */ createIcon('chocolate', [
+  ['rect', 'p', { x: 5, y: 2.5, width: 6.3, height: 4.5, rx: 1 }],
+  ['rect', 'p', { x: 12.7, y: 2.5, width: 6.3, height: 4.5, rx: 1 }],
+  ['rect', 'p', { x: 5, y: 8.4, width: 6.3, height: 4.5, rx: 1 }],
+  ['rect', 'p', { x: 12.7, y: 8.4, width: 6.3, height: 4.5, rx: 1 }],
+  ['path', 's', { d: 'M4 12.5l2 1.5 2-1.5 2 1.5 2-1.5 2 1.5 2-1.5 2 1.5 2-1.5v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z' }],
+])
+
+/** The `chopsticks` icon, in the food category. */
+export const ChopsticksIcon = /* #__PURE__ */ createIcon('chopsticks', [
+  ['path', 'sk', { strokeWidth: 3, d: 'M10.5 2.5 18 20.5' }],
+  ['path', 'pk', { strokeWidth: 3, d: 'M4.5 3.5 14.5 21' }],
+])
+
+/** The `cocktail` icon, in the food category. */
+export const CocktailIcon = /* #__PURE__ */ createIcon('cocktail', [
+  ['path', 's', { d: 'M3.5 3.5h17L12 13z' }],
+  ['path', 'p', { d: 'M6.8 6.8h10.4L12 13z' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M12 13v7.5M8 21h8' }],
+])
+
+/** The `cookie` icon, in the food category. */
+export const CookieIcon = /* #__PURE__ */ createIcon('cookie', [
+  ['path', 's', { d: 'M15.9 3.8A9.5 9.5 0 1 0 20.5 8.3A3.8 3.8 0 0 1 15.9 3.8z' }],
+  ['circle', 'p', { cx: 8, cy: 9, r: 1.5 }],
+  ['circle', 'p', { cx: 13, cy: 8.2, r: 1.3 }],
+  ['circle', 'p', { cx: 7.8, cy: 15, r: 1.5 }],
+  ['circle', 'p', { cx: 13.5, cy: 13.5, r: 1.6 }],
+  ['circle', 'p', { cx: 11, cy: 18.2, r: 1.3 }],
+  ['circle', 'p', { cx: 16.8, cy: 17, r: 1.3 }],
+])
+
+/** The `cooking-pot` icon, in the food category. */
+export const CookingPotIcon = /* #__PURE__ */ createIcon('cooking-pot', [
+  ['rect', 's', { x: 5, y: 10.5, width: 14, height: 10.5, rx: 2.5 }],
+  ['path', 'pk', { strokeWidth: 3, d: 'M3 7.5h18' }],
+  ['rect', 'p', { x: 10, y: 3.5, width: 4, height: 3.5, rx: 1 }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M2.8 13h1.4M19.8 13h1.4' }],
+])
+
+/** The `corn` icon, in the food category. */
+export const CornIcon = /* #__PURE__ */ createIcon('corn', [
+  ['rect', 's', { x: 8, y: 2.5, width: 8, height: 15, rx: 4 }],
+  ['path', 'p', { d: 'M12 21.5C7.5 21.5 4.5 17 4 10.5c2.5 1.5 5 4.5 6.5 8zM12 21.5c4.5 0 7.5-4.5 8-11-2.5 1.5-5 4.5-6.5 8z' }],
+])
+
+/** The `croissant` icon, in the food category. */
+export const CroissantIcon = /* #__PURE__ */ createIcon('croissant', [
+  ['path', 's', { d: 'M2.5 18c.5-5.5 4.5-10 9.5-10s9 4.5 9.5 10c-1.3 1.2-3 1.2-4.2 0C16 15 14.2 14 12 14s-4 1-5.3 4c-1.2 1.2-2.9 1.2-4.2 0z' }],
+  ['path', 'p', { d: 'M12 6.5c2.1 0 3.6 2.4 3.6 5s-1.5 4.5-3.6 4.5-3.6-1.9-3.6-4.5 1.5-5 3.6-5z' }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M5.6 12.4l1.8 2.4M18.4 12.4l-1.8 2.4' }],
+])
+
+/** The `cupcake` icon, in the food category. */
+export const CupcakeIcon = /* #__PURE__ */ createIcon('cupcake', [
+  ['path', 's', { d: 'M4.5 13h15l-1.6 7.2a1.5 1.5 0 0 1-1.5 1.3H7.6a1.5 1.5 0 0 1-1.5-1.3z' }],
+  ['rect', 'p', { x: 3.5, y: 9, width: 17, height: 4, rx: 2 }],
+  ['rect', 'p', { x: 6, y: 6, width: 12, height: 4, rx: 2 }],
+  ['circle', 'p', { cx: 12, cy: 4.6, r: 2.3 }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M10 15.5l.3 3.5M14 15.5l-.3 3.5' }],
+])
+
+/** The `cutting-board` icon, in the food category. */
+export const CuttingBoardIcon = /* #__PURE__ */ createIcon('cutting-board', [
+  ['path', 's', { fillRule: 'evenodd', d: 'M6.5 7.5H9.5V5a2.5 2.5 0 0 1 5 0v2.5h3a2.5 2.5 0 0 1 2.5 2.5v9a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 4 19v-9a2.5 2.5 0 0 1 2.5-2.5zM10.8 5a1.2 1.2 0 1 0 2.4 0a1.2 1.2 0 1 0 -2.4 0z' }],
+  ['rect', 'p', { x: 6.5, y: 13.5, width: 3, height: 3, rx: 1 }],
+  ['rect', 'p', { x: 10.5, y: 13.5, width: 3, height: 3, rx: 1 }],
+  ['rect', 'p', { x: 14.5, y: 13.5, width: 3, height: 3, rx: 1 }],
+])
+
+/** The `doughnut` icon, in the food category. */
+export const DoughnutIcon = /* #__PURE__ */ createIcon('doughnut', [
+  ['path', 's', { fillRule: 'evenodd', d: 'M2.4 12a9.6 9.6 0 1 0 19.2 0a9.6 9.6 0 1 0 -19.2 0zM8.8 12a3.2 3.2 0 1 0 6.4 0a3.2 3.2 0 1 0 -6.4 0z' }],
+  ['path', 'p', { fillRule: 'evenodd', d: 'M12 5.6A2.4 2.4 0 0 1 16.1 7.1A2.4 2.4 0 0 1 18.3 10.9A2.4 2.4 0 0 1 17.5 15.2A2.4 2.4 0 0 1 14.2 18A2.4 2.4 0 0 1 9.8 18A2.4 2.4 0 0 1 6.5 15.2A2.4 2.4 0 0 1 5.7 10.9A2.4 2.4 0 0 1 7.9 7.1A2.4 2.4 0 0 1 12 5.6zM8.8 12a3.2 3.2 0 1 0 6.4 0a3.2 3.2 0 1 0 -6.4 0z' }],
+])
+
+/** The `egg` icon, in the food category. */
+export const EggIcon = /* #__PURE__ */ createIcon('egg', [
+  ['path', 's', { d: 'M12 2.5c3.6 0 6.5 5.6 6.5 10.3v.2h-13v-.2C5.5 8.1 8.4 2.5 12 2.5z' }],
+  ['path', 'p', { d: 'M4.5 12.5h15a7.5 6.5 0 0 1-15 0z' }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M9 21.2h6' }],
+])
+
+/** The `egg-fried` icon, in the food category. */
+export const EggFriedIcon = /* #__PURE__ */ createIcon('egg-fried', [
+  ['path', 's', { d: 'M11 3c3 0 4.5 2 6.5 2.5S21 8.5 21 11.5s-1 4.5-2.5 6-2.5 4-6 4-4.5-1-6.5-2.5S3 15 3 12s1.5-4.5 3-6 2-3 5-3z' }],
+  ['circle', 'p', { cx: 11.5, cy: 12, r: 4 }],
+])
+
+/** The `fork` icon, in the food category. */
+export const ForkIcon = /* #__PURE__ */ createIcon('fork', [
+  ['rect', 's', { x: 10, y: 11.5, width: 4, height: 10, rx: 2 }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M7.8 2.8v4.6a4.2 4.2 0 0 0 8.4 0V2.8M12 2.8v7.6' }],
+])
+
+/** The `frying-pan` icon, in the food category. */
+export const FryingPanIcon = /* #__PURE__ */ createIcon('frying-pan', [
+  ['circle', 's', { cx: 9.5, cy: 13, r: 7.5 }],
+  ['circle', 'p', { cx: 9.5, cy: 13, r: 4.4 }],
+  ['path', 'pk', { strokeWidth: 3, d: 'M16.6 10.2 21.2 6.4' }],
+])
+
+/** The `glass-water` icon, in the food category. */
+export const GlassWaterIcon = /* #__PURE__ */ createIcon('glass-water', [
+  ['path', 's', { d: 'M4.5 3h15l-1.7 16.7a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8z' }],
+  ['path', 'p', { d: 'M5.4 11.5h13.2l-.8 8.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8z' }],
+])
+
+/** The `grapes` icon, in the food category. */
+export const GrapesIcon = /* #__PURE__ */ createIcon('grapes', [
+  ['path', 's', { d: 'M18.8 3.2A3 1.6 -20 1 0 13.2 5.2A3 1.6 -20 1 0 18.8 3.2z' }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M12 6.4V3' }],
+  ['circle', 'p', { cx: 7, cy: 9, r: 2.7 }],
+  ['circle', 'p', { cx: 12, cy: 9, r: 2.7 }],
+  ['circle', 'p', { cx: 17, cy: 9, r: 2.7 }],
+  ['circle', 'p', { cx: 9.5, cy: 13.5, r: 2.7 }],
+  ['circle', 'p', { cx: 14.5, cy: 13.5, r: 2.7 }],
+  ['circle', 'p', { cx: 12, cy: 18, r: 2.7 }],
+])
+
+/** The `honey` icon, in the food category. */
+export const HoneyIcon = /* #__PURE__ */ createIcon('honey', [
+  ['rect', 's', { x: 4.5, y: 8, width: 15, height: 13.5, rx: 3 }],
+  ['rect', 'p', { x: 5.5, y: 3.5, width: 13, height: 3.5, rx: 1.5 }],
+  ['path', 'p', { d: 'M15.6 14.8L13.8 17.9L10.2 17.9L8.4 14.8L10.2 11.7L13.8 11.7z' }],
+])
+
+/** The `ice-cream` icon, in the food category. */
+export const IceCreamIcon = /* #__PURE__ */ createIcon('ice-cream', [
+  ['path', 's', { d: 'M6.8 11h10.4l-4.3 9.8a1 1 0 0 1-1.8 0z' }],
+  ['circle', 'p', { cx: 12, cy: 7.6, r: 4.8 }],
+])
+
+/** The `juice` icon, in the food category. */
+export const JuiceIcon = /* #__PURE__ */ createIcon('juice', [
+  ['rect', 's', { x: 5.5, y: 7, width: 12, height: 14.5, rx: 2 }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M14.5 5.5V3.8l3-1.3' }],
+  ['circle', 'p', { cx: 11.5, cy: 14.5, r: 3.2 }],
+])
+
+/** The `knife` icon, in the food category. */
+export const KnifeIcon = /* #__PURE__ */ createIcon('knife', [
+  ['path', 's', { d: 'M15.5 2.5c-4 1.2-6.5 5-6.5 11h6.5z' }],
+  ['rect', 'p', { x: 10.5, y: 15, width: 5, height: 6.5, rx: 2 }],
+])
+
+/** The `ladle` icon, in the food category. */
+export const LadleIcon = /* #__PURE__ */ createIcon('ladle', [
+  ['path', 's', { d: 'M3 12h11a5.5 5.5 0 0 1-11 0z' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M13.2 12V5.3a2.5 2.5 0 0 1 5 0v.5' }],
+])
+
+/** The `lemon` icon, in the food category. */
+export const LemonIcon = /* #__PURE__ */ createIcon('lemon', [
+  ['path', 's', { d: 'M19.7 4.8A3 1.5 15 1 0 13.9 3.2A3 1.5 15 1 0 19.7 4.8z' }],
+  ['path', 'p', { d: 'M18.6 7.9A8 6 -35 1 0 5.4 17.1A8 6 -35 1 0 18.6 7.9z' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M18.1 8.2l1.4-1M5.9 16.8l-1.4 1' }],
+])
+
+/** The `lunch-box` icon, in the food category. */
+export const LunchBoxIcon = /* #__PURE__ */ createIcon('lunch-box', [
+  ['rect', 's', { x: 2.5, y: 4.5, width: 19, height: 15, rx: 2.5 }],
+  ['rect', 'p', { x: 5, y: 7, width: 7.5, height: 10, rx: 1.5 }],
+  ['rect', 'p', { x: 14, y: 7, width: 5, height: 4.2, rx: 1.2 }],
+  ['rect', 'p', { x: 14, y: 12.8, width: 5, height: 4.2, rx: 1.2 }],
+])
+
+/** The `measuring-cup` icon, in the food category. */
+export const MeasuringCupIcon = /* #__PURE__ */ createIcon('measuring-cup', [
+  ['path', 's', { d: 'M4.5 5.5h12l-1.2 14.2a2 2 0 0 1-2 1.8H7.7a2 2 0 0 1-2-1.8z' }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M16.6 8.5h1.4a2.5 2.5 0 0 1 2.5 2.5v1.5A2.5 2.5 0 0 1 18 15h-1.8' }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M8 10h3M8 13.5h2M8 17h3' }],
+])
+
+/** The `meat` icon, in the food category. */
+export const MeatIcon = /* #__PURE__ */ createIcon('meat', [
+  ['path', 's', { d: 'M8 4c4 0 5 3 9 3.5 2.5.3 4 2.5 4 5.5 0 5-4.5 8.5-10 8.5-5 0-8.5-3-8.5-7.5C2.5 8.5 4.5 4 8 4z' }],
+  ['circle', 'p', { cx: 8, cy: 10, r: 2.6 }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M12.5 16c2 0 4-1 5.5-3' }],
+])
+
+/** The `milk` icon, in the food category. */
+export const MilkIcon = /* #__PURE__ */ createIcon('milk', [
+  ['path', 's', { d: 'M6.5 10.5 9 6.5h6l2.5 4V20a1.5 1.5 0 0 1-1.5 1.5H8A1.5 1.5 0 0 1 6.5 20z' }],
+  ['rect', 'p', { x: 9, y: 2.5, width: 6, height: 2.5, rx: 1 }],
+  ['path', 'p', { d: 'M12 11.5c1.4 1.7 2.6 3 2.6 4.4a2.6 2.6 0 0 1-5.2 0c0-1.4 1.2-2.7 2.6-4.4z' }],
+])
+
+/** The `mug-hot` icon, in the food category. */
+export const MugHotIcon = /* #__PURE__ */ createIcon('mug-hot', [
+  ['rect', 's', { x: 4, y: 9.5, width: 12.5, height: 12, rx: 2.5 }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M16.5 12h1a2.5 2.5 0 0 1 0 5h-1' }],
+  ['path', 'pk', { strokeWidth: 2.2, d: 'M7 2.8c-.8 1.1.8 2.2 0 3.4M10.2 2.8c-.8 1.1.8 2.2 0 3.4M13.4 2.8c-.8 1.1.8 2.2 0 3.4' }],
+])
+
+/** The `noodles` icon, in the food category. */
+export const NoodlesIcon = /* #__PURE__ */ createIcon('noodles', [
+  ['path', 's', { d: 'M3 13h18c0 4.5-4 8-9 8s-9-3.5-9-8z' }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M10 10.5 21 3.5M11 13 21.5 7' }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M10 10.5c-1 1-1 1.5 0 2.5M6.5 9c-1 1.2-1 2.2 0 3.5' }],
+])
+
+/** The `orange` icon, in the food category. */
+export const OrangeIcon = /* #__PURE__ */ createIcon('orange', [
+  ['circle', 's', { cx: 12, cy: 12, r: 9.6 }],
+  ['path', 'p', { d: 'M12 10.4L9 5.2A7.4 7.4 0 0 1 15 5.2zM13.4 11.2L16.3 6A7.4 7.4 0 0 1 19.4 11.2zM13.4 12.8L19.4 12.8A7.4 7.4 0 0 1 16.3 18zM12 13.6L15 18.8A7.4 7.4 0 0 1 9 18.8zM10.6 12.8L7.7 18A7.4 7.4 0 0 1 4.6 12.8zM10.6 11.2L4.6 11.2A7.4 7.4 0 0 1 7.7 6z' }],
+])
+
+/** The `pear` icon, in the food category. */
+export const PearIcon = /* #__PURE__ */ createIcon('pear', [
+  ['path', 's', { d: 'M13.6 5c.8-1.8 2.8-2.6 5-2.2-.8 1.8-2.8 2.6-5 2.2z' }],
+  ['path', 'p', { d: 'M12 6.5c1.8 0 2.8 1.5 3 3.5.2 1.8 3.5 3.5 3.5 7a6.5 4.5 0 0 1-13 0c0-3.5 3.3-5.2 3.5-7 .2-2 1.2-3.5 3-3.5z' }],
+  ['path', 'pk', { strokeWidth: 2.2, d: 'M12 5.5c0-1.3.4-2.2 1-3' }],
+])
+
+/** The `pizza` icon, in the food category. */
+export const PizzaIcon = /* #__PURE__ */ createIcon('pizza', [
+  ['path', 's', { d: 'M3.5 5.5c5.5-2.4 11.5-2.4 17 0L12 21.5z' }],
+  ['path', 'pk', { strokeWidth: 3, d: 'M3.5 5c5.5-2.5 11.5-2.5 17 0' }],
+  ['circle', 'p', { cx: 9.5, cy: 9.5, r: 1.7 }],
+  ['circle', 'p', { cx: 14.4, cy: 10.2, r: 1.7 }],
+  ['circle', 'p', { cx: 12, cy: 14.6, r: 1.5 }],
+])
+
+/** The `plate` icon, in the food category. */
+export const PlateIcon = /* #__PURE__ */ createIcon('plate', [
+  ['circle', 's', { cx: 12, cy: 12, r: 9.8 }],
+  ['circle', 'pk', { strokeWidth: 2.6, cx: 12, cy: 12, r: 5.4 }],
+])
+
+/** The `popcorn` icon, in the food category. */
+export const PopcornIcon = /* #__PURE__ */ createIcon('popcorn', [
+  ['path', 's', { d: 'M4.5 10h15l-1.6 10.2a1.5 1.5 0 0 1-1.5 1.3H7.6a1.5 1.5 0 0 1-1.5-1.3z' }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M10 13l.3 6M14 13l-.3 6' }],
+  ['circle', 'p', { cx: 7, cy: 8, r: 2.8 }],
+  ['circle', 'p', { cx: 12, cy: 5.8, r: 3.2 }],
+  ['circle', 'p', { cx: 17, cy: 8, r: 2.8 }],
+])
+
+/** The `rice-bowl` icon, in the food category. */
+export const RiceBowlIcon = /* #__PURE__ */ createIcon('rice-bowl', [
+  ['path', 'p', { d: 'M5 12a7 5.5 0 0 1 14 0z' }],
+  ['path', 's', { d: 'M3 12h18c0 4.8-4 8.6-9 8.6S3 16.8 3 12z' }],
+])
+
+/** The `rolling-pin` icon, in the food category. */
+export const RollingPinIcon = /* #__PURE__ */ createIcon('rolling-pin', [
+  ['rect', 's', { transform: 'rotate(-45 12 12)', x: 5.5, y: 8.5, width: 13, height: 7, rx: 2.5 }],
+  ['path', 'pk', { strokeWidth: 3, transform: 'rotate(-45 12 12)', d: 'M2.2 12h2.2M19.6 12h2.2' }],
+])
+
+/** The `salad` icon, in the food category. */
+export const SaladIcon = /* #__PURE__ */ createIcon('salad', [
+  ['path', 's', { d: 'M3 12h18c0 4.8-4 8.6-9 8.6S3 16.8 3 12z' }],
+  ['path', 'p', { d: 'M9.4 7.7A2 4 -35 1 0 6.2 9.9A2 4 -35 1 0 9.4 7.7zM14.1 7A2.1 4.6 0 1 0 9.9 7A2.1 4.6 0 1 0 14.1 7zM17.8 9.9A2 4 35 1 0 14.6 7.7A2 4 35 1 0 17.8 9.9z' }],
+])
+
+/** The `sandwich` icon, in the food category. */
+export const SandwichIcon = /* #__PURE__ */ createIcon('sandwich', [
+  ['rect', 's', { x: 2.5, y: 4, width: 19, height: 5.5, rx: 2 }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M3.5 12.5c1.4-1 2.9-1 4.3 0s2.9 1 4.3 0 2.9-1 4.3 0 2.9 1 4.3 0' }],
+  ['rect', 's', { x: 2.5, y: 15.5, width: 19, height: 5.5, rx: 2 }],
+])
+
+/** The `saucepan` icon, in the food category. */
+export const SaucepanIcon = /* #__PURE__ */ createIcon('saucepan', [
+  ['rect', 's', { x: 3, y: 9, width: 12, height: 12, rx: 2.5 }],
+  ['path', 'pk', { strokeWidth: 3, d: 'M4 9h10' }],
+  ['path', 'pk', { strokeWidth: 3, d: 'M15 12h6' }],
+])
+
+/** The `soda-can` icon, in the food category. */
+export const SodaCanIcon = /* #__PURE__ */ createIcon('soda-can', [
+  ['path', 's', { d: 'M7.5 2.5h9L18 5v14l-1.5 2.5h-9L6 19V5z' }],
+  ['path', 'p', { d: 'M6 10.5c2-1.5 4-1.5 6 0s4 1.5 6 0v4.5c-2 1.5-4 1.5-6 0s-4-1.5-6 0z' }],
+])
+
+/** The `soup` icon, in the food category. */
+export const SoupIcon = /* #__PURE__ */ createIcon('soup', [
+  ['path', 's', { d: 'M3 12h18c0 4.8-4 8.6-9 8.6S3 16.8 3 12z' }],
+  ['path', 'pk', { strokeWidth: 3, d: 'M3.5 12h17' }],
+  ['path', 'pk', { strokeWidth: 2.2, d: 'M8.4 3c-.8 1.1.8 2.2 0 3.4M12.4 3c-.8 1.1.8 2.2 0 3.4M16.4 3c-.8 1.1.8 2.2 0 3.4' }],
+])
+
+/** The `strawberry` icon, in the food category. */
+export const StrawberryIcon = /* #__PURE__ */ createIcon('strawberry', [
+  ['path', 's', { d: 'M6 7c2-.5 4 .3 6 1.5 2-1.2 4-2 6-1.5-1.5-2-4-2.5-6-1-2-1.5-4.5-1-6 1z' }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M12 5.6V2.8' }],
+  ['path', 'p', { fillRule: 'evenodd', d: 'M12 21.5C7 19 4 14.5 4 11c0-2.5 2-4 4-4 1.5 0 2.8.8 4 .8s2.5-.8 4-.8c2 0 4 1.5 4 4 0 3.5-3 8-8 10.5zM7.5 11.5a1 1 0 1 0 2 0a1 1 0 1 0 -2 0zM14.5 11.5a1 1 0 1 0 2 0a1 1 0 1 0 -2 0zM11 14.5a1 1 0 1 0 2 0a1 1 0 1 0 -2 0zM8.8 17a1 1 0 1 0 2 0a1 1 0 1 0 -2 0zM13.2 17a1 1 0 1 0 2 0a1 1 0 1 0 -2 0z' }],
+])
+
+/** The `sushi` icon, in the food category. */
+export const SushiIcon = /* #__PURE__ */ createIcon('sushi', [
+  ['rect', 's', { x: 4, y: 12, width: 16, height: 8.5, rx: 3.5 }],
+  ['path', 'p', { fillRule: 'evenodd', d: 'M2.5 12c0-2.8 4.3-5 9.5-5s9.5 2.2 9.5 5c0 .8-.7 1.5-1.5 1.5H4c-.8 0-1.5-.7-1.5-1.5zM8.6 8.2l-1.8 3.8h1.6l1.8-4zM14 7.9l-1.8 4.1h1.6l1.8-4z' }],
+])
+
+/** The `taco` icon, in the food category. */
+export const TacoIcon = /* #__PURE__ */ createIcon('taco', [
+  ['path', 's', { d: 'M5.5 11a6.5 6.5 0 0 0 13 0zM4.8 10.3a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0zM9.2 8.9a2.8 2.8 0 1 0 5.6 0a2.8 2.8 0 1 0 -5.6 0zM14.4 10.3a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0z' }],
+  ['path', 'p', { d: 'M2.5 11a9.5 9.5 0 0 0 19 0h-3a6.5 6.5 0 0 1-13 0z' }],
+])
+
+/** The `takeaway-box` icon, in the food category. */
+export const TakeawayBoxIcon = /* #__PURE__ */ createIcon('takeaway-box', [
+  ['path', 's', { d: 'M4 9h16l-2 11a2 2 0 0 1-2 1.5H8A2 2 0 0 1 6 20z' }],
+  ['path', 'p', { d: 'M4 9 6 5.5h12L20 9z' }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M8 6c.5-3.4 7.5-3.4 8 0' }],
+])
+
+/** The `teapot` icon, in the food category. */
+export const TeapotIcon = /* #__PURE__ */ createIcon('teapot', [
+  ['ellipse', 's', { cx: 12, cy: 14.8, rx: 6.5, ry: 6 }],
+  ['path', 'p', { d: 'M8.5 8.8a3.5 2.8 0 0 1 7 0z' }],
+  ['circle', 'p', { cx: 12, cy: 4.8, r: 1.5 }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M6 14.5 3.2 11' }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M18 11.8h.3a2.8 2.8 0 0 1 0 5.6H18' }],
+])
+
+/** The `tomato` icon, in the food category. */
+export const TomatoIcon = /* #__PURE__ */ createIcon('tomato', [
+  ['ellipse', 's', { cx: 12, cy: 13.6, rx: 9, ry: 7.6 }],
+  ['path', 'p', { d: 'M12 13.2L11.1 9.5L7.2 9.7L10.5 7.7L9.1 4.2L12 6.6L14.9 4.2L13.5 7.7L16.8 9.7L12.9 9.5z' }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M12 7V3.4' }],
+])
+
+/** The `water-bottle` icon, in the food category. */
+export const WaterBottleIcon = /* #__PURE__ */ createIcon('water-bottle', [
+  ['rect', 's', { x: 7, y: 8.5, width: 10, height: 13, rx: 2.5 }],
+  ['rect', 'p', { x: 8, y: 4.5, width: 8, height: 3, rx: 1 }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M12 2.6v1' }],
+  ['path', 'pk', { strokeWidth: 2.2, d: 'M9.5 12.5h5M9.5 16.5h5' }],
+])
+
+/** The `watermelon` icon, in the food category. */
+export const WatermelonIcon = /* #__PURE__ */ createIcon('watermelon', [
+  ['path', 's', { d: 'M2.5 8.5h19a9.5 9.5 0 0 1-19 0z' }],
+  ['path', 'p', { fillRule: 'evenodd', d: 'M5.5 8.5h13a6.5 6.5 0 0 1-13 0zM8 11a1 1 0 1 0 2 0a1 1 0 1 0 -2 0zM14 11a1 1 0 1 0 2 0a1 1 0 1 0 -2 0zM11 13a1 1 0 1 0 2 0a1 1 0 1 0 -2 0z' }],
+])
+
+/** The `whisk` icon, in the food category. */
+export const WhiskIcon = /* #__PURE__ */ createIcon('whisk', [
+  ['rect', 's', { x: 9.8, y: 14, width: 4.4, height: 7.5, rx: 2.2 }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M12 13.5C7.5 10.5 7.5 3 12 3s4.5 7.5 0 10.5M12 3.5v9.5' }],
+])
+
+/** The `allergy` icon, in the health category. */
+export const AllergyIcon = /* #__PURE__ */ createIcon('allergy', [
+  ['circle', 's', { cx: 9, cy: 5.4, r: 2.6 }],
+  ['circle', 's', { cx: 12.6, cy: 9, r: 2.6 }],
+  ['circle', 's', { cx: 9, cy: 12.6, r: 2.6 }],
+  ['circle', 's', { cx: 5.4, cy: 9, r: 2.6 }],
+  ['circle', 'p', { cx: 9, cy: 9, r: 2 }],
+  ['circle', 'p', { cx: 17.4, cy: 13.4, r: 1.4 }],
+  ['circle', 'p', { cx: 14, cy: 18, r: 1.4 }],
+  ['circle', 'p', { cx: 19.4, cy: 19.4, r: 1.4 }],
+])
+
+/** The `ambulance` icon, in the health category. */
+export const AmbulanceIcon = /* #__PURE__ */ createIcon('ambulance', [
+  ['path', 's', { d: 'M2.5 6.5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v2h2.3a2 2 0 0 1 1.7 1l1.5 2.7c.3.4.5.9.5 1.3v3a1.5 1.5 0 0 1-1.5 1.5h-17A1.5 1.5 0 0 1 2.5 16.5z' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M9.5 7.8v5.4M6.8 10.5h5.4' }],
+  ['circle', 'p', { cx: 7, cy: 18.5, r: 2.4 }],
+  ['circle', 'p', { cx: 17, cy: 18.5, r: 2.4 }],
+])
+
+/** The `bacteria` icon, in the health category. */
+export const BacteriaIcon = /* #__PURE__ */ createIcon('bacteria', [
+  ['rect', 's', { x: 6, y: 8.2, width: 12, height: 7.6, rx: 3.8, transform: 'rotate(-45 12 12)' }],
+  ['circle', 'p', { cx: 10, cy: 12, r: 1.4, transform: 'rotate(-45 12 12)' }],
+  ['circle', 'p', { cx: 14, cy: 12, r: 1.4, transform: 'rotate(-45 12 12)' }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M18 12c1 0 1-1.2 2-1.2s1 1.2 2 1.2M6 12c-1 0-1 1.2-2 1.2S3 12 2 12', transform: 'rotate(-45 12 12)' }],
+])
+
+/** The `bandage` icon, in the health category. */
+export const BandageIcon = /* #__PURE__ */ createIcon('bandage', [
+  ['rect', 's', { x: 9, y: 13.6, width: 12.5, height: 4.4, rx: 1 }],
+  ['circle', 's', { cx: 9.5, cy: 10.5, r: 7.5 }],
+  ['circle', 'p', { cx: 9.5, cy: 10.5, r: 2.8 }],
+])
+
+/** The `blood-drop` icon, in the health category. */
+export const BloodDropIcon = /* #__PURE__ */ createIcon('blood-drop', [
+  ['path', 's', { d: 'M12 2.5c3.6 4.6 7.2 8.6 7.2 12.6a7.2 7.2 0 0 1-14.4 0c0-4 3.6-8 7.2-12.6z' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M12 12.2v6M9 15.2h6' }],
+])
+
+/** The `blood-pressure` icon, in the health category. */
+export const BloodPressureIcon = /* #__PURE__ */ createIcon('blood-pressure', [
+  ['circle', 's', { cx: 14, cy: 9.5, r: 7.5 }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M14 9.5l3.2-3.2' }],
+  ['circle', 'p', { cx: 14, cy: 9.5, r: 1.8 }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M14 17v1.3a2.2 2.2 0 0 1-2.2 2.2H9' }],
+  ['rect', 'p', { x: 2.5, y: 17.5, width: 6.5, height: 4, rx: 2 }],
+])
+
+/** The `body-pain` icon, in the health category. */
+export const BodyPainIcon = /* #__PURE__ */ createIcon('body-pain', [
+  ['path', 's', { d: 'M3.8 20.6C3.8 16.4 7.5 14 12 14s8.2 2.4 8.2 6.6a.9.9 0 0 1-.9.9H4.7a.9.9 0 0 1-.9-.9z' }],
+  ['circle', 's', { cx: 12, cy: 7.2, r: 4.4 }],
+  ['path', 'p', { d: 'M16.6 12.4l1 2.6 2.4-1.2-.6 2.6 2.4.8-2.4 1.2 1 2.4-2.6-.8-1 2.4-1-2.4-2.6.8 1-2.4-2.4-1.2 2.4-.8-.6-2.6 2.4 1.2z' }],
+])
+
+/** The `bone` icon, in the health category. */
+export const BoneIcon = /* #__PURE__ */ createIcon('bone', [
+  ['rect', 'p', { x: 4.6, y: 9.4, width: 14.8, height: 5.2, transform: 'rotate(-45 12 12)' }],
+  ['circle', 'p', { cx: 4.6, cy: 9.4, r: 2.6, transform: 'rotate(-45 12 12)' }],
+  ['circle', 'p', { cx: 4.6, cy: 14.6, r: 2.6, transform: 'rotate(-45 12 12)' }],
+  ['circle', 'p', { cx: 19.4, cy: 9.4, r: 2.6, transform: 'rotate(-45 12 12)' }],
+  ['circle', 'p', { cx: 19.4, cy: 14.6, r: 2.6, transform: 'rotate(-45 12 12)' }],
+])
+
+/** The `bone-broken` icon, in the health category. */
+export const BoneBrokenIcon = /* #__PURE__ */ createIcon('bone-broken', [
+  ['path', 'p', { d: 'M4.6 9.4h6.8l-1.2 1.6 1.4 1.4-1 2.2h-6z', transform: 'rotate(-45 12 12)' }],
+  ['path', 'p', { d: 'M12.6 14.6l1-2.2-1.4-1.4 1.2-1.6h6v5.2z', transform: 'rotate(-45 12 12)' }],
+  ['circle', 'p', { cx: 4.6, cy: 9.4, r: 2.6, transform: 'rotate(-45 12 12)' }],
+  ['circle', 'p', { cx: 4.6, cy: 14.6, r: 2.6, transform: 'rotate(-45 12 12)' }],
+  ['circle', 'p', { cx: 19.4, cy: 9.4, r: 2.6, transform: 'rotate(-45 12 12)' }],
+  ['circle', 'p', { cx: 19.4, cy: 14.6, r: 2.6, transform: 'rotate(-45 12 12)' }],
+])
+
+/** The `capsule` icon, in the health category. */
+export const CapsuleIcon = /* #__PURE__ */ createIcon('capsule', [
+  ['rect', 's', { x: 2.5, y: 7, width: 19, height: 10, rx: 5 }],
+  ['path', 'p', { d: 'M7.5 7h3.8v10H7.5a5 5 0 0 1 0-10z' }],
+  ['circle', 'p', { cx: 15.2, cy: 10.4, r: 1.2 }],
+  ['circle', 'p', { cx: 17.8, cy: 13.6, r: 1.2 }],
+  ['circle', 'p', { cx: 14.6, cy: 14.2, r: 1 }],
+])
+
+/** The `cough` icon, in the health category. */
+export const CoughIcon = /* #__PURE__ */ createIcon('cough', [
+  ['circle', 's', { cx: 10, cy: 12, r: 8 }],
+  ['path', 'pk', { strokeWidth: 2.2, d: 'M5.4 9.8a1.6 1.6 0 0 0 3 0M11.6 9.8a1.6 1.6 0 0 0 3 0' }],
+  ['circle', 'p', { cx: 10, cy: 15.4, r: 2 }],
+  ['path', 'pk', { strokeWidth: 2.2, d: 'M19.6 9.6c1.1 1.6 1.1 3.2 0 4.8' }],
+])
+
+/** The `crutch` icon, in the health category. */
+export const CrutchIcon = /* #__PURE__ */ createIcon('crutch', [
+  ['rect', 'p', { x: 7.8, y: 2.5, width: 8.4, height: 3, rx: 1.5, transform: 'rotate(18 12 12)' }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M9.2 6.6v4.6c0 1.6 1.2 3.4 2.8 4.8 1.6-1.4 2.8-3.2 2.8-4.8V6.6M9.4 10.6h5.2', transform: 'rotate(18 12 12)' }],
+  ['path', 'pk', { strokeWidth: 3, d: 'M12 16.6v4.8', transform: 'rotate(18 12 12)' }],
+])
+
+/** The `dna` icon, in the health category. */
+export const DnaIcon = /* #__PURE__ */ createIcon('dna', [
+  ['path', 'sk', { strokeWidth: 2.2, d: 'M8.8 4.4h6.4M9 12h6M8.8 19.6h6.4' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M7 2.6c0 5 10 4.6 10 9.4s-10 4.4-10 9.4M17 2.6c0 5-10 4.6-10 9.4s10 4.4 10 9.4' }],
+])
+
+/** The `doctor` icon, in the health category. */
+export const DoctorIcon = /* #__PURE__ */ createIcon('doctor', [
+  ['path', 's', { d: 'M3.8 20.6C3.8 16.4 7.5 14 12 14s8.2 2.4 8.2 6.6a.9.9 0 0 1-.9.9H4.7a.9.9 0 0 1-.9-.9z' }],
+  ['circle', 'p', { cx: 12, cy: 7.2, r: 4.4 }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M8.4 15.2v2.4a2.2 2.2 0 0 0 4.4 0M15.6 15.2v2' }],
+  ['circle', 'p', { cx: 15.6, cy: 19.2, r: 1.6 }],
+])
+
+/** The `dropper` icon, in the health category. */
+export const DropperIcon = /* #__PURE__ */ createIcon('dropper', [
+  ['path', 's', { d: 'M10 10.5h4v5.5l-1.2 2.6h-1.6L10 16z' }],
+  ['rect', 'p', { x: 9.2, y: 2, width: 5.6, height: 6, rx: 2.8 }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M8 9.4h8' }],
+  ['path', 'p', { d: 'M12 18.6c1 1.2 1.6 2 1.6 2.6a1.6 1.6 0 0 1-3.2 0c0-.6.6-1.4 1.6-2.6z' }],
+])
+
+/** The `ear` icon, in the health category. */
+export const EarIcon = /* #__PURE__ */ createIcon('ear', [
+  ['path', 's', { d: 'M12.6 2.5c4 0 6.9 3 6.9 6.9 0 2.8-1.4 4.3-2.6 5.5-1.1 1.1-1.4 2-1.7 3.6-.4 2-2 3-3.6 3a3.6 3.6 0 0 1-3.6-3.6c0-1.5.6-2.6 1-3.8C9.4 13 5.7 12.4 5.7 9.4c0-3.9 3-6.9 6.9-6.9z' }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M9.6 9.4a3 3 0 0 1 6 0c0 1.8-1.6 2.4-1.6 4.2' }],
+])
+
+/** The `eye-drops` icon, in the health category. */
+export const EyeDropsIcon = /* #__PURE__ */ createIcon('eye-drops', [
+  ['path', 's', { d: 'M2.5 17.2C4.7 14.1 8 12.6 12 12.6s7.3 1.5 9.5 4.6c-2.2 3.1-5.5 4.6-9.5 4.6s-7.3-1.5-9.5-4.6z' }],
+  ['circle', 'p', { cx: 12, cy: 17.2, r: 2.6 }],
+  ['path', 'p', { d: 'M12 2.5c1.8 2.4 3.2 4 3.2 5.6a3.2 3.2 0 0 1-6.4 0c0-1.6 1.4-3.2 3.2-5.6z' }],
+])
+
+/** The `fever` icon, in the health category. */
+export const FeverIcon = /* #__PURE__ */ createIcon('fever', [
+  ['circle', 's', { cx: 12, cy: 12, r: 9.6 }],
+  ['path', 'pk', { strokeWidth: 2.2, d: 'M6.8 9.6a1.8 1.8 0 0 0 3.4 0M13.2 9.6a1.8 1.8 0 0 0 3.4 0' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M11 15.4l9.4 4.6' }],
+  ['circle', 'p', { cx: 10.2, cy: 15, r: 2 }],
+])
+
+/** The `first-aid-kit` icon, in the health category. */
+export const FirstAidKitIcon = /* #__PURE__ */ createIcon('first-aid-kit', [
+  ['rect', 's', { x: 2.5, y: 6.5, width: 19, height: 14.5, rx: 2.5 }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M8.8 6.5V3.6h6.4v2.9' }],
+  ['path', 'pk', { strokeWidth: 3, d: 'M12 10.2v7.1M8.45 13.75h7.1' }],
+])
+
+/** The `foot` icon, in the health category. */
+export const FootIcon = /* #__PURE__ */ createIcon('foot', [
+  ['path', 's', { d: 'M10.2 9c3 0 5 2.4 5 6.2 0 4-1.6 6.3-4.2 6.3-2.4 0-4-2-4-5.2 0-1.8.4-2.8.4-4.2C7.4 10.4 8 9 10.2 9z' }],
+  ['circle', 'p', { cx: 14.2, cy: 5, r: 2.3 }],
+  ['circle', 'p', { cx: 10, cy: 4, r: 1.7 }],
+  ['circle', 'p', { cx: 6.4, cy: 5.8, r: 1.4 }],
+])
+
+/** The `glucose-meter` icon, in the health category. */
+export const GlucoseMeterIcon = /* #__PURE__ */ createIcon('glucose-meter', [
+  ['rect', 's', { x: 5.5, y: 2.5, width: 13, height: 15, rx: 2.5 }],
+  ['rect', 'p', { x: 8, y: 5, width: 8, height: 5, rx: 1 }],
+  ['path', 'p', { d: 'M12 11.6c1.1 1.3 1.9 2.3 1.9 3.2a1.9 1.9 0 0 1-3.8 0c0-.9.8-1.9 1.9-3.2z' }],
+  ['rect', 'p', { x: 10.2, y: 17.5, width: 3.6, height: 4, rx: 0.8 }],
+])
+
+/** The `hand-sanitiser` icon, in the health category. */
+export const HandSanitiserIcon = /* #__PURE__ */ createIcon('hand-sanitiser', [
+  ['rect', 's', { x: 6.5, y: 10, width: 11, height: 11.5, rx: 2.5 }],
+  ['rect', 'p', { x: 9.5, y: 7.4, width: 5, height: 2.6, rx: 0.8 }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M12 7.4V3.6h4.6' }],
+  ['path', 'p', { d: 'M12 12.6c1.2 1.4 2 2.4 2 3.4a2 2 0 0 1-4 0c0-1 .8-2 2-3.4z' }],
+])
+
+/** The `head-dizzy` icon, in the health category. */
+export const HeadDizzyIcon = /* #__PURE__ */ createIcon('head-dizzy', [
+  ['path', 's', { d: 'M12.6 2.5c4.4 0 7.6 3.2 7.6 7.6 0 2.4-.9 3.9-2 5.2v6.2H9.6v-2.8H7.4a1.6 1.6 0 0 1-1.6-1.6v-2.8l-1.6-.5a.8.8 0 0 1-.5-1.1l2.1-3.5C6 5.6 8.8 2.5 12.6 2.5z' }],
+  ['path', 'pk', { strokeWidth: 2.2, d: 'M13 9.6a1.2 1.2 0 1 1 1.2 1.2 2.6 2.6 0 0 1-2.6-2.6A3.6 3.6 0 0 1 15.2 4.6' }],
+])
+
+/** The `head-migraine` icon, in the health category. */
+export const HeadMigraineIcon = /* #__PURE__ */ createIcon('head-migraine', [
+  ['path', 's', { d: 'M12.6 2.5c4.4 0 7.6 3.2 7.6 7.6 0 2.4-.9 3.9-2 5.2v6.2H9.6v-2.8H7.4a1.6 1.6 0 0 1-1.6-1.6v-2.8l-1.6-.5a.8.8 0 0 1-.5-1.1l2.1-3.5C6 5.6 8.8 2.5 12.6 2.5z' }],
+  ['path', 'p', { d: 'M14.4 4.6 10 10.8h3l-1.8 5 4.8-6.6h-3l2-4.6z' }],
+])
+
+/** The `hearing-aid` icon, in the health category. */
+export const HearingAidIcon = /* #__PURE__ */ createIcon('hearing-aid', [
+  ['path', 's', { d: 'M10.2 5.5c3 0 5.2 2.2 5.2 5.2 0 2.1-1 3.2-1.9 4.1-.8.8-1 1.5-1.3 2.7-.3 1.6-1.5 2.4-2.7 2.4a2.7 2.7 0 0 1-2.7-2.7c0-1.1.4-1.9.7-2.8C7.4 13.6 4.6 13 4.6 10.7c0-3 2.6-5.2 5.6-5.2z' }],
+  ['path', 'pk', { strokeWidth: 3, d: 'M12.6 3.2a7.8 7.8 0 0 1 6.6 11' }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M12.6 3.2c-1.6.8-2 2.4-1.6 4.4' }],
+  ['circle', 'p', { cx: 10.4, cy: 9.8, r: 1.6 }],
+])
+
+/** The `heart-organ` icon, in the health category. */
+export const HeartOrganIcon = /* #__PURE__ */ createIcon('heart-organ', [
+  ['path', 's', { d: 'M8 7c1.8 0 3 1 4 1s2.2-1 4-1c3 0 5 2.4 5 5.8 0 4.6-4.8 8.7-9 8.7S3 17.4 3 12.8C3 9.4 5 7 8 7z' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M9.6 8V3.2M14 8.4V5.6a2.4 2.4 0 0 1 2.4-2.4h1.4' }],
+  ['path', 'pk', { strokeWidth: 2.2, d: 'M10.4 12.4c.4 2.6 1.6 4.6 3.8 6' }],
+])
+
+/** The `heart-pulse` icon, in the health category. */
+export const HeartPulseIcon = /* #__PURE__ */ createIcon('heart-pulse', [
+  ['path', 's', { d: 'M12 20.6s-8.6-5-8.6-11.1A4.8 4.8 0 0 1 12 6.5a4.8 4.8 0 0 1 8.6 3c0 6.1-8.6 11.1-8.6 11.1z' }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M2.8 12.6h4.2l1.8-3.2 3.2 6.2 2-3h7.2' }],
+])
+
+/** The `hospital-bed` icon, in the health category. */
+export const HospitalBedIcon = /* #__PURE__ */ createIcon('hospital-bed', [
+  ['rect', 's', { x: 3, y: 10.5, width: 18, height: 4.5, rx: 1.5 }],
+  ['rect', 'p', { x: 5.4, y: 6.6, width: 5.2, height: 3.4, rx: 1.4 }],
+  ['path', 'pk', { strokeWidth: 2.8, d: 'M3 3.8V17M21 8.4V17M3 15h18' }],
+  ['circle', 'p', { cx: 6.5, cy: 20, r: 1.8 }],
+  ['circle', 'p', { cx: 17.5, cy: 20, r: 1.8 }],
+])
+
+/** The `hot-water-bottle` icon, in the health category. */
+export const HotWaterBottleIcon = /* #__PURE__ */ createIcon('hot-water-bottle', [
+  ['path', 's', { d: 'M10 5.6h4v2h3a2.5 2.5 0 0 1 2.5 2.5v9A2.5 2.5 0 0 1 17 21.5H7A2.5 2.5 0 0 1 4.5 19v-9A2.5 2.5 0 0 1 7 7.6h3z' }],
+  ['rect', 'p', { x: 9, y: 2.5, width: 6, height: 2.8, rx: 1 }],
+  ['path', 'pk', { strokeWidth: 2.2, d: 'M8 12.4c1.3-1.2 2.7-1.2 4 0s2.7 1.2 4 0M8 16.6c1.3-1.2 2.7-1.2 4 0s2.7 1.2 4 0' }],
+])
+
+/** The `ice-pack` icon, in the health category. */
+export const IcePackIcon = /* #__PURE__ */ createIcon('ice-pack', [
+  ['path', 's', { d: 'M6.2 9h11.6a3 3 0 0 1 2.8 4c-1.4 4.6-4.4 8.5-8.6 8.5S4.8 17.6 3.4 13a3 3 0 0 1 2.8-4z' }],
+  ['rect', 'p', { x: 8.5, y: 2.5, width: 7, height: 4.6, rx: 1.2 }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M12 11.8v6.4M9.2 13.4l5.6 3.2M9.2 16.6l5.6-3.2' }],
+])
+
+/** The `inhaler` icon, in the health category. */
+export const InhalerIcon = /* #__PURE__ */ createIcon('inhaler', [
+  ['rect', 's', { x: 12.5, y: 2.5, width: 5.5, height: 9, rx: 1.5 }],
+  ['path', 'p', { d: 'M11.5 8.5h8a1.5 1.5 0 0 1 1.5 1.5v10a1.5 1.5 0 0 1-1.5 1.5h-12a2 2 0 0 1-2-2v-2.5a2 2 0 0 1 2-2h4z' }],
+  ['circle', 's', { cx: 3.6, cy: 16, r: 1.2 }],
+  ['circle', 's', { cx: 3.6, cy: 20, r: 1.2 }],
+])
+
+/** The `kidneys` icon, in the health category. */
+export const KidneysIcon = /* #__PURE__ */ createIcon('kidneys', [
+  ['path', 's', { d: 'M6.6 3.5c-2.6 0-4.1 3-4.1 6.6s1.6 6.6 4.2 6.6c1.8 0 2.8-1.2 2.8-2.6 0-1.4-1.2-2-1.2-4s1.2-2.6 1.2-4.1C9.5 4.6 8.4 3.5 6.6 3.5z' }],
+  ['path', 's', { d: 'M17.4 3.5c2.6 0 4.1 3 4.1 6.6s-1.6 6.6-4.2 6.6c-1.8 0-2.8-1.2-2.8-2.6 0-1.4 1.2-2 1.2-4s-1.2-2.6-1.2-4.1c0-1.4 1.1-2.5 2.9-2.5z' }],
+  ['path', 'pk', { strokeWidth: 2.2, d: 'M8.4 10.2c1.4 0 2 .8 2 2.2v9M15.6 10.2c-1.4 0-2 .8-2 2.2v9' }],
+])
+
+/** The `knee` icon, in the health category. */
+export const KneeIcon = /* #__PURE__ */ createIcon('knee', [
+  ['path', 's', { d: 'M8 2.4 16.5 8.3a2.7 2.7 0 0 1-3 4.4L5 6.8a2.7 2.7 0 0 1 3-4.4z' }],
+  ['path', 's', { d: 'M17.2 11.2 14.7 19.2a2.3 2.3 0 0 1-4.4-1.4l2.5-8a2.3 2.3 0 0 1 4.4 1.4z' }],
+  ['rect', 's', { x: 10.5, y: 17.4, width: 9.5, height: 4, rx: 2 }],
+  ['circle', 'p', { cx: 18, cy: 8.8, r: 2.2 }],
+])
+
+/** The `liver` icon, in the health category. */
+export const LiverIcon = /* #__PURE__ */ createIcon('liver', [
+  ['path', 's', { d: 'M2.5 8.6c0-1.6 1.2-2.6 3-2.8 4-.5 8-.8 11.6-.8 2.8 0 4.4 1.2 4.4 3.2 0 4.6-5 9.4-10.4 11.4-1 .4-1.7-.3-1.8-1.3-.2-2.2-1.6-3.6-3.6-4.8C3.8 12.4 2.5 10.6 2.5 8.6z' }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M13.6 7.4 11.6 13' }],
+])
+
+/** The `lungs` icon, in the health category. */
+export const LungsIcon = /* #__PURE__ */ createIcon('lungs', [
+  ['path', 's', { d: 'M10 9.2C9 7.4 7.6 6.2 6.3 6.2 3.9 6.2 2.5 10.4 2.5 15c0 3.1.8 5 2.8 5 2.4 0 4.7-1.1 4.7-3.6z' }],
+  ['path', 's', { d: 'M14 9.2c1-1.8 2.4-3 3.7-3 2.4 0 3.8 4.2 3.8 8.8 0 3.1-.8 5-2.8 5-2.4 0-4.7-1.1-4.7-3.6z' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M12 2.6v8.6l-3 2.4M12 11.2l3 2.4' }],
+])
+
+/** The `mask-medical` icon, in the health category. */
+export const MaskMedicalIcon = /* #__PURE__ */ createIcon('mask-medical', [
+  ['rect', 's', { x: 5.5, y: 6.5, width: 13, height: 11, rx: 2.5 }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M8.5 10h7M8.5 14h7' }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M5.5 8.4c-3.2 0-3.2 7.2 0 7.2M18.5 8.4c3.2 0 3.2 7.2 0 7.2' }],
+])
+
+/** The `medical-cross` icon, in the health category. */
+export const MedicalCrossIcon = /* #__PURE__ */ createIcon('medical-cross', [
+  ['circle', 's', { cx: 12, cy: 12, r: 9.8 }],
+  ['path', 'p', { d: 'M10 5h4a1 1 0 0 1 1 1v3h3a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1h-3v3a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1v-3H6a1 1 0 0 1-1-1v-4a1 1 0 0 1 1-1h3V6a1 1 0 0 1 1-1z' }],
+])
+
+/** The `medical-record` icon, in the health category. */
+export const MedicalRecordIcon = /* #__PURE__ */ createIcon('medical-record', [
+  ['rect', 's', { x: 4, y: 4, width: 16, height: 17.5, rx: 2 }],
+  ['rect', 'p', { x: 8.5, y: 2.5, width: 7, height: 3.6, rx: 1.2 }],
+  ['path', 'pk', { strokeWidth: 2.2, d: 'M6.4 13.4h2.6l1.4-3 2.6 5.6 1.4-2.6h3.6' }],
+])
+
+/** The `muscle` icon, in the health category. */
+export const MuscleIcon = /* #__PURE__ */ createIcon('muscle', [
+  ['path', 's', { d: 'M2.5 14.6c1-1.2 2-2 3.2-2.6C7 8.8 9.6 7.4 12 8c.8.2 1.4.7 1.8 1.4V7.4h6.4v7.8c0 3.4-2.4 6-5.6 6.3H4a1.5 1.5 0 0 1-1.5-1.5z' }],
+  ['rect', 'p', { x: 13.4, y: 2.5, width: 7.2, height: 5.6, rx: 2.4 }],
+  ['path', 'pk', { strokeWidth: 2.2, d: 'M7.4 16c1.4-2 3.6-2.6 5.8-1.6' }],
+])
+
+/** The `nausea` icon, in the health category. */
+export const NauseaIcon = /* #__PURE__ */ createIcon('nausea', [
+  ['circle', 's', { cx: 12, cy: 12, r: 9.6 }],
+  ['path', 'pk', { strokeWidth: 2.2, d: 'M7 9.2l3 1M17 9.2l-3 1' }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M7.4 16c1-1.2 2-1.2 3 0s2 1.2 3 0 2-1.2 3 0' }],
+])
+
+/** The `nebuliser` icon, in the health category. */
+export const NebuliserIcon = /* #__PURE__ */ createIcon('nebuliser', [
+  ['path', 's', { d: 'M12 2.5c2.4 0 3.6 1.4 4.4 3.4l1.8 4.6c.7 1.8-.6 3.5-2.5 3.5H8.3c-1.9 0-3.2-1.7-2.5-3.5l1.8-4.6C8.4 3.9 9.6 2.5 12 2.5z' }],
+  ['rect', 'p', { x: 9.2, y: 15.4, width: 5.6, height: 4.6, rx: 1.4 }],
+  ['path', 'pk', { strokeWidth: 2.2, d: 'M14.8 17.7h2.6a2 2 0 0 1 2 2v1.8' }],
+])
+
+/** The `nose` icon, in the health category. */
+export const NoseIcon = /* #__PURE__ */ createIcon('nose', [
+  ['path', 's', { d: 'M10.4 2.8h3.2l1.2 8.4c.3 1.6 1.2 2.2 2.4 3 2 1.4 1.4 5-1.4 5.2-1.2 0-2-.8-3.8-.8s-2.6.8-3.8.8c-2.8-.2-3.4-3.8-1.4-5.2 1.2-.8 2.1-1.4 2.4-3z' }],
+  ['ellipse', 'p', { cx: 9.4, cy: 16.2, rx: 1.4, ry: 1.1 }],
+  ['ellipse', 'p', { cx: 14.6, cy: 16.2, rx: 1.4, ry: 1.1 }],
+])
+
+/** The `nurse` icon, in the health category. */
+export const NurseIcon = /* #__PURE__ */ createIcon('nurse', [
+  ['path', 's', { d: 'M3.8 20.6C3.8 16.4 7.5 14 12 14s8.2 2.4 8.2 6.6a.9.9 0 0 1-.9.9H4.7a.9.9 0 0 1-.9-.9z' }],
+  ['circle', 's', { cx: 12, cy: 8.6, r: 4.4 }],
+  ['path', 'p', { fillRule: 'evenodd', d: 'M7 3.6c1.4-.8 3.2-1.2 5-1.2s3.6.4 5 1.2l-.8 3.6H7.8zM11.1 3.4v.9h-.9v1.2h.9v.9h1.8v-.9h.9V4.3h-.9v-.9z' }],
+])
+
+/** The `pain-scale` icon, in the health category. */
+export const PainScaleIcon = /* #__PURE__ */ createIcon('pain-scale', [
+  ['path', 'sk', { strokeWidth: 3, d: 'M4 16.5a8 8 0 0 1 2.6-5.9M9.4 9a8 8 0 0 1 5.2 0' }],
+  ['path', 'pk', { strokeWidth: 3, d: 'M17.4 10.6A8 8 0 0 1 20 16.5' }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M12 16.5l4-4' }],
+  ['circle', 'p', { cx: 12, cy: 16.5, r: 2.2 }],
+])
+
+/** The `pill` icon, in the health category. */
+export const PillIcon = /* #__PURE__ */ createIcon('pill', [
+  ['rect', 's', { x: 8, y: 3, width: 8, height: 18, rx: 4, transform: 'rotate(45 12 12)' }],
+  ['path', 'p', { d: 'M8 12h8v5a4 4 0 0 1-8 0z', transform: 'rotate(45 12 12)' }],
+])
+
+/** The `pill-bottle` icon, in the health category. */
+export const PillBottleIcon = /* #__PURE__ */ createIcon('pill-bottle', [
+  ['rect', 's', { x: 5.5, y: 8.5, width: 13, height: 13, rx: 2.5 }],
+  ['rect', 'p', { x: 4.5, y: 2.5, width: 15, height: 4.5, rx: 1.5 }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M12 12v6M9 15h6' }],
+])
+
+/** The `pill-organiser` icon, in the health category. */
+export const PillOrganiserIcon = /* #__PURE__ */ createIcon('pill-organiser', [
+  ['rect', 'p', { x: 2.5, y: 4, width: 19, height: 3, rx: 1.5 }],
+  ['rect', 's', { x: 2.5, y: 10, width: 5.4, height: 10, rx: 1.5 }],
+  ['rect', 's', { x: 9.3, y: 10, width: 5.4, height: 10, rx: 1.5 }],
+  ['rect', 's', { x: 16.1, y: 10, width: 5.4, height: 10, rx: 1.5 }],
+  ['circle', 'p', { cx: 5.2, cy: 15, r: 1.6 }],
+  ['circle', 'p', { cx: 12, cy: 15, r: 1.6 }],
+])
+
+/** The `pills` icon, in the health category. */
+export const PillsIcon = /* #__PURE__ */ createIcon('pills', [
+  ['circle', 's', { cx: 8.2, cy: 15.8, r: 5.7 }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M5.6 18.4l5.2-5.2' }],
+  ['rect', 's', { x: 13.2, y: 1.2, width: 6, height: 12.8, rx: 3, transform: 'rotate(45 12 12)' }],
+  ['path', 'p', { d: 'M13.2 7.6h6v3.4a3 3 0 0 1-6 0z', transform: 'rotate(45 12 12)' }],
+])
+
+/** The `plaster` icon, in the health category. */
+export const PlasterIcon = /* #__PURE__ */ createIcon('plaster', [
+  ['rect', 's', { x: 7.5, y: 1.8, width: 9, height: 20.4, rx: 3, transform: 'rotate(45 12 12)' }],
+  ['rect', 'p', { x: 8.8, y: 8.2, width: 6.4, height: 7.6, rx: 1.2, transform: 'rotate(45 12 12)' }],
+])
+
+/** The `prescription` icon, in the health category. */
+export const PrescriptionIcon = /* #__PURE__ */ createIcon('prescription', [
+  ['rect', 's', { x: 4.5, y: 2.5, width: 15, height: 19, rx: 2 }],
+  ['path', 'p', { d: 'M10.8 5h2.4v2.2h2.2v2.4h-2.2v2.2h-2.4V9.6H8.6V7.2h2.2z' }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M8 15h8M8 18.4h5' }],
+])
+
+/** The `pulse-oximeter` icon, in the health category. */
+export const PulseOximeterIcon = /* #__PURE__ */ createIcon('pulse-oximeter', [
+  ['rect', 's', { x: 2.5, y: 9.5, width: 12, height: 5, rx: 2.5 }],
+  ['path', 'p', { fillRule: 'evenodd', d: 'M11.5 5h7a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3h-7a3 3 0 0 1-3-3V8a3 3 0 0 1 3-3zM12 7.6v3h6v-3z' }],
+])
+
+/** The `rollator` icon, in the health category. */
+export const RollatorIcon = /* #__PURE__ */ createIcon('rollator', [
+  ['path', 's', { d: 'M7.4 12.6h7l1.8 2.4H7z' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M3.2 4h4.6L6.4 16.6' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M9.6 10.6l7.6 6' }],
+  ['rect', 'p', { x: 6.2, y: 9.2, width: 8, height: 2.6, rx: 1 }],
+  ['circle', 'p', { cx: 6, cy: 19.2, r: 2.3 }],
+  ['circle', 'p', { cx: 18, cy: 19.2, r: 2.3 }],
+])
+
+/** The `sneeze` icon, in the health category. */
+export const SneezeIcon = /* #__PURE__ */ createIcon('sneeze', [
+  ['circle', 's', { cx: 10, cy: 12, r: 8 }],
+  ['path', 'pk', { strokeWidth: 2.2, d: 'M5.6 8.4l2.4 1.4-2.4 1.4M14.4 8.4 12 9.8l2.4 1.4' }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M8 15.4h4' }],
+  ['circle', 'p', { cx: 19.8, cy: 10.6, r: 1.2 }],
+  ['circle', 'p', { cx: 20.6, cy: 14.6, r: 1.2 }],
+  ['circle', 'p', { cx: 18.6, cy: 18, r: 1.2 }],
+])
+
+/** The `spine` icon, in the health category. */
+export const SpineIcon = /* #__PURE__ */ createIcon('spine', [
+  ['path', 'sk', { strokeWidth: 3, d: 'M11 2.6c0 3.2 2 5.6 2 9.4s-2 6.2-2 9.4' }],
+  ['rect', 'p', { x: 7, y: 2.5, width: 8, height: 2.7, rx: 1.2 }],
+  ['rect', 'p', { x: 7.8, y: 6.6, width: 9, height: 2.7, rx: 1.2 }],
+  ['rect', 'p', { x: 8, y: 10.7, width: 10, height: 2.7, rx: 1.2 }],
+  ['rect', 'p', { x: 7.2, y: 14.8, width: 9, height: 2.7, rx: 1.2 }],
+  ['rect', 'p', { x: 7, y: 18.9, width: 8, height: 2.7, rx: 1.2 }],
+])
+
+/** The `stethoscope` icon, in the health category. */
+export const StethoscopeIcon = /* #__PURE__ */ createIcon('stethoscope', [
+  ['circle', 's', { cx: 18, cy: 12.5, r: 3.8 }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M4.5 3.5v5a5 5 0 0 0 10 0v-5' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M9.5 13.5v2a4.2 4.2 0 0 0 8.4 0' }],
+  ['circle', 'p', { cx: 18, cy: 12.5, r: 2 }],
+])
+
+/** The `stomach` icon, in the health category. */
+export const StomachIcon = /* #__PURE__ */ createIcon('stomach', [
+  ['path', 's', { d: 'M10.5 9c1.5-1 3-1.4 4.6-1.4 3.4 0 6 2.8 6 6.4 0 4.4-3.6 7.5-8.2 7.5-3 0-5.6-1.4-6.4-3.8-.4-1.2.4-2.2 1.6-2 1.4.3 2.8.2 3.6-.6.8-.8.6-2-.2-3C10.6 11 10 10 10.5 9z' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M8.4 2.6v3.4c0 1.6.8 2.6 2.4 3.2' }],
+])
+
+/** The `syringe` icon, in the health category. */
+export const SyringeIcon = /* #__PURE__ */ createIcon('syringe', [
+  ['rect', 's', { x: 8.5, y: 5.5, width: 7, height: 11, rx: 1.5, transform: 'rotate(45 12 12)' }],
+  ['rect', 'p', { x: 8.5, y: 11, width: 7, height: 5.5, rx: 1.5, transform: 'rotate(45 12 12)' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M12 5.5V2.6M9.4 2.6h5.2M7.4 5.5h9.2', transform: 'rotate(45 12 12)' }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M12 16.5v5', transform: 'rotate(45 12 12)' }],
+])
+
+/** The `thermometer-fever` icon, in the health category. */
+export const ThermometerFeverIcon = /* #__PURE__ */ createIcon('thermometer-fever', [
+  ['rect', 's', { x: 5, y: 2.5, width: 6, height: 13, rx: 3 }],
+  ['circle', 's', { cx: 8, cy: 17.4, r: 4.6 }],
+  ['circle', 'p', { cx: 8, cy: 17.4, r: 2.5 }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M8 16.5V5.5' }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M15.6 16c-1.3-1.5-1.3-2.7 0-4.2s1.3-2.7 0-4.2M19.8 16c-1.3-1.5-1.3-2.7 0-4.2s1.3-2.7 0-4.2' }],
+])
+
+/** The `tooth` icon, in the health category. */
+export const ToothIcon = /* #__PURE__ */ createIcon('tooth', [
+  ['path', 's', { d: 'M7.6 3C5 3 3.5 5 3.5 7.6c0 2.5 1 4 1.5 6 .6 2.4.9 7.9 3.2 7.9 2 0 1.6-5.4 3.8-5.4s1.8 5.4 3.8 5.4c2.3 0 2.6-5.5 3.2-7.9.5-2 1.5-3.5 1.5-6C20.5 5 19 3 16.4 3c-2 0-2.7 1-4.4 1S9.6 3 7.6 3z' }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M7.4 7.8c1.4-.9 3-.9 4.6 0' }],
+])
+
+/** The `vaccine-vial` icon, in the health category. */
+export const VaccineVialIcon = /* #__PURE__ */ createIcon('vaccine-vial', [
+  ['path', 's', { d: 'M9.5 7h5v1.6l1.8 1.6c.5.5.8 1.1.8 1.8v7.5a2 2 0 0 1-2 2H8.9a2 2 0 0 1-2-2V12c0-.7.3-1.3.8-1.8l1.8-1.6z' }],
+  ['rect', 'p', { x: 8.5, y: 2.5, width: 7, height: 3.6, rx: 1 }],
+  ['path', 'p', { d: 'M6.9 14.4h10.2v5.1a2 2 0 0 1-2 2H8.9a2 2 0 0 1-2-2z' }],
+])
+
+/** The `virus` icon, in the health category. */
+export const VirusIcon = /* #__PURE__ */ createIcon('virus', [
+  ['circle', 's', { cx: 12, cy: 12, r: 6 }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M12 6V4', transform: 'rotate(0 12 12)' }],
+  ['circle', 'p', { cx: 12, cy: 3.6, r: 1.6, transform: 'rotate(0 12 12)' }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M12 6V4', transform: 'rotate(45 12 12)' }],
+  ['circle', 'p', { cx: 12, cy: 3.6, r: 1.6, transform: 'rotate(45 12 12)' }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M12 6V4', transform: 'rotate(90 12 12)' }],
+  ['circle', 'p', { cx: 12, cy: 3.6, r: 1.6, transform: 'rotate(90 12 12)' }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M12 6V4', transform: 'rotate(135 12 12)' }],
+  ['circle', 'p', { cx: 12, cy: 3.6, r: 1.6, transform: 'rotate(135 12 12)' }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M12 6V4', transform: 'rotate(180 12 12)' }],
+  ['circle', 'p', { cx: 12, cy: 3.6, r: 1.6, transform: 'rotate(180 12 12)' }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M12 6V4', transform: 'rotate(225 12 12)' }],
+  ['circle', 'p', { cx: 12, cy: 3.6, r: 1.6, transform: 'rotate(225 12 12)' }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M12 6V4', transform: 'rotate(270 12 12)' }],
+  ['circle', 'p', { cx: 12, cy: 3.6, r: 1.6, transform: 'rotate(270 12 12)' }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M12 6V4', transform: 'rotate(315 12 12)' }],
+  ['circle', 'p', { cx: 12, cy: 3.6, r: 1.6, transform: 'rotate(315 12 12)' }],
+  ['circle', 'p', { cx: 10.4, cy: 10.6, r: 1.4 }],
+  ['circle', 'p', { cx: 13.8, cy: 13.6, r: 1.2 }],
+])
+
+/** The `walking-stick` icon, in the health category. */
+export const WalkingStickIcon = /* #__PURE__ */ createIcon('walking-stick', [
+  ['path', 'pk', { strokeWidth: 3, d: 'M14.5 19V7.5a3.5 3.5 0 0 0-7 0v1.5' }],
+  ['rect', 'p', { x: 12.5, y: 18.5, width: 4, height: 3, rx: 1 }],
+])
+
+/** The `weight-scale` icon, in the health category. */
+export const WeightScaleIcon = /* #__PURE__ */ createIcon('weight-scale', [
+  ['rect', 's', { x: 3, y: 3, width: 18, height: 18, rx: 4 }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M7.6 11a4.4 4.4 0 0 1 8.8 0' }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M12 11l1.6-2.4' }],
+])
+
+/** The `x-ray` icon, in the health category. */
+export const XRayIcon = /* #__PURE__ */ createIcon('x-ray', [
+  ['rect', 's', { x: 2.5, y: 3, width: 19, height: 18, rx: 2.5 }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M12 6v12' }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M6.4 9.2c1.6-1 3-1 4.2-.4M17.6 9.2c-1.6-1-3-1-4.2-.4M6.4 13c1.6-1 3-1 4.2-.4M17.6 13c-1.6-1-3-1-4.2-.4M7.2 16.6c1.2-.6 2.4-.6 3.4-.2M16.8 16.6c-1.2-.6-2.4-.6-3.4-.2' }],
+])
+
+/** The `air-conditioner` icon, in the household category. */
+export const AirConditionerIcon = /* #__PURE__ */ createIcon('air-conditioner', [
+  ['rect', 's', { x: 2.5, y: 4, width: 19, height: 9.5, rx: 2.5 }],
+  ['rect', 'p', { x: 5, y: 10, width: 14, height: 2, rx: 1 }],
+  ['circle', 'p', { cx: 17.6, cy: 7, r: 1.2 }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M7.5 16.5 6.5 20M12 16.5V20.5M16.5 16.5l1 3.5' }],
+])
+
+/** The `armchair` icon, in the household category. */
+export const ArmchairIcon = /* #__PURE__ */ createIcon('armchair', [
+  ['rect', 's', { x: 7, y: 3, width: 10, height: 10, rx: 2.5 }],
+  ['rect', 's', { x: 7, y: 13.5, width: 10, height: 4.5, rx: 1 }],
+  ['rect', 'p', { x: 4, y: 9.5, width: 4.2, height: 9, rx: 2 }],
+  ['rect', 'p', { x: 15.8, y: 9.5, width: 4.2, height: 9, rx: 2 }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M6 19.5v1.5M18 19.5v1.5' }],
+])
+
+/** The `bed-double` icon, in the household category. */
+export const BedDoubleIcon = /* #__PURE__ */ createIcon('bed-double', [
+  ['rect', 's', { x: 3.5, y: 2.5, width: 17, height: 19, rx: 2 }],
+  ['rect', 'p', { x: 5.5, y: 4.5, width: 5.5, height: 3.6, rx: 1.5 }],
+  ['rect', 'p', { x: 13, y: 4.5, width: 5.5, height: 3.6, rx: 1.5 }],
+  ['rect', 'p', { x: 3.5, y: 11, width: 17, height: 10.5, rx: 2 }],
+])
+
+/** The `bin-pedal` icon, in the household category. */
+export const BinPedalIcon = /* #__PURE__ */ createIcon('bin-pedal', [
+  ['rect', 's', { x: 5, y: 9, width: 14, height: 12.5, rx: 2 }],
+  ['path', 'p', { d: 'M4 8a8 4.5 0 0 1 16 0z' }],
+  ['rect', 'p', { x: 10, y: 2.5, width: 4, height: 2.4, rx: 1 }],
+  ['rect', 'p', { x: 9, y: 18, width: 6, height: 2.4, rx: 1 }],
+])
+
+/** The `blender` icon, in the household category. */
+export const BlenderIcon = /* #__PURE__ */ createIcon('blender', [
+  ['path', 's', { d: 'M6.5 5h11l-2 9.5h-7z' }],
+  ['rect', 'p', { x: 5.5, y: 2.5, width: 13, height: 2.6, rx: 1.2 }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M10 11h4' }],
+  ['rect', 'p', { x: 6.5, y: 15.5, width: 11, height: 6, rx: 2 }],
+])
+
+/** The `bookshelf` icon, in the household category. */
+export const BookshelfIcon = /* #__PURE__ */ createIcon('bookshelf', [
+  ['rect', 's', { x: 3, y: 2.5, width: 18, height: 19, rx: 2 }],
+  ['rect', 'p', { x: 5.5, y: 4.5, width: 2.4, height: 6, rx: 1 }],
+  ['rect', 'p', { x: 9.3, y: 5.5, width: 2.4, height: 5, rx: 1 }],
+  ['path', 'p', { d: 'M13.4 10.5 15.6 4.4l2.3.8-1.9 5.3z' }],
+  ['rect', 'p', { x: 5.5, y: 13.5, width: 2.4, height: 6, rx: 1 }],
+  ['rect', 'p', { x: 9.3, y: 14, width: 2.4, height: 5.5, rx: 1 }],
+  ['rect', 'p', { x: 13.1, y: 13.5, width: 2.4, height: 6, rx: 1 }],
+  ['rect', 'p', { x: 16.9, y: 15, width: 2.4, height: 4.5, rx: 1 }],
+])
+
+/** The `broom` icon, in the household category. */
+export const BroomIcon = /* #__PURE__ */ createIcon('broom', [
+  ['path', 'sk', { strokeWidth: 2.8, d: 'M12 2.5V10' }],
+  ['path', 'p', { d: 'M8.8 11.5h6.4l3.8 10H5z' }],
+])
+
+/** The `bucket` icon, in the household category. */
+export const BucketIcon = /* #__PURE__ */ createIcon('bucket', [
+  ['path', 's', { d: 'M5 10h14l-1.5 9.8a2 2 0 0 1-2 1.7h-7a2 2 0 0 1-2-1.7z' }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M5.5 8.5a6.5 6 0 0 1 13 0' }],
+  ['rect', 'p', { x: 3.5, y: 8, width: 17, height: 3, rx: 1.5 }],
+])
+
+/** The `clothes-line` icon, in the household category. */
+export const ClothesLineIcon = /* #__PURE__ */ createIcon('clothes-line', [
+  ['rect', 's', { x: 4, y: 6.8, width: 6.5, height: 11, rx: 1.5 }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M2.5 4.5Q12 7.5 21.5 4.5' }],
+  ['path', 'p', { d: 'M13.5 7.5h1.5a1.5 1.5 0 0 0 3 0h1.5l2 3-2 1V18h-6v-6.5l-2-1z' }],
+])
+
+/** The `clothes-peg` icon, in the household category. */
+export const ClothesPegIcon = /* #__PURE__ */ createIcon('clothes-peg', [
+  ['rect', 's', { x: 7.6, y: 3, width: 4.1, height: 18, rx: 1.5, transform: 'rotate(35 12 12)' }],
+  ['rect', 's', { x: 12.3, y: 3, width: 4.1, height: 18, rx: 1.5, transform: 'rotate(35 12 12)' }],
+  ['circle', 'pk', { strokeWidth: 2.6, cx: 12, cy: 12, r: 2.8 }],
+])
+
+/** The `cot` icon, in the household category. */
+export const CotIcon = /* #__PURE__ */ createIcon('cot', [
+  ['rect', 's', { x: 4, y: 6, width: 16, height: 11 }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M8 6v11M12 6v11M16 6v11' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M4 3v18.5M20 3v18.5M4 6h16M4 17h16' }],
+])
+
+/** The `curtains` icon, in the household category. */
+export const CurtainsIcon = /* #__PURE__ */ createIcon('curtains', [
+  ['path', 's', { d: 'M3.5 5.5H10c0 5-1 10-3.5 16h-3z' }],
+  ['path', 's', { d: 'M20.5 5.5H14c0 5 1 10 3.5 16h3z' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M2.5 3h19' }],
+  ['rect', 'p', { x: 2.5, y: 12.5, width: 6.5, height: 2.6, rx: 1.3 }],
+  ['rect', 'p', { x: 15, y: 12.5, width: 6.5, height: 2.6, rx: 1.3 }],
+])
+
+/** The `dining-table` icon, in the household category. */
+export const DiningTableIcon = /* #__PURE__ */ createIcon('dining-table', [
+  ['rect', 's', { x: 3.5, y: 3, width: 5.5, height: 8.5, rx: 2 }],
+  ['rect', 's', { x: 15, y: 3, width: 5.5, height: 8.5, rx: 2 }],
+  ['rect', 'p', { x: 2.5, y: 10.5, width: 19, height: 3, rx: 1.5 }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M6 14v7M18 14v7' }],
+])
+
+/** The `dishwasher` icon, in the household category. */
+export const DishwasherIcon = /* #__PURE__ */ createIcon('dishwasher', [
+  ['rect', 's', { x: 3, y: 2.5, width: 18, height: 19, rx: 2.5 }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M7.5 8h9' }],
+  ['path', 'p', { d: 'M12 11.5c1.9 2.3 3.2 4 3.2 5.3a3.2 3.2 0 0 1-6.4 0c0-1.3 1.3-3 3.2-5.3z' }],
+])
+
+/** The `door` icon, in the household category. */
+export const DoorIcon = /* #__PURE__ */ createIcon('door', [
+  ['rect', 's', { x: 6, y: 3.5, width: 12, height: 17 }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M5 20.5V4.5a1.5 1.5 0 0 1 1.5-1.5h11A1.5 1.5 0 0 1 19 4.5v16M3 20.5h18' }],
+  ['circle', 'p', { cx: 15.3, cy: 12, r: 1.5 }],
+])
+
+/** The `dresser` icon, in the household category. */
+export const DresserIcon = /* #__PURE__ */ createIcon('dresser', [
+  ['rect', 's', { x: 3, y: 2.5, width: 18, height: 5, rx: 1.5 }],
+  ['rect', 's', { x: 3, y: 8.5, width: 18, height: 5, rx: 1.5 }],
+  ['rect', 's', { x: 3, y: 14.5, width: 18, height: 5, rx: 1.5 }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M10.5 5h3M10.5 11h3M10.5 17h3' }],
+  ['rect', 'p', { x: 4.5, y: 19.5, width: 3, height: 2, rx: 1 }],
+  ['rect', 'p', { x: 16.5, y: 19.5, width: 3, height: 2, rx: 1 }],
+])
+
+/** The `drill` icon, in the household category. */
+export const DrillIcon = /* #__PURE__ */ createIcon('drill', [
+  ['path', 's', { d: 'M4.5 5h10a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-3l-.8 5.5H6.5l.9-5.5H4.5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z' }],
+  ['rect', 'p', { x: 16.5, y: 6.5, width: 3, height: 5, rx: 1 }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M19.5 9h1.5' }],
+  ['rect', 'p', { x: 4, y: 18.5, width: 9, height: 3, rx: 1 }],
+])
+
+/** The `dryer` icon, in the household category. */
+export const DryerIcon = /* #__PURE__ */ createIcon('dryer', [
+  ['rect', 's', { x: 3, y: 2.5, width: 18, height: 19, rx: 2.5 }],
+  ['rect', 'p', { x: 5.5, y: 4.6, width: 13, height: 2.4, rx: 1.2 }],
+  ['circle', 'pk', { strokeWidth: 2.4, cx: 12, cy: 14, r: 5 }],
+  ['circle', 'p', { cx: 12, cy: 14, r: 2.2 }],
+])
+
+/** The `duster` icon, in the household category. */
+export const DusterIcon = /* #__PURE__ */ createIcon('duster', [
+  ['path', 'sk', { strokeWidth: 3, d: 'M12 12V3.5M12 12 7 5M12 12l5-7M12 12 4.5 9M12 12l7.5-3' }],
+  ['rect', 'p', { x: 9.8, y: 11.5, width: 4.4, height: 3.6, rx: 1.2 }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M12 15v6.5' }],
+])
+
+/** The `fan` icon, in the household category. */
+export const FanIcon = /* #__PURE__ */ createIcon('fan', [
+  ['circle', 's', { cx: 12, cy: 12, r: 9.6 }],
+  ['path', 'p', { d: 'M12 10C9.8 9 9.4 5.6 11.3 4c2.6-.4 3.6 3.4.7 6z' }],
+  ['path', 'p', { transform: 'rotate(120 12 12)', d: 'M12 10C9.8 9 9.4 5.6 11.3 4c2.6-.4 3.6 3.4.7 6z' }],
+  ['path', 'p', { transform: 'rotate(240 12 12)', d: 'M12 10C9.8 9 9.4 5.6 11.3 4c2.6-.4 3.6 3.4.7 6z' }],
+  ['circle', 'p', { cx: 12, cy: 12, r: 2 }],
+])
+
+/** The `fridge` icon, in the household category. */
+export const FridgeIcon = /* #__PURE__ */ createIcon('fridge', [
+  ['rect', 's', { x: 5, y: 2.5, width: 14, height: 6.5, rx: 2 }],
+  ['rect', 's', { x: 5, y: 10.2, width: 14, height: 11.3, rx: 2 }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M8.2 4.8v1.9M8.2 12.6v4.4' }],
+])
+
+/** The `groceries` icon, in the household category. */
+export const GroceriesIcon = /* #__PURE__ */ createIcon('groceries', [
+  ['path', 's', { d: 'M4.5 10h15l-1 10a1.5 1.5 0 0 1-1.5 1.5H7A1.5 1.5 0 0 1 5.5 20z' }],
+  ['path', 'pk', { strokeWidth: 3, d: 'M8.5 9 10.5 3.3' }],
+  ['circle', 'p', { cx: 15.6, cy: 7, r: 2.8 }],
+])
+
+/** The `hanger` icon, in the household category. */
+export const HangerIcon = /* #__PURE__ */ createIcon('hanger', [
+  ['path', 's', { d: 'M12 10.5 3.5 17.5h17z' }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M12 10.5V9a2.5 2.5 0 1 0-2.5-2.5M12 10.5l8.2 6.5a.5.5 0 0 1-.3.9H4.1a.5.5 0 0 1-.3-.9z' }],
+])
+
+/** The `heater` icon, in the household category. */
+export const HeaterIcon = /* #__PURE__ */ createIcon('heater', [
+  ['rect', 's', { x: 3.5, y: 9.5, width: 3.4, height: 12, rx: 1.7 }],
+  ['rect', 's', { x: 8.2, y: 9.5, width: 3.4, height: 12, rx: 1.7 }],
+  ['rect', 's', { x: 12.9, y: 9.5, width: 3.4, height: 12, rx: 1.7 }],
+  ['rect', 's', { x: 17.6, y: 9.5, width: 3.4, height: 12, rx: 1.7 }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M8 7.2c-1.6-1.5 1-2.4-.4-4.4M12.5 7.2c-1.6-1.5 1-2.4-.4-4.4M17 7.2c-1.6-1.5 1-2.4-.4-4.4' }],
+])
+
+/** The `hose` icon, in the household category. */
+export const HoseIcon = /* #__PURE__ */ createIcon('hose', [
+  ['circle', 's', { cx: 10.5, cy: 13, r: 8.5 }],
+  ['circle', 'pk', { strokeWidth: 2.6, cx: 10.5, cy: 13, r: 5 }],
+  ['circle', 'p', { cx: 10.5, cy: 13, r: 1.8 }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M15.5 13h3a1 1 0 0 0 1-1V8' }],
+  ['rect', 'p', { x: 17.9, y: 2.5, width: 3.4, height: 5, rx: 1 }],
+])
+
+/** The `iron` icon, in the household category. */
+export const IronIcon = /* #__PURE__ */ createIcon('iron', [
+  ['path', 's', { d: 'M3 17.5c0-4.2 3.2-7.5 7.5-7.5H19a2 2 0 0 1 2 2v5.5z' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M10.5 10V7a1.5 1.5 0 0 1 1.5-1.5h7.5V10' }],
+  ['rect', 'p', { x: 2.5, y: 18, width: 19, height: 3, rx: 1.5 }],
+])
+
+/** The `ironing-board` icon, in the household category. */
+export const IroningBoardIcon = /* #__PURE__ */ createIcon('ironing-board', [
+  ['path', 'sk', { strokeWidth: 2.6, d: 'M6.5 13 17 21.5M17 13 6.5 21.5' }],
+  ['path', 'p', { d: 'M3.5 6.5H16c3 0 5.5 1.3 5.5 2.8S19 12 16 12H3.5a1 1 0 0 1-1-1V7.5a1 1 0 0 1 1-1z' }],
+])
+
+/** The `kettle` icon, in the household category. */
+export const KettleIcon = /* #__PURE__ */ createIcon('kettle', [
+  ['path', 's', { d: 'M7.5 7h9l2 12.6a1.7 1.7 0 0 1-1.7 1.9H7.2a1.7 1.7 0 0 1-1.7-1.9z' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M17 8.5h2.5A1.5 1.5 0 0 1 21 10v5.5' }],
+  ['path', 'p', { d: 'M7.8 8 3 5.5l.4 3.6L7.5 12z' }],
+  ['rect', 'p', { x: 9.5, y: 3.5, width: 5, height: 2.4, rx: 1.2 }],
+])
+
+/** The `ladder` icon, in the household category. */
+export const LadderIcon = /* #__PURE__ */ createIcon('ladder', [
+  ['path', 'sk', { strokeWidth: 2.8, d: 'M7 7h10M7 12h10M7 17h10' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M7 2.5v19M17 2.5v19' }],
+])
+
+/** The `laundry-basket` icon, in the household category. */
+export const LaundryBasketIcon = /* #__PURE__ */ createIcon('laundry-basket', [
+  ['path', 's', { d: 'M5.5 8.5a3.3 3.3 0 0 1 6.5-.8 3.3 3.3 0 0 1 6.5.8z' }],
+  ['rect', 's', { x: 4, y: 11, width: 16, height: 10.5, rx: 2 }],
+  ['rect', 'p', { x: 2.5, y: 8, width: 19, height: 3, rx: 1.5 }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M8.5 14.5v3.5M12 14.5v3.5M15.5 14.5v3.5' }],
+])
+
+/** The `lawn-mower` icon, in the household category. */
+export const LawnMowerIcon = /* #__PURE__ */ createIcon('lawn-mower', [
+  ['path', 's', { d: 'M3.5 17a5 5 0 0 1 5-5h6l4.5 5z' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M13 12 18.5 3.5h2.5' }],
+  ['circle', 'p', { cx: 7, cy: 19, r: 2.5 }],
+  ['circle', 'p', { cx: 16.5, cy: 19, r: 2.5 }],
+])
+
+/** The `light-switch` icon, in the household category. */
+export const LightSwitchIcon = /* #__PURE__ */ createIcon('light-switch', [
+  ['rect', 's', { x: 5, y: 2.5, width: 14, height: 19, rx: 2.5 }],
+  ['path', 'p', { fillRule: 'evenodd', d: 'M10.5 6.5h3A1.5 1.5 0 0 1 15 8v8a1.5 1.5 0 0 1-1.5 1.5h-3A1.5 1.5 0 0 1 9 16V8a1.5 1.5 0 0 1 1.5-1.5zM11 12.5v3h2v-3z' }],
+])
+
+/** The `microwave` icon, in the household category. */
+export const MicrowaveIcon = /* #__PURE__ */ createIcon('microwave', [
+  ['rect', 's', { x: 2.5, y: 5, width: 19, height: 14, rx: 2 }],
+  ['rect', 'p', { x: 5, y: 7.5, width: 10, height: 9, rx: 1.5 }],
+  ['circle', 'p', { cx: 18.3, cy: 9.5, r: 1.3 }],
+  ['rect', 'p', { x: 17.1, y: 12.5, width: 2.4, height: 4, rx: 1 }],
+])
+
+/** The `mop` icon, in the household category. */
+export const MopIcon = /* #__PURE__ */ createIcon('mop', [
+  ['path', 'sk', { strokeWidth: 2.8, d: 'M12 2.5V10' }],
+  ['rect', 'p', { x: 7.5, y: 10, width: 9, height: 3.6, rx: 1.6 }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M9 15.5 7 20.5M12 15.5v5.5M15 15.5l2 5' }],
+])
+
+/** The `nail` icon, in the household category. */
+export const NailIcon = /* #__PURE__ */ createIcon('nail', [
+  ['path', 's', { d: 'M10 6.5h4v11L12 21.5l-2-4z' }],
+  ['rect', 'p', { x: 6, y: 3, width: 12, height: 3.2, rx: 1.5 }],
+])
+
+/** The `nappy` icon, in the household category. */
+export const NappyIcon = /* #__PURE__ */ createIcon('nappy', [
+  ['path', 's', { d: 'M3 5.5h18v4c0 4-3 7-5.5 8V21h-7v-3.5C6 16.5 3 13.5 3 9.5z' }],
+  ['rect', 'p', { x: 3, y: 5.5, width: 4.5, height: 3.4, rx: 1 }],
+  ['rect', 'p', { x: 16.5, y: 5.5, width: 4.5, height: 3.4, rx: 1 }],
+])
+
+/** The `oven` icon, in the household category. */
+export const OvenIcon = /* #__PURE__ */ createIcon('oven', [
+  ['rect', 's', { x: 3, y: 2.5, width: 18, height: 19, rx: 2.5 }],
+  ['circle', 'p', { cx: 7, cy: 5.5, r: 1.3 }],
+  ['circle', 'p', { cx: 11, cy: 5.5, r: 1.3 }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M8 9.2h8' }],
+  ['rect', 'p', { x: 6, y: 11.8, width: 12, height: 7.2, rx: 1.5 }],
+])
+
+/** The `plant-pot` icon, in the household category. */
+export const PlantPotIcon = /* #__PURE__ */ createIcon('plant-pot', [
+  ['path', 's', { d: 'M11 11C6.5 11 4 8.5 4 4c4.5 0 7 2.5 7 7z' }],
+  ['path', 's', { d: 'M13 11c0-5 2.5-8.5 7-8.5 0 5-2.5 8.5-7 8.5z' }],
+  ['path', 'p', { d: 'M6.5 14.5h11l-1.3 5.5a2 2 0 0 1-2 1.5H9.8a2 2 0 0 1-2-1.5z' }],
+  ['rect', 'p', { x: 5, y: 12, width: 14, height: 3, rx: 1.2 }],
+])
+
+/** The `plunger` icon, in the household category. */
+export const PlungerIcon = /* #__PURE__ */ createIcon('plunger', [
+  ['path', 'sk', { strokeWidth: 2.8, d: 'M12 2.5v9.5' }],
+  ['path', 'p', { d: 'M5.5 19.5c0-4 2.9-7 6.5-7s6.5 3 6.5 7z' }],
+  ['rect', 'p', { x: 4, y: 19, width: 16, height: 2.6, rx: 1.3 }],
+])
+
+/** The `pram` icon, in the household category. */
+export const PramIcon = /* #__PURE__ */ createIcon('pram', [
+  ['path', 'p', { d: 'M11.5 3A7.5 7.5 0 0 0 4 10.5h7.5z' }],
+  ['path', 's', { d: 'M4 11.5h14.5v.5a5.5 5.5 0 0 1-5.5 5.5H9.5A5.5 5.5 0 0 1 4 12z' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M18 12V7.5A1.5 1.5 0 0 1 19.5 6h.8' }],
+  ['circle', 'p', { cx: 7.5, cy: 19.8, r: 1.9 }],
+  ['circle', 'p', { cx: 15, cy: 19.8, r: 1.9 }],
+])
+
+/** The `rake` icon, in the household category. */
+export const RakeIcon = /* #__PURE__ */ createIcon('rake', [
+  ['path', 'sk', { strokeWidth: 2.8, d: 'M12 2.5V13' }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M5.2 15v6M8.6 15v6M12 15v6M15.4 15v6M18.8 15v6' }],
+  ['rect', 'p', { x: 3.8, y: 12.5, width: 16.4, height: 3, rx: 1.5 }],
+])
+
+/** The `rubbish-bag` icon, in the household category. */
+export const RubbishBagIcon = /* #__PURE__ */ createIcon('rubbish-bag', [
+  ['path', 's', { d: 'M7.5 10C5 12 3.5 14.5 3.5 17.5a4 4 0 0 0 4 4h9a4 4 0 0 0 4-4c0-3-1.5-5.5-4-7.5z' }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M12 8 9 3.5M12 8l3-4.5' }],
+  ['rect', 'p', { x: 8.5, y: 7.5, width: 7, height: 3, rx: 1.5 }],
+])
+
+/** The `saw` icon, in the household category. */
+export const SawIcon = /* #__PURE__ */ createIcon('saw', [
+  ['path', 's', { d: 'M9 5.5 21.5 10v3H9z' }],
+  ['path', 'p', { d: 'M9 13h12.5l-1.6 2.5-1.5-2.5-1.6 2.5-1.5-2.5-1.6 2.5-1.5-2.5-1.6 2.5z' }],
+  ['path', 'p', { fillRule: 'evenodd', d: 'M4.5 4h3a2.5 2.5 0 0 1 2.5 2.5v8A2.5 2.5 0 0 1 7.5 17h-3A1.5 1.5 0 0 1 3 15.5v-10A1.5 1.5 0 0 1 4.5 4zM5.3 7.5v5.5h2.4V7.5z' }],
+])
+
+/** The `shopping-bag` icon, in the household category. */
+export const ShoppingBagIcon = /* #__PURE__ */ createIcon('shopping-bag', [
+  ['path', 's', { d: 'M4 8h16l-.6 12a1.5 1.5 0 0 1-1.5 1.5H6.1A1.5 1.5 0 0 1 4.6 20z' }],
+  ['rect', 'p', { x: 4, y: 8, width: 16, height: 3, rx: 1 }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M8 8.5V6.5a4 3.5 0 0 1 8 0v2' }],
+])
+
+/** The `shovel` icon, in the household category. */
+export const ShovelIcon = /* #__PURE__ */ createIcon('shovel', [
+  ['path', 'sk', { strokeWidth: 2.8, d: 'M12 4v8' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M9 3h6' }],
+  ['path', 'p', { d: 'M7.5 11h9v5.5c0 2.5-2 4-4.5 5.5-2.5-1.5-4.5-3-4.5-5.5z' }],
+])
+
+/** The `sink` icon, in the household category. */
+export const SinkIcon = /* #__PURE__ */ createIcon('sink', [
+  ['path', 's', { d: 'M3.5 13h17v1.5a5 5 0 0 1-5 5h-7a5 5 0 0 1-5-5z' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M9 10.5V6.5a3 3 0 0 1 6 0v1' }],
+  ['rect', 'p', { x: 2, y: 10.5, width: 20, height: 2.8, rx: 1.4 }],
+])
+
+/** The `smoke-alarm` icon, in the household category. */
+export const SmokeAlarmIcon = /* #__PURE__ */ createIcon('smoke-alarm', [
+  ['path', 's', { d: 'M3.5 5h17a8.5 8.5 0 0 1-17 0z' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M2.5 3h19' }],
+  ['circle', 'p', { cx: 12, cy: 8.5, r: 1.6 }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M8.5 16.5q3.5 2.4 7 0M6 19.2q6 3.4 12 0' }],
+])
+
+/** The `sofa` icon, in the household category. */
+export const SofaIcon = /* #__PURE__ */ createIcon('sofa', [
+  ['rect', 's', { x: 5, y: 5, width: 6.6, height: 8, rx: 2 }],
+  ['rect', 's', { x: 12.4, y: 5, width: 6.6, height: 8, rx: 2 }],
+  ['rect', 's', { x: 5, y: 13.5, width: 14, height: 4.5, rx: 1 }],
+  ['rect', 'p', { x: 2.5, y: 10, width: 4.2, height: 8.5, rx: 2 }],
+  ['rect', 'p', { x: 17.3, y: 10, width: 4.2, height: 8.5, rx: 2 }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M5 19.5v1.5M19 19.5v1.5' }],
+])
+
+/** The `sponge` icon, in the household category. */
+export const SpongeIcon = /* #__PURE__ */ createIcon('sponge', [
+  ['path', 's', { fillRule: 'evenodd', d: 'M5 11h14a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-6a2 2 0 0 1 2-2zM6.3 15.5a1.2 1.2 0 1 0 2.4 0 1.2 1.2 0 1 0-2.4 0zM11.3 14.5a1.2 1.2 0 1 0 2.4 0 1.2 1.2 0 1 0-2.4 0zM15.3 17.5a1.2 1.2 0 1 0 2.4 0 1.2 1.2 0 1 0-2.4 0z' }],
+  ['rect', 'p', { x: 3, y: 5, width: 18, height: 4.6, rx: 1.5 }],
+])
+
+/** The `spray-bottle` icon, in the household category. */
+export const SprayBottleIcon = /* #__PURE__ */ createIcon('spray-bottle', [
+  ['rect', 's', { x: 6, y: 11, width: 9, height: 10.5, rx: 2 }],
+  ['rect', 'p', { x: 6, y: 3, width: 10.5, height: 4.4, rx: 1.4 }],
+  ['rect', 'p', { x: 8.3, y: 6, width: 4.4, height: 5, rx: 0 }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M14 7.4 16 11' }],
+  ['circle', 'p', { cx: 20, cy: 3.6, r: 1.1 }],
+  ['circle', 'p', { cx: 20.6, cy: 7, r: 1.1 }],
+])
+
+/** The `stairs` icon, in the household category. */
+export const StairsIcon = /* #__PURE__ */ createIcon('stairs', [
+  ['path', 's', { d: 'M3 18h4.5v-4.5H12V9h4.5V4.5H21V21H3z' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M3 18h4.5v-4.5H12V9h4.5V4.5H21' }],
+])
+
+/** The `stove` icon, in the household category. */
+export const StoveIcon = /* #__PURE__ */ createIcon('stove', [
+  ['rect', 's', { x: 3, y: 3, width: 18, height: 18, rx: 2.5 }],
+  ['circle', 'pk', { strokeWidth: 2, cx: 7.8, cy: 7.8, r: 2.3 }],
+  ['circle', 'pk', { strokeWidth: 2, cx: 16.2, cy: 7.8, r: 2.3 }],
+  ['circle', 'pk', { strokeWidth: 2, cx: 7.8, cy: 16.2, r: 2.3 }],
+  ['circle', 'pk', { strokeWidth: 2, cx: 16.2, cy: 16.2, r: 2.3 }],
+])
+
+/** The `tap` icon, in the household category. */
+export const TapIcon = /* #__PURE__ */ createIcon('tap', [
+  ['path', 's', { d: 'M3 7.5h9.5a5 5 0 0 1 5 5V14h-4.4v-1.3a1 1 0 0 0-1-1H3z' }],
+  ['rect', 'p', { x: 4.5, y: 2.5, width: 8, height: 2.6, rx: 1.3 }],
+  ['rect', 'p', { x: 7.3, y: 4, width: 2.4, height: 3.5, rx: 0 }],
+  ['path', 'p', { d: 'M15.3 16.5c1.4 1.7 2.3 2.9 2.3 3.8a2.3 2.3 0 0 1-4.6 0c0-.9.9-2.1 2.3-3.8z' }],
+])
+
+/** The `tape-measure` icon, in the household category. */
+export const TapeMeasureIcon = /* #__PURE__ */ createIcon('tape-measure', [
+  ['rect', 's', { x: 2.5, y: 4.5, width: 14, height: 14, rx: 4 }],
+  ['circle', 'pk', { strokeWidth: 2.4, cx: 9.5, cy: 11.5, r: 2.6 }],
+  ['path', 'p', { d: 'M14 16h7.5v5H20v-2h-6z' }],
+])
+
+/** The `toaster` icon, in the household category. */
+export const ToasterIcon = /* #__PURE__ */ createIcon('toaster', [
+  ['rect', 's', { x: 3, y: 8.5, width: 18, height: 12, rx: 3 }],
+  ['rect', 'p', { x: 6.5, y: 3.5, width: 4.5, height: 4.5, rx: 1.5 }],
+  ['rect', 'p', { x: 13, y: 3.5, width: 4.5, height: 4.5, rx: 1.5 }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M17.5 12.5v3' }],
+])
+
+/** The `vacuum` icon, in the household category. */
+export const VacuumIcon = /* #__PURE__ */ createIcon('vacuum', [
+  ['rect', 's', { x: 12.5, y: 12.5, width: 9, height: 7, rx: 3.5 }],
+  ['path', 'pk', { strokeWidth: 2.2, d: 'M15 12.5C15 7 13 4 9.5 3.5' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M8.5 3.5 5.5 18.5' }],
+  ['rect', 'p', { x: 2.5, y: 18.5, width: 7.5, height: 3, rx: 1.5 }],
+  ['circle', 'p', { cx: 17, cy: 19.5, r: 2 }],
+])
+
+/** The `wardrobe` icon, in the household category. */
+export const WardrobeIcon = /* #__PURE__ */ createIcon('wardrobe', [
+  ['rect', 's', { x: 3.5, y: 2.5, width: 8, height: 16.5, rx: 2 }],
+  ['rect', 's', { x: 12.5, y: 2.5, width: 8, height: 16.5, rx: 2 }],
+  ['rect', 'p', { x: 8.4, y: 8.5, width: 2, height: 4.5, rx: 1 }],
+  ['rect', 'p', { x: 13.6, y: 8.5, width: 2, height: 4.5, rx: 1 }],
+  ['rect', 'p', { x: 5, y: 19.5, width: 3, height: 2, rx: 1 }],
+  ['rect', 'p', { x: 16, y: 19.5, width: 3, height: 2, rx: 1 }],
+])
+
+/** The `washing-machine` icon, in the household category. */
+export const WashingMachineIcon = /* #__PURE__ */ createIcon('washing-machine', [
+  ['rect', 's', { x: 3, y: 2.5, width: 18, height: 19, rx: 2.5 }],
+  ['rect', 'p', { x: 5.5, y: 4.6, width: 4.6, height: 2.4, rx: 1.2 }],
+  ['circle', 'p', { cx: 17.2, cy: 5.8, r: 1.3 }],
+  ['circle', 'pk', { strokeWidth: 2.4, cx: 12, cy: 14, r: 5 }],
+  ['path', 'p', { d: 'M9.6 14.2c.8-.6 1.6-.6 2.4 0s1.6.6 2.4 0a2.4 2.4 0 0 1-4.8 0z' }],
+])
+
+/** The `watering-can` icon, in the household category. */
+export const WateringCanIcon = /* #__PURE__ */ createIcon('watering-can', [
+  ['rect', 's', { x: 3.5, y: 9, width: 11, height: 12, rx: 2 }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M5.5 9V7.5A2.5 2.5 0 0 1 8 5h2a2.5 2.5 0 0 1 2.5 2.5V9M14.5 15 19.5 8' }],
+  ['circle', 'p', { cx: 20, cy: 6.4, r: 1.8 }],
+])
+
+/** The `wheelbarrow` icon, in the household category. */
+export const WheelbarrowIcon = /* #__PURE__ */ createIcon('wheelbarrow', [
+  ['path', 's', { d: 'M3 7.5h17l-3.5 7.5h-10z' }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M10.5 17h7.5l3.5-3M15.5 17v4' }],
+  ['circle', 'p', { cx: 7.5, cy: 18.5, r: 2.8 }],
+])
+
+/** The `window` icon, in the household category. */
+export const WindowIcon = /* #__PURE__ */ createIcon('window', [
+  ['rect', 's', { x: 4, y: 3, width: 16, height: 15.5 }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M4.5 3.5h15v14.5h-15zM12 3.5V18M4.5 10.8h15' }],
+  ['rect', 'p', { x: 2.5, y: 19, width: 19, height: 2.8, rx: 1.4 }],
+])
+
 /** The `asterisk` icon, in the interface category. */
 export const AsteriskIcon = /* #__PURE__ */ createIcon('asterisk', [
   ['path', 'pk', { strokeWidth: 3, d: 'M12 3.5v17' }],
@@ -4595,6 +6022,532 @@ export const WandIcon = /* #__PURE__ */ createIcon('wand', [
   ['path', 'p', { d: 'M17 3l1.2 3.3 3.3 1.2-3.3 1.2L17 12l-1.2-3.3-3.3-1.2 3.3-1.2z' }],
 ])
 
+/** The `audiobook` icon, in the leisure category. */
+export const AudiobookIcon = /* #__PURE__ */ createIcon('audiobook', [
+  ['rect', 's', { x: 2.5, y: 2.5, width: 12, height: 19, rx: 2 }],
+  ['path', 'p', { d: 'M4.5 2.5H7v19H4.5a2 2 0 0 1-2-2v-15a2 2 0 0 1 2-2z' }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M17.2 9.4a3.6 3.6 0 0 1 0 5.2M19.8 6.6a7.4 7.4 0 0 1 0 10.8' }],
+])
+
+/** The `balloon` icon, in the leisure category. */
+export const BalloonIcon = /* #__PURE__ */ createIcon('balloon', [
+  ['ellipse', 's', { cx: 8.4, cy: 8, rx: 5, ry: 5.6 }],
+  ['ellipse', 'p', { cx: 14.6, cy: 9.6, rx: 5.4, ry: 6 }],
+  ['path', 'p', { d: 'M14.6 15.4l1.3 1.6h-2.6z' }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M14.6 17c0 1.8-1.4 2.6-2.4 4.5M8.4 13.6c-.2 3.2 1.6 5.2 3.8 7.9' }],
+])
+
+/** The `barbecue` icon, in the leisure category. */
+export const BarbecueIcon = /* #__PURE__ */ createIcon('barbecue', [
+  ['path', 's', { d: 'M3 10.5h18a9 6.5 0 0 1-18 0z' }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M7.5 15.6 5.4 21.5M16.5 15.6l2.1 5.9M12 17v4.5' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M2.5 10.5h19' }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M8.5 7.6c-.9-1.4.9-2.4 0-4M12 7.6c-.9-1.4.9-2.4 0-4M15.5 7.6c-.9-1.4.9-2.4 0-4' }],
+])
+
+/** The `beach-ball` icon, in the leisure category. */
+export const BeachBallIcon = /* #__PURE__ */ createIcon('beach-ball', [
+  ['circle', 's', { cx: 12, cy: 12, r: 9.5 }],
+  ['path', 'p', { d: 'M12 2.5a9.5 9.5 0 0 0-3.3 18.4C5.8 15 7 7 12 2.5z' }],
+  ['path', 'p', { d: 'M12 2.5a9.5 9.5 0 0 1 3.3 18.4C18.2 15 17 7 12 2.5z' }],
+])
+
+/** The `binoculars` icon, in the leisure category. */
+export const BinocularsIcon = /* #__PURE__ */ createIcon('binoculars', [
+  ['path', 's', { d: 'M4.5 4h3.5a2 2 0 0 1 2 2v13.5a1.5 1.5 0 0 1-1.5 1.5h-5A1.5 1.5 0 0 1 2 19.5V9z' }],
+  ['path', 's', { d: 'M19.5 4H16a2 2 0 0 0-2 2v13.5a1.5 1.5 0 0 0 1.5 1.5h5a1.5 1.5 0 0 0 1.5-1.5V9z' }],
+  ['rect', 'p', { x: 9, y: 6.5, width: 6, height: 4.5, rx: 1 }],
+  ['circle', 'p', { cx: 6, cy: 16.6, r: 2.6 }],
+  ['circle', 'p', { cx: 18, cy: 16.6, r: 2.6 }],
+])
+
+/** The `board-game` icon, in the leisure category. */
+export const BoardGameIcon = /* #__PURE__ */ createIcon('board-game', [
+  ['rect', 's', { x: 2.5, y: 2.5, width: 19, height: 19, rx: 2.5 }],
+  ['rect', 'p', { x: 5, y: 15.5, width: 3.4, height: 3.4, rx: 0.8 }],
+  ['rect', 'p', { x: 5, y: 10.3, width: 3.4, height: 3.4, rx: 0.8 }],
+  ['rect', 'p', { x: 10.3, y: 15.5, width: 3.4, height: 3.4, rx: 0.8 }],
+  ['circle', 'p', { cx: 15.6, cy: 7, r: 2.2 }],
+  ['path', 'p', { d: 'M12.6 13.5c0-2.4 1.3-4 3-4.4 1.7.4 3 2 3 4.4z' }],
+])
+
+/** The `book-reading` icon, in the leisure category. */
+export const BookReadingIcon = /* #__PURE__ */ createIcon('book-reading', [
+  ['path', 's', { d: 'M2.5 4.4c3.4-.8 6.8 0 8.9 2v11.6c-2.1-1.9-5.5-2.5-8.9-1.7zM21.5 4.4c-3.4-.8-6.8 0-8.9 2v11.6c2.1-1.9 5.5-2.5 8.9-1.7z' }],
+  ['path', 'p', { d: 'M2.5 17.8c3.4-.8 6.8-.2 9.5 2 2.7-2.2 6.1-2.8 9.5-2V20c-3.4-.8-6.8-.2-9.5 2-2.7-2.2-6.1-2.8-9.5-2z' }],
+  ['path', 'p', { d: 'M15.4 5.2h3v7.4l-1.5-1.4-1.5 1.4z' }],
+])
+
+/** The `bubble-wand` icon, in the leisure category. */
+export const BubbleWandIcon = /* #__PURE__ */ createIcon('bubble-wand', [
+  ['circle', 's', { cx: 8, cy: 8, r: 4.4 }],
+  ['circle', 'pk', { strokeWidth: 2.4, cx: 8, cy: 8, r: 4.4 }],
+  ['path', 'pk', { strokeWidth: 3, d: 'M11.3 11.3 20.5 20.5' }],
+  ['circle', 's', { cx: 17.4, cy: 6, r: 3 }],
+  ['circle', 'pk', { strokeWidth: 2, cx: 17.4, cy: 6, r: 3 }],
+  ['circle', 'p', { cx: 19.6, cy: 12.6, r: 1.3 }],
+])
+
+/** The `button-sew` icon, in the leisure category. */
+export const ButtonSewIcon = /* #__PURE__ */ createIcon('button-sew', [
+  ['circle', 's', { cx: 12, cy: 12, r: 9.6 }],
+  ['circle', 'pk', { strokeWidth: 2, cx: 12, cy: 12, r: 7.4 }],
+  ['circle', 'p', { cx: 9.8, cy: 9.8, r: 1.6 }],
+  ['circle', 'p', { cx: 14.2, cy: 9.8, r: 1.6 }],
+  ['circle', 'p', { cx: 9.8, cy: 14.2, r: 1.6 }],
+  ['circle', 'p', { cx: 14.2, cy: 14.2, r: 1.6 }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M9.8 9.8l4.4 4.4M14.2 9.8l-4.4 4.4' }],
+])
+
+/** The `campfire` icon, in the leisure category. */
+export const CampfireIcon = /* #__PURE__ */ createIcon('campfire', [
+  ['path', 's', { d: 'M12 2.5c.8 2.6 5.2 5 5.2 9a5.2 5.2 0 0 1-10.4 0c0-2.2 1.1-3.6 2.2-4.6.3 1.4 1 2.1 1.8 2.4C10.3 6.8 10.8 4.5 12 2.5z' }],
+  ['path', 'p', { d: 'M12 10c1 1.4 2.5 2.3 2.5 4a2.5 2.5 0 0 1-5 0c0-1.7 1.5-2.6 2.5-4z' }],
+  ['path', 'pk', { strokeWidth: 3, d: 'M4.5 21.5 19.5 18.4M19.5 21.5 4.5 18.4' }],
+])
+
+/** The `carousel` icon, in the leisure category. */
+export const CarouselIcon = /* #__PURE__ */ createIcon('carousel', [
+  ['path', 'p', { d: 'M12 2.5l9.5 6H2.5z' }],
+  ['rect', 's', { x: 3.5, y: 8.5, width: 17, height: 2.4, rx: 0.8 }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M6 10.9v8.6M12 10.9v8.6M18 10.9v8.6' }],
+  ['rect', 'p', { x: 3.8, y: 14.4, width: 4.4, height: 2.6, rx: 1.3 }],
+  ['rect', 'p', { x: 9.8, y: 12.4, width: 4.4, height: 2.6, rx: 1.3 }],
+  ['rect', 'p', { x: 15.8, y: 14.4, width: 4.4, height: 2.6, rx: 1.3 }],
+  ['rect', 'p', { x: 2.5, y: 19.4, width: 19, height: 2.6, rx: 1.3 }],
+])
+
+/** The `chess-piece` icon, in the leisure category. */
+export const ChessPieceIcon = /* #__PURE__ */ createIcon('chess-piece', [
+  ['path', 's', { d: 'M5 21.5h14v-1.2a1.5 1.5 0 0 0-1.5-1.5h-11A1.5 1.5 0 0 0 5 20.3z' }],
+  ['path', 'p', { fillRule: 'evenodd', d: 'M7.5 17.4C7.5 14.5 10.5 13 11 10.5L7.4 12 4.5 9.6l5-5.4.9-2.1L12 3.8c4 .6 6 4.6 5.6 9.4v4.2zM11 6.8a1.1 1.1 0 1 0 2.2 0 1.1 1.1 0 1 0-2.2 0z' }],
+])
+
+/** The `colouring-book` icon, in the leisure category. */
+export const ColouringBookIcon = /* #__PURE__ */ createIcon('colouring-book', [
+  ['rect', 's', { x: 3, y: 2.5, width: 14, height: 19, rx: 2 }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M10 15.5 6.6 12a2 2 0 0 1 3.4-2.2A2 2 0 0 1 13.4 12z' }],
+  ['rect', 's', { transform: 'rotate(35 12 12)', x: 9.8, y: 3, width: 4, height: 11, rx: 1 }],
+  ['rect', 'p', { transform: 'rotate(35 12 12)', x: 9.8, y: 5.6, width: 4, height: 2 }],
+])
+
+/** The `crayon` icon, in the leisure category. */
+export const CrayonIcon = /* #__PURE__ */ createIcon('crayon', [
+  ['rect', 's', { transform: 'rotate(45 12 12)', x: 9, y: 8.4, width: 6, height: 13, rx: 1.5 }],
+  ['path', 'p', { transform: 'rotate(45 12 12)', d: 'M10.6 3.6a1.6 1.6 0 0 1 2.8 0L15 7H9z' }],
+  ['rect', 'p', { transform: 'rotate(45 12 12)', x: 9, y: 11.4, width: 6, height: 2.2 }],
+  ['rect', 'p', { transform: 'rotate(45 12 12)', x: 9, y: 16.6, width: 6, height: 2.2 }],
+])
+
+/** The `crossword` icon, in the leisure category. */
+export const CrosswordIcon = /* #__PURE__ */ createIcon('crossword', [
+  ['rect', 's', { x: 3, y: 3, width: 5, height: 5, rx: 1 }],
+  ['rect', 's', { x: 9.5, y: 3, width: 5, height: 5, rx: 1 }],
+  ['rect', 's', { x: 9.5, y: 9.5, width: 5, height: 5, rx: 1 }],
+  ['rect', 's', { x: 16, y: 9.5, width: 5, height: 5, rx: 1 }],
+  ['rect', 's', { x: 3, y: 16, width: 5, height: 5, rx: 1 }],
+  ['rect', 's', { x: 16, y: 16, width: 5, height: 5, rx: 1 }],
+  ['rect', 'p', { x: 16, y: 3, width: 5, height: 5, rx: 1 }],
+  ['rect', 'p', { x: 3, y: 9.5, width: 5, height: 5, rx: 1 }],
+  ['rect', 'p', { x: 9.5, y: 16, width: 5, height: 5, rx: 1 }],
+])
+
+/** The `deckchair` icon, in the leisure category. */
+export const DeckchairIcon = /* #__PURE__ */ createIcon('deckchair', [
+  ['path', 's', { d: 'M4.6 4.8L7.2 3.6L11.4 12.6L20.5 12.6L20.5 15L9.6 15z' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M3.5 6.2 8.2 16.4h12.3M9 16.4l-1.5 5.1M18.6 16.4l1.5 5.1' }],
+])
+
+/** The `drum` icon, in the leisure category. */
+export const DrumIcon = /* #__PURE__ */ createIcon('drum', [
+  ['rect', 's', { x: 3.5, y: 9.5, width: 17, height: 11.5, rx: 2.2 }],
+  ['ellipse', 'p', { cx: 12, cy: 9.5, rx: 8.5, ry: 2.8 }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M6.5 14.2l2.75 4.8 2.75-4.8 2.75 4.8 2.75-4.8' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M4.5 2.5 9.5 8M19.5 2.5 14.5 8' }],
+])
+
+/** The `easel` icon, in the leisure category. */
+export const EaselIcon = /* #__PURE__ */ createIcon('easel', [
+  ['path', 'pk', { strokeWidth: 2.8, d: 'M8.6 15.6 6 21.5M15.4 15.6l2.6 5.9M12 15.6v3.4M12 2v1.5' }],
+  ['rect', 's', { x: 3.5, y: 3.5, width: 17, height: 11.5, rx: 2 }],
+  ['circle', 'p', { cx: 16, cy: 7.6, r: 1.7 }],
+  ['path', 'p', { d: 'M6.4 12.5l3.6-4.6 3.6 4.6z' }],
+])
+
+/** The `ferris-wheel` icon, in the leisure category. */
+export const FerrisWheelIcon = /* #__PURE__ */ createIcon('ferris-wheel', [
+  ['circle', 's', { cx: 12, cy: 10, r: 7 }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M12 10 7 21.5M12 10l5 11.5M4.5 21.5h15' }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M5 10h14M8.5 3.9l7 12.2M15.5 3.9l-7 12.2' }],
+  ['circle', 'p', { cx: 12, cy: 10, r: 1.8 }],
+  ['circle', 'p', { cx: 15.5, cy: 3.9, r: 1.5 }],
+  ['circle', 'p', { cx: 19, cy: 10, r: 1.5 }],
+  ['circle', 'p', { cx: 15.5, cy: 16.1, r: 1.5 }],
+  ['circle', 'p', { cx: 8.5, cy: 16.1, r: 1.5 }],
+  ['circle', 'p', { cx: 5, cy: 10, r: 1.5 }],
+  ['circle', 'p', { cx: 8.5, cy: 3.9, r: 1.5 }],
+])
+
+/** The `fireworks` icon, in the leisure category. */
+export const FireworksIcon = /* #__PURE__ */ createIcon('fireworks', [
+  ['circle', 's', { cx: 12, cy: 12, r: 2.4 }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M12 7.6V3' }],
+  ['path', 'pk', { strokeWidth: 2.6, transform: 'rotate(90 12 12)', d: 'M12 7.6V3' }],
+  ['path', 'pk', { strokeWidth: 2.6, transform: 'rotate(180 12 12)', d: 'M12 7.6V3' }],
+  ['path', 'pk', { strokeWidth: 2.6, transform: 'rotate(270 12 12)', d: 'M12 7.6V3' }],
+  ['path', 'pk', { strokeWidth: 2.4, transform: 'rotate(45 12 12)', d: 'M12 7.6V6.4' }],
+  ['circle', 'p', { transform: 'rotate(45 12 12)', cx: 12, cy: 3.4, r: 1.3 }],
+  ['path', 'pk', { strokeWidth: 2.4, transform: 'rotate(135 12 12)', d: 'M12 7.6V6.4' }],
+  ['circle', 'p', { transform: 'rotate(135 12 12)', cx: 12, cy: 3.4, r: 1.3 }],
+  ['path', 'pk', { strokeWidth: 2.4, transform: 'rotate(225 12 12)', d: 'M12 7.6V6.4' }],
+  ['circle', 'p', { transform: 'rotate(225 12 12)', cx: 12, cy: 3.4, r: 1.3 }],
+  ['path', 'pk', { strokeWidth: 2.4, transform: 'rotate(315 12 12)', d: 'M12 7.6V6.4' }],
+  ['circle', 'p', { transform: 'rotate(315 12 12)', cx: 12, cy: 3.4, r: 1.3 }],
+])
+
+/** The `flute` icon, in the leisure category. */
+export const FluteIcon = /* #__PURE__ */ createIcon('flute', [
+  ['rect', 's', { transform: 'rotate(45 12 12)', x: 9.8, y: 2, width: 4.4, height: 20, rx: 2.2 }],
+  ['circle', 'p', { transform: 'rotate(45 12 12)', cx: 12, cy: 9.4, r: 1.3 }],
+  ['circle', 'p', { transform: 'rotate(45 12 12)', cx: 12, cy: 13, r: 1.3 }],
+  ['circle', 'p', { transform: 'rotate(45 12 12)', cx: 12, cy: 16.6, r: 1.3 }],
+  ['rect', 'p', { transform: 'rotate(45 12 12)', x: 9.8, y: 2, width: 4.4, height: 3.2, rx: 1.6 }],
+])
+
+/** The `guitar` icon, in the leisure category. */
+export const GuitarIcon = /* #__PURE__ */ createIcon('guitar', [
+  ['circle', 's', { transform: 'rotate(45 12 12)', cx: 12, cy: 16.6, r: 5.4 }],
+  ['circle', 's', { transform: 'rotate(45 12 12)', cx: 12, cy: 10.8, r: 4.2 }],
+  ['path', 'pk', { strokeWidth: 2.6, transform: 'rotate(45 12 12)', d: 'M12 5v8' }],
+  ['rect', 'p', { transform: 'rotate(45 12 12)', x: 10.2, y: 2, width: 3.6, height: 4.2, rx: 1 }],
+  ['circle', 'p', { transform: 'rotate(45 12 12)', cx: 12, cy: 15, r: 2 }],
+  ['rect', 'p', { transform: 'rotate(45 12 12)', x: 9.6, y: 18.6, width: 4.8, height: 1.8, rx: 0.9 }],
+])
+
+/** The `hammock` icon, in the leisure category. */
+export const HammockIcon = /* #__PURE__ */ createIcon('hammock', [
+  ['circle', 's', { cx: 4.6, cy: 5.4, r: 2.6 }],
+  ['circle', 's', { cx: 19.4, cy: 5.4, r: 2.6 }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M4.6 7v14.5M19.4 7v14.5' }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M4.6 10.4 6.6 12.4M19.4 10.4l-2 2' }],
+  ['path', 'p', { d: 'M6 12.2c2.4 6 9.6 6 12 0-3 3-9 3-12 0z' }],
+])
+
+/** The `harmonica` icon, in the leisure category. */
+export const HarmonicaIcon = /* #__PURE__ */ createIcon('harmonica', [
+  ['rect', 's', { x: 2.5, y: 7, width: 19, height: 10, rx: 2 }],
+  ['rect', 'p', { x: 2.5, y: 7, width: 19, height: 3.2, rx: 1.6 }],
+  ['rect', 'p', { x: 4.1000000000000005, y: 11.8, width: 2, height: 3, rx: 0.5 }],
+  ['rect', 'p', { x: 7.7, y: 11.8, width: 2, height: 3, rx: 0.5 }],
+  ['rect', 'p', { x: 11.3, y: 11.8, width: 2, height: 3, rx: 0.5 }],
+  ['rect', 'p', { x: 14.9, y: 11.8, width: 2, height: 3, rx: 0.5 }],
+  ['rect', 'p', { x: 18.5, y: 11.8, width: 2, height: 3, rx: 0.5 }],
+])
+
+/** The `hot-air-balloon` icon, in the leisure category. */
+export const HotAirBalloonIcon = /* #__PURE__ */ createIcon('hot-air-balloon', [
+  ['path', 's', { d: 'M12 2.5a7.5 7.5 0 0 0-7.5 7.5c0 3.5 3.5 5.5 5 7.5h5c1.5-2 5-4 5-7.5A7.5 7.5 0 0 0 12 2.5z' }],
+  ['path', 'p', { d: 'M12 2.5c-2.4 2.6-3.2 10.6-1.6 15h3.2c1.6-4.4.8-12.4-1.6-15z' }],
+  ['rect', 'p', { x: 9.5, y: 19, width: 5, height: 3, rx: 1 }],
+])
+
+/** The `jigsaw-piece` icon, in the leisure category. */
+export const JigsawPieceIcon = /* #__PURE__ */ createIcon('jigsaw-piece', [
+  ['path', 'p', { transform: 'rotate(-12 12 12)', d: 'M4.3 8.7H8a2.6 2.6 0 1 1 3.6 0h3.7v3.7a2.6 2.6 0 1 1 0 3.6v3.7h-3.7a2.6 2.6 0 1 0-3.6 0H4.3V16a2.6 2.6 0 1 0 0-3.6z' }],
+])
+
+/** The `journal-writing` icon, in the leisure category. */
+export const JournalWritingIcon = /* #__PURE__ */ createIcon('journal-writing', [
+  ['rect', 's', { x: 3, y: 2.5, width: 13, height: 19, rx: 2 }],
+  ['path', 'pk', { strokeWidth: 2.2, d: 'M6.5 7.5h6M6.5 11.5h6M6.5 15.5h3' }],
+  ['path', 'pk', { strokeWidth: 3, d: 'M21 6.5 16.4 13.6' }],
+  ['path', 'p', { d: 'M17.3 14.2L14.6 12.5L13.8 17.6z' }],
+])
+
+/** The `kite` icon, in the leisure category. */
+export const KiteIcon = /* #__PURE__ */ createIcon('kite', [
+  ['path', 's', { d: 'M15 2.5L21 8.5L15 16.5L9 8.5z' }],
+  ['path', 'p', { d: 'M15 2.5L15 8.5L9 8.5z' }],
+  ['path', 'p', { d: 'M15 8.5L21 8.5L15 16.5z' }],
+  ['path', 'pk', { strokeWidth: 2.2, d: 'M15 16.5c-.5 2.6-3.6 1.6-5 3.6-1.2 1.6-4 1.6-6.5 1.4' }],
+])
+
+/** The `knitting` icon, in the leisure category. */
+export const KnittingIcon = /* #__PURE__ */ createIcon('knitting', [
+  ['circle', 's', { cx: 10, cy: 14, r: 7.6 }],
+  ['circle', 'pk', { strokeWidth: 2.2, cx: 10, cy: 14, r: 6.5 }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M5 12.4c3.6.2 7 3 8 7.2' }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M21 7.4 13.8 13.6M16.6 2.8 11.8 11' }],
+])
+
+/** The `lantern` icon, in the leisure category. */
+export const LanternIcon = /* #__PURE__ */ createIcon('lantern', [
+  ['path', 'pk', { strokeWidth: 2, d: 'M9 5a3 3 0 0 1 6 0' }],
+  ['rect', 's', { x: 8, y: 7.5, width: 8, height: 11, rx: 1.5 }],
+  ['rect', 'p', { x: 7.5, y: 5, width: 9, height: 2.6, rx: 1.3 }],
+  ['rect', 'p', { x: 6.5, y: 18.5, width: 11, height: 3, rx: 1.3 }],
+  ['path', 'p', { d: 'M12 10c1.2 1.4 2 2.4 2 3.6a2 2 0 0 1-4 0c0-1.2.8-2.2 2-3.6z' }],
+])
+
+/** The `magic-wand` icon, in the leisure category. */
+export const MagicWandIcon = /* #__PURE__ */ createIcon('magic-wand', [
+  ['path', 'pk', { strokeWidth: 3, d: 'M3.5 20.5 13 11' }],
+  ['path', 'p', { d: 'M17 2.5l1.3 3.2 3.2 1.3-3.2 1.3L17 11.5l-1.3-3.2-3.2-1.3 3.2-1.3z' }],
+  ['circle', 'p', { cx: 7, cy: 5.5, r: 1.2 }],
+  ['circle', 'p', { cx: 19.5, cy: 16, r: 1.2 }],
+])
+
+/** The `needle-thread` icon, in the leisure category. */
+export const NeedleThreadIcon = /* #__PURE__ */ createIcon('needle-thread', [
+  ['path', 'pk', { strokeWidth: 2, d: 'M16.4 7.6C13 4 6.8 3.3 4.5 6.6s.2 6.4 3.3 6.6' }],
+  ['path', 'p', { fillRule: 'evenodd', transform: 'rotate(45 12 12)', d: 'M10.5 4a1.5 1.5 0 0 1 3 0v14l-1.5 3.5-1.5-3.5zM11.4 4.4v3.8h1.2V4.4z' }],
+])
+
+/** The `origami` icon, in the leisure category. */
+export const OrigamiIcon = /* #__PURE__ */ createIcon('origami', [
+  ['path', 's', { d: 'M8.5 13L15 2.5L15.5 13z' }],
+  ['path', 'p', { d: 'M6 13L18.5 13L13 18.5z' }],
+  ['path', 'p', { d: 'M6 13L3.2 4.4L8.6 13z' }],
+  ['path', 'p', { d: 'M3.2 4.4L5.4 5L2.5 7.6z' }],
+  ['path', 'p', { d: 'M18.5 13L21.5 10L16.5 13z' }],
+])
+
+/** The `paint-palette` icon, in the leisure category. */
+export const PaintPaletteIcon = /* #__PURE__ */ createIcon('paint-palette', [
+  ['path', 's', { d: 'M12 2.5a9.5 9.5 0 0 0 0 19c1.6 0 2.4-1 2.4-2.2 0-1.4-1-1.8-1-3 0-1.2 1-2 2.3-2h2.3c2.2 0 4-1.4 4-4.4C22 5.6 17.6 2.5 12 2.5z' }],
+  ['circle', 'p', { cx: 6.8, cy: 12.6, r: 1.8 }],
+  ['circle', 'p', { cx: 8, cy: 7.6, r: 1.8 }],
+  ['circle', 'p', { cx: 12.6, cy: 5.9, r: 1.8 }],
+  ['circle', 'p', { cx: 17, cy: 7.8, r: 1.8 }],
+])
+
+/** The `paintbrush` icon, in the leisure category. */
+export const PaintbrushIcon = /* #__PURE__ */ createIcon('paintbrush', [
+  ['rect', 's', { transform: 'rotate(45 12 12)', x: 10.6, y: 2, width: 2.8, height: 9.5, rx: 1.4 }],
+  ['rect', 's', { transform: 'rotate(45 12 12)', x: 9.4, y: 10, width: 5.2, height: 4, rx: 1 }],
+  ['path', 'p', { transform: 'rotate(45 12 12)', d: 'M9.4 15.4h5.2v1c0 2.8-1.6 4.8-2.6 6-1-1.2-2.6-3.2-2.6-6z' }],
+])
+
+/** The `party-hat` icon, in the leisure category. */
+export const PartyHatIcon = /* #__PURE__ */ createIcon('party-hat', [
+  ['path', 's', { d: 'M12 5.5 19.5 21h-15z' }],
+  ['path', 'p', { d: 'M9.4 10.9L14.6 10.9L15.8 13.4L8.2 13.4z' }],
+  ['path', 'p', { d: 'M7 16L17 16L18.2 18.5L5.8 18.5z' }],
+  ['circle', 'p', { cx: 12, cy: 4.2, r: 2 }],
+])
+
+/** The `party-popper` icon, in the leisure category. */
+export const PartyPopperIcon = /* #__PURE__ */ createIcon('party-popper', [
+  ['path', 's', { d: 'M2.5 21.5L6 10L14 18z' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M6 10l8 8' }],
+  ['circle', 'p', { cx: 11, cy: 4.2, r: 1.4 }],
+  ['circle', 'p', { cx: 20, cy: 13, r: 1.4 }],
+  ['circle', 'p', { cx: 19.8, cy: 4.2, r: 1.4 }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M14.6 3v2.6M21 9h-2.6M16 8l1.6-1.6' }],
+])
+
+/** The `photo-album` icon, in the leisure category. */
+export const PhotoAlbumIcon = /* #__PURE__ */ createIcon('photo-album', [
+  ['rect', 's', { x: 4.5, y: 2.5, width: 15, height: 19, rx: 2 }],
+  ['path', 'p', { d: 'M6.5 2.5H9v19H6.5a2 2 0 0 1-2-2v-15a2 2 0 0 1 2-2z' }],
+  ['rect', 'pk', { strokeWidth: 2, x: 11.2, y: 6.4, width: 6, height: 6.4, rx: 1 }],
+  ['path', 'p', { d: 'M12.4 11.4l1.8-2.4 1.8 2.4z' }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M11.4 16.6h5.6' }],
+])
+
+/** The `pinwheel` icon, in the leisure category. */
+export const PinwheelIcon = /* #__PURE__ */ createIcon('pinwheel', [
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M12 15v6.5' }],
+  ['path', 's', { d: 'M12 9L18.5 9L18.5 2.5z' }],
+  ['path', 's', { d: 'M12 9L5.5 9L5.5 15.5z' }],
+  ['path', 'p', { d: 'M12 9L12 2.5L5.5 2.5z' }],
+  ['path', 'p', { d: 'M12 9L12 15.5L18.5 15.5z' }],
+])
+
+/** The `playing-cards` icon, in the leisure category. */
+export const PlayingCardsIcon = /* #__PURE__ */ createIcon('playing-cards', [
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M4.6 17.6V4.6a1.6 1.6 0 0 1 1.6-1.6h8.4' }],
+  ['rect', 's', { x: 8.5, y: 6, width: 12, height: 15.5, rx: 2 }],
+  ['path', 'p', { d: 'M14.5 18l-3.4-3.5a2.1 2.1 0 0 1 3.4-2.4 2.1 2.1 0 0 1 3.4 2.4z' }],
+])
+
+/** The `pottery-vase` icon, in the leisure category. */
+export const PotteryVaseIcon = /* #__PURE__ */ createIcon('pottery-vase', [
+  ['path', 's', { d: 'M8.5 2.5h7v1.5c0 1-1.5 1.5-1.5 3 0 1 5 3 5 8 0 3-1.5 5-3 6.5H8c-1.5-1.5-3-3.5-3-6.5 0-5 5-7 5-8 0-1.5-1.5-2-1.5-3z' }],
+  ['rect', 'p', { x: 7.8, y: 2.5, width: 8.4, height: 2.4, rx: 1.2 }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M6.4 13.2h11.2' }],
+])
+
+/** The `roller-coaster` icon, in the leisure category. */
+export const RollerCoasterIcon = /* #__PURE__ */ createIcon('roller-coaster', [
+  ['path', 'sk', { strokeWidth: 2.4, d: 'M6 21.5v-5M10.5 21.5V10M15 21.5v-7M19.5 21.5v-6' }],
+  ['path', 'pk', { strokeWidth: 3, d: 'M2.5 20.5C6 20.5 6.5 8 10.5 8s4.5 8 7.5 8 3-3 3.5-4.5' }],
+  ['rect', 'p', { x: 7.6, y: 2.6, width: 5.8, height: 3.4, rx: 1 }],
+])
+
+/** The `rubiks-cube` icon, in the leisure category. */
+export const RubiksCubeIcon = /* #__PURE__ */ createIcon('rubiks-cube', [
+  ['path', 's', { d: 'M3.9 8L5.9 9.1L5.9 11.4L3.9 10.2zM3.9 11.1L5.9 12.3L5.9 14.6L3.9 13.4zM3.9 14.3L5.9 15.5L5.9 17.7L3.9 16.6zM6.7 9.6L8.8 10.7L8.8 13L6.7 11.8zM6.7 12.7L8.8 13.9L8.8 16.2L6.7 15zM6.7 15.9L8.8 17.1L8.8 19.3L6.7 18.2zM9.6 11.2L11.6 12.3L11.6 14.6L9.6 13.4zM9.6 14.3L11.6 15.5L11.6 17.8L9.6 16.6zM9.6 17.5L11.6 18.7L11.6 20.9L9.6 19.8z' }],
+  ['path', 's', { d: 'M12.4 12.3L14.4 11.2L14.4 13.4L12.4 14.6zM12.4 15.5L14.4 14.3L14.4 16.6L12.4 17.8zM12.4 18.7L14.4 17.5L14.4 19.8L12.4 20.9zM15.2 10.7L17.3 9.6L17.3 11.8L15.2 13zM15.2 13.9L17.3 12.7L17.3 15L15.2 16.2zM15.2 17.1L17.3 15.9L17.3 18.2L15.2 19.3zM18.1 9.1L20.1 8L20.1 10.2L18.1 11.4zM18.1 12.3L20.1 11.1L20.1 13.4L18.1 14.6zM18.1 15.5L20.1 14.3L20.1 16.6L18.1 17.7z' }],
+  ['path', 'p', { d: 'M12 2.9L14 4.1L12 5.3L10 4.1zM9.2 4.5L11.2 5.7L9.2 6.9L7.1 5.7zM6.3 6.1L8.4 7.3L6.3 8.5L4.3 7.3zM14.8 4.5L16.9 5.7L14.8 6.9L12.8 5.7zM12 6.1L14 7.3L12 8.5L10 7.3zM9.2 7.7L11.2 8.9L9.2 10.1L7.1 8.9zM17.7 6.1L19.7 7.3L17.7 8.5L15.6 7.3zM14.8 7.7L16.9 8.9L14.8 10.1L12.8 8.9zM12 9.3L14 10.5L12 11.7L10 10.5z' }],
+])
+
+/** The `sandcastle` icon, in the leisure category. */
+export const SandcastleIcon = /* #__PURE__ */ createIcon('sandcastle', [
+  ['path', 's', { d: 'M3.5 21.5 4.5 12h5l.2 2h4.6l.2-2h5l1 9.5z' }],
+  ['path', 's', { d: 'M8.6 21.5 9.5 8h5l.9 13.5z' }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M12 8V3.2' }],
+  ['path', 'p', { d: 'M12.8 2.5l4 1.8-4 1.8z' }],
+  ['path', 'p', { d: 'M10.4 21.5v-2.6a1.6 1.6 0 0 1 3.2 0v2.6z' }],
+])
+
+/** The `scrapbook` icon, in the leisure category. */
+export const ScrapbookIcon = /* #__PURE__ */ createIcon('scrapbook', [
+  ['rect', 's', { x: 3.5, y: 2.5, width: 17, height: 19, rx: 2 }],
+  ['rect', 'p', { transform: 'rotate(-8 12 12)', x: 6.5, y: 5.5, width: 8.5, height: 7, rx: 1 }],
+  ['path', 'p', { d: 'M16 19.2l-2.8-2.9a1.7 1.7 0 0 1 2.8-2 1.7 1.7 0 0 1 2.8 2z' }],
+])
+
+/** The `sewing-machine` icon, in the leisure category. */
+export const SewingMachineIcon = /* #__PURE__ */ createIcon('sewing-machine', [
+  ['path', 's', { d: 'M6.5 3.5H18a2.5 2.5 0 0 1 2.5 2.5v12H14.5V9.5h-5V13H3.5V6.5a3 3 0 0 1 3-3z' }],
+  ['circle', 'p', { cx: 17.5, cy: 8, r: 1.6 }],
+  ['path', 'pk', { strokeWidth: 2.2, d: 'M6.5 13v3' }],
+  ['rect', 'p', { x: 2.5, y: 18.2, width: 19, height: 3.3, rx: 1.4 }],
+])
+
+/** The `slide` icon, in the leisure category. */
+export const SlideIcon = /* #__PURE__ */ createIcon('slide', [
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M4 21.5V5M8.4 21.5V5' }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M4 9.6h4.4M4 14h4.4M4 18.4h4.4' }],
+  ['path', 'pk', { strokeWidth: 3, d: 'M8.6 5.5c5 0 5 7.5 8 11.5 1.4 1.9 2.8 3 4.9 3' }],
+])
+
+/** The `snow-globe` icon, in the leisure category. */
+export const SnowGlobeIcon = /* #__PURE__ */ createIcon('snow-globe', [
+  ['circle', 's', { cx: 12, cy: 10, r: 7.5 }],
+  ['path', 'p', { d: 'M6 17.5h12l1.5 4h-15z' }],
+  ['path', 'p', { d: 'M12 6l3.2 5.4H8.8z' }],
+  ['circle', 'p', { cx: 8.4, cy: 7, r: 1 }],
+  ['circle', 'p', { cx: 16, cy: 6, r: 1 }],
+  ['circle', 'p', { cx: 15.6, cy: 14, r: 1 }],
+])
+
+/** The `sticker` icon, in the leisure category. */
+export const StickerIcon = /* #__PURE__ */ createIcon('sticker', [
+  ['path', 's', { d: 'M5 3h14a2 2 0 0 1 2 2v9l-7 7H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z' }],
+  ['path', 'p', { d: 'M14 21v-5a2 2 0 0 1 2-2h5z' }],
+  ['circle', 'p', { cx: 8.6, cy: 8.6, r: 1.4 }],
+  ['circle', 'p', { cx: 13.4, cy: 8.6, r: 1.4 }],
+  ['path', 'pk', { strokeWidth: 2.2, d: 'M7.6 12.4c1.8 2 4.8 2 6.6 0' }],
+])
+
+/** The `swimming-pool` icon, in the leisure category. */
+export const SwimmingPoolIcon = /* #__PURE__ */ createIcon('swimming-pool', [
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M8 14V6a2.6 2.6 0 0 0-2.6-2.6M16 14V6a2.6 2.6 0 0 0-2.6-2.6' }],
+  ['path', 'pk', { strokeWidth: 2.2, d: 'M8 7.6h8M8 11.4h8' }],
+  ['path', 'sk', { strokeWidth: 2.4, d: 'M2.5 17.6c1.6 1.4 3.2 1.4 4.75 0s3.2-1.4 4.75 0 3.2 1.4 4.75 0 3.2-1.4 4.75 0' }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M2.5 21.2c1.6 1.4 3.2 1.4 4.75 0s3.2-1.4 4.75 0 3.2 1.4 4.75 0 3.2-1.4 4.75 0' }],
+])
+
+/** The `swing` icon, in the leisure category. */
+export const SwingIcon = /* #__PURE__ */ createIcon('swing', [
+  ['path', 'pk', { strokeWidth: 2.8, d: 'M3 21.5 7 3.5h10l4 18' }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M9.5 4.5v9.5M14.5 4.5v9.5' }],
+  ['rect', 'p', { x: 7.6, y: 14.2, width: 8.8, height: 2.6, rx: 1.3 }],
+])
+
+/** The `teddy-bear` icon, in the leisure category. */
+export const TeddyBearIcon = /* #__PURE__ */ createIcon('teddy-bear', [
+  ['circle', 's', { cx: 6.2, cy: 6.2, r: 3.2 }],
+  ['circle', 's', { cx: 17.8, cy: 6.2, r: 3.2 }],
+  ['circle', 's', { cx: 12, cy: 13.2, r: 8.2 }],
+  ['circle', 'p', { cx: 6.2, cy: 6.2, r: 1.4 }],
+  ['circle', 'p', { cx: 17.8, cy: 6.2, r: 1.4 }],
+  ['circle', 'p', { cx: 9, cy: 11.6, r: 1.4 }],
+  ['circle', 'p', { cx: 15, cy: 11.6, r: 1.4 }],
+  ['ellipse', 'p', { cx: 12, cy: 15.2, rx: 1.9, ry: 1.4 }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M10.4 18.2c.9.9 2.3.9 3.2 0' }],
+])
+
+/** The `telescope` icon, in the leisure category. */
+export const TelescopeIcon = /* #__PURE__ */ createIcon('telescope', [
+  ['rect', 's', { transform: 'rotate(-25 12 12)', x: 4.5, y: 8, width: 12, height: 6, rx: 1.5 }],
+  ['rect', 'p', { transform: 'rotate(-25 12 12)', x: 15.5, y: 7, width: 4.5, height: 8, rx: 1.2 }],
+  ['rect', 'p', { transform: 'rotate(-25 12 12)', x: 3, y: 9.5, width: 2.4, height: 3, rx: 0.8 }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M12 15.4 8.4 21.5M12 15.4l3.6 6.1' }],
+])
+
+/** The `theatre-masks` icon, in the leisure category. */
+export const TheatreMasksIcon = /* #__PURE__ */ createIcon('theatre-masks', [
+  ['path', 's', { fillRule: 'evenodd', d: 'M2.5 3.6c3.2 1 6.3 1 9.5 0v5.2a4.75 4.75 0 0 1-9.5 0zM4.6 7.2a1.1 1.1 0 1 0 2.2 0 1.1 1.1 0 1 0-2.2 0zM7.7 7.2a1.1 1.1 0 1 0 2.2 0 1.1 1.1 0 1 0-2.2 0zM5 11.6a2.25 2.25 0 0 1 4.5 0z' }],
+  ['path', 'p', { fillRule: 'evenodd', d: 'M9.5 9.6c4 1 8 1 12 0v5.9a6 6 0 0 1-12 0zM12 13.4a1.2 1.2 0 1 0 2.4 0 1.2 1.2 0 1 0-2.4 0zM16.6 13.4a1.2 1.2 0 1 0 2.4 0 1.2 1.2 0 1 0-2.4 0zM12.8 16.4h5.4a2.7 2.7 0 0 1-5.4 0z' }],
+])
+
+/** The `toy-brick` icon, in the leisure category. */
+export const ToyBrickIcon = /* #__PURE__ */ createIcon('toy-brick', [
+  ['rect', 's', { x: 2.5, y: 9, width: 19, height: 12, rx: 2 }],
+  ['rect', 'p', { x: 4.5, y: 5, width: 5.5, height: 4, rx: 1 }],
+  ['rect', 'p', { x: 14, y: 5, width: 5.5, height: 4, rx: 1 }],
+])
+
+/** The `toy-car` icon, in the leisure category. */
+export const ToyCarIcon = /* #__PURE__ */ createIcon('toy-car', [
+  ['path', 's', { d: 'M2.5 17v-3.6a2 2 0 0 1 2-2h1.8l2.6-4a2 2 0 0 1 1.7-.9h3.8a2 2 0 0 1 1.7.9l2.6 4h.8a2 2 0 0 1 2 2V17z' }],
+  ['path', 'p', { d: 'M9.6 11.4l1.4-2.4h2l1.4 2.4z' }],
+  ['path', 'pk', { strokeWidth: 2.2, d: 'M12 6.5V4' }],
+  ['ellipse', 'p', { cx: 12, cy: 3.4, rx: 2.6, ry: 1.3 }],
+  ['circle', 'p', { cx: 7, cy: 17.6, r: 2.9 }],
+  ['circle', 'p', { cx: 17, cy: 17.6, r: 2.9 }],
+])
+
+/** The `trumpet` icon, in the leisure category. */
+export const TrumpetIcon = /* #__PURE__ */ createIcon('trumpet', [
+  ['rect', 's', { x: 4.5, y: 12.5, width: 10.5, height: 6, rx: 3 }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M2.8 12.5H15' }],
+  ['path', 'p', { d: 'M13.8 11.2 21 6.8v11.4l-7.2-4.4z' }],
+  ['rect', 'p', { x: 5, y: 6.6, width: 2.2, height: 5.2, rx: 1.1 }],
+  ['rect', 'p', { x: 8.4, y: 6.6, width: 2.2, height: 5.2, rx: 1.1 }],
+  ['rect', 'p', { x: 11.8, y: 6.6, width: 2.2, height: 5.2, rx: 1.1 }],
+])
+
+/** The `ukulele` icon, in the leisure category. */
+export const UkuleleIcon = /* #__PURE__ */ createIcon('ukulele', [
+  ['circle', 's', { cx: 12, cy: 16, r: 5.6 }],
+  ['circle', 's', { cx: 12, cy: 10.4, r: 4.4 }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M12 5v4' }],
+  ['rect', 'p', { x: 10.2, y: 2, width: 3.6, height: 3.8, rx: 1 }],
+  ['circle', 'p', { cx: 12, cy: 14.2, r: 2 }],
+  ['rect', 'p', { x: 9.6, y: 18.2, width: 4.8, height: 1.8, rx: 0.9 }],
+])
+
+/** The `violin` icon, in the leisure category. */
+export const ViolinIcon = /* #__PURE__ */ createIcon('violin', [
+  ['ellipse', 's', { cx: 10, cy: 10.6, rx: 3.8, ry: 3.4 }],
+  ['ellipse', 's', { cx: 10, cy: 16.8, rx: 4.6, ry: 4.4 }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M10 4.6v8' }],
+  ['circle', 'p', { cx: 10, cy: 3.6, r: 1.6 }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M7.8 14.8v2.6M12.2 14.8v2.6' }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M17 21.5 20.5 3' }],
+])
+
+/** The `yarn` icon, in the leisure category. */
+export const YarnIcon = /* #__PURE__ */ createIcon('yarn', [
+  ['circle', 's', { cx: 12, cy: 10.8, r: 8.3 }],
+  ['circle', 'pk', { strokeWidth: 2.2, cx: 12, cy: 10.8, r: 7.2 }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M5.8 8c4.6.2 9 3.8 10.4 9.2M8.4 4.6c4.6.8 8.6 4.6 10 9.6' }],
+  ['path', 'pk', { strokeWidth: 2.2, d: 'M12 18c.4 2 2 3.5 4.4 3.5h5.1' }],
+])
+
+/** The `yo-yo` icon, in the leisure category. */
+export const YoYoIcon = /* #__PURE__ */ createIcon('yo-yo', [
+  ['circle', 's', { cx: 12, cy: 14, r: 7.8 }],
+  ['circle', 'pk', { strokeWidth: 2, cx: 12, cy: 14, r: 5 }],
+  ['circle', 'p', { cx: 12, cy: 14, r: 1.8 }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M14 14V5.6' }],
+  ['circle', 'pk', { strokeWidth: 2, cx: 14, cy: 4, r: 1.6 }],
+])
+
 /** The `album` icon, in the media category. */
 export const AlbumIcon = /* #__PURE__ */ createIcon('album', [
   ['rect', 's', { x: 2.5, y: 2.5, width: 19, height: 19, rx: 2.5 }],
@@ -4959,6 +6912,13 @@ export const WaveformIcon = /* #__PURE__ */ createIcon('waveform', [
   ['path', 'pk', { strokeWidth: 2.6, d: 'M4 10.4v3.2M8 7v10M12 4v16M16 8v8M20 10.6v2.8' }],
 ])
 
+/** The `acorn` icon, in the nature category. */
+export const AcornIcon = /* #__PURE__ */ createIcon('acorn', [
+  ['path', 's', { d: 'M6.6 11h10.8v1.6c0 4-2.6 7.6-5.4 8.9-2.8-1.3-5.4-4.9-5.4-8.9z' }],
+  ['path', 'p', { d: 'M12 5.2c4.1 0 7.5 2.2 7.5 5.6a1.4 1.4 0 0 1-1.4 1.4H5.9a1.4 1.4 0 0 1-1.4-1.4c0-3.4 3.4-5.6 7.5-5.6z' }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M12 4.6c0-1 .6-1.6 1.6-2' }],
+])
+
 /** The `apple` icon, in the nature category. */
 export const AppleIcon = /* #__PURE__ */ createIcon('apple', [
   ['path', 's', { d: 'M14.5 5.6c.6-2.2 2.4-3.2 5-3-.6 2.2-2.4 3.2-5 3z' }],
@@ -4966,11 +6926,56 @@ export const AppleIcon = /* #__PURE__ */ createIcon('apple', [
   ['path', 'pk', { strokeWidth: 2.4, d: 'M12 6.6c0-1.6.5-2.8 1.4-3.8' }],
 ])
 
+/** The `bee` icon, in the nature category. */
+export const BeeIcon = /* #__PURE__ */ createIcon('bee', [
+  ['ellipse', 's', { cx: 9.8, cy: 6.6, rx: 2.4, ry: 3.6 }],
+  ['ellipse', 's', { cx: 15, cy: 6.6, rx: 2.4, ry: 3.6 }],
+  ['ellipse', 's', { cx: 12.6, cy: 14.4, rx: 7, ry: 5 }],
+  ['circle', 'p', { cx: 5.4, cy: 14.4, r: 2.8 }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M10.6 10.2v8.4M14.8 10.2v8.4' }],
+  ['path', 'p', { d: 'M19.4 12.8l2.6 1.6-2.6 1.6z' }],
+])
+
 /** The `bird` icon, in the nature category. */
 export const BirdIcon = /* #__PURE__ */ createIcon('bird', [
   ['path', 's', { d: 'M3 6.4c4.6-.4 8.2 1.6 9.8 5.6-4.6 1-8.2-1.4-9.8-5.6z' }],
   ['path', 'p', { fillRule: 'evenodd', d: 'M14.5 6a4.5 4.5 0 0 1 4.5 4.5c0 5.2-4.2 9.5-9.5 9.5H3.5c2.6-1.6 4.4-4 5.4-7.2A6 6 0 0 1 14.5 6zM14.6 9.6a1.1 1.1 0 1 0 2.2 0 1.1 1.1 0 1 0-2.2 0z' }],
   ['path', 'p', { d: 'M18.6 8.4 22 9.8l-3.4 1.6z' }],
+])
+
+/** The `butterfly` icon, in the nature category. */
+export const ButterflyIcon = /* #__PURE__ */ createIcon('butterfly', [
+  ['circle', 's', { cx: 8.2, cy: 15.8, r: 3.6 }],
+  ['circle', 's', { cx: 15.8, cy: 15.8, r: 3.6 }],
+  ['circle', 'p', { cx: 7.2, cy: 8, r: 4.4 }],
+  ['circle', 'p', { cx: 16.8, cy: 8, r: 4.4 }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M12 9v10.4' }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M11.2 6 10 3M12.8 6 14 3' }],
+])
+
+/** The `cactus` icon, in the nature category. */
+export const CactusIcon = /* #__PURE__ */ createIcon('cactus', [
+  ['path', 's', { d: 'M5.5 17.4h13l-1.2 3.4a1 1 0 0 1-.9.7H7.6a1 1 0 0 1-.9-.7z' }],
+  ['rect', 'p', { x: 9.4, y: 2.6, width: 5.2, height: 14.8, rx: 2.6 }],
+  ['path', 'pk', { strokeWidth: 2.8, d: 'M9.4 13.2H8a2.4 2.4 0 0 1-2.4-2.4V7.6M14.6 10.6H16a2.4 2.4 0 0 0 2.4-2.4V5.4' }],
+])
+
+/** The `cat` icon, in the nature category. */
+export const CatIcon = /* #__PURE__ */ createIcon('cat', [
+  ['path', 's', { d: 'M4.5 3.6a.8.8 0 0 1 1.3-.6l3.4 3.4a8.4 8.4 0 0 1 5.6 0L18.2 3a.8.8 0 0 1 1.3.6v9.4c0 4.4-3.4 8-7.5 8s-7.5-3.6-7.5-8z' }],
+  ['ellipse', 'p', { cx: 9.1, cy: 12.8, rx: 1.3, ry: 1.7 }],
+  ['ellipse', 'p', { cx: 14.9, cy: 12.8, rx: 1.3, ry: 1.7 }],
+  ['path', 'p', { d: 'M10.6 16h2.8L12 17.8z' }],
+])
+
+/** The `chicken` icon, in the nature category. */
+export const ChickenIcon = /* #__PURE__ */ createIcon('chicken', [
+  ['path', 's', { d: 'M7.4 9.6h2.2c1.4 1.8 3.4 2.4 5.4 1.6l5.4-4.8c1.2 6.4-.6 12.4-8.6 12.4-4.2 0-6.8-2.4-6.8-5.8 0-1.8 1-3.4 2.4-3.4z' }],
+  ['path', 'p', { fillRule: 'evenodd', d: 'M8.4 4.8a3 3 0 1 0 0 6 3 3 0 1 0 0-6zM8.8 6.8a1 1 0 1 0 0 2 1 1 0 1 0 0-2z' }],
+  ['circle', 'p', { cx: 7.4, cy: 3.6, r: 1.3 }],
+  ['circle', 'p', { cx: 9.8, cy: 3.4, r: 1.3 }],
+  ['path', 'p', { d: 'M5.6 7 2.6 8.2l3 1.4z' }],
+  ['path', 'pk', { strokeWidth: 2.2, d: 'M10.4 19.2v2.2M14 19.2v2.2' }],
 ])
 
 /** The `cloud` icon, in the nature category. */
@@ -5022,16 +7027,59 @@ export const CloudSunIcon = /* #__PURE__ */ createIcon('cloud-sun', [
   ['circle', 'p', { cx: 8.5, cy: 12.8, r: 4 }],
 ])
 
+/** The `clover` icon, in the nature category. */
+export const CloverIcon = /* #__PURE__ */ createIcon('clover', [
+  ['path', 'p', { transform: 'rotate(45 12 12)', d: 'M12 11.2c-1.3-.6-4.4-2-4.4-4.6a2.2 2.2 0 0 1 4.4-.8 2.2 2.2 0 0 1 4.4.8c0 2.6-3.1 4-4.4 4.6z' }],
+  ['path', 'p', { transform: 'rotate(135 12 12)', d: 'M12 11.2c-1.3-.6-4.4-2-4.4-4.6a2.2 2.2 0 0 1 4.4-.8 2.2 2.2 0 0 1 4.4.8c0 2.6-3.1 4-4.4 4.6z' }],
+  ['path', 'p', { transform: 'rotate(225 12 12)', d: 'M12 11.2c-1.3-.6-4.4-2-4.4-4.6a2.2 2.2 0 0 1 4.4-.8 2.2 2.2 0 0 1 4.4.8c0 2.6-3.1 4-4.4 4.6z' }],
+  ['path', 'p', { transform: 'rotate(315 12 12)', d: 'M12 11.2c-1.3-.6-4.4-2-4.4-4.6a2.2 2.2 0 0 1 4.4-.8 2.2 2.2 0 0 1 4.4.8c0 2.6-3.1 4-4.4 4.6z' }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M12.8 13.6c.4 3.4 1.8 5.8 4.2 7.6' }],
+])
+
+/** The `cow` icon, in the nature category. */
+export const CowIcon = /* #__PURE__ */ createIcon('cow', [
+  ['rect', 's', { x: 6, y: 5, width: 12, height: 12.5, rx: 4.5 }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M6.4 6.8C4.2 6.6 3 5.2 3 3.2M17.6 6.8c2.2-.2 3.4-1.6 3.4-3.6' }],
+  ['ellipse', 'p', { cx: 3.6, cy: 10, rx: 1.6, ry: 1.2 }],
+  ['ellipse', 'p', { cx: 20.4, cy: 10, rx: 1.6, ry: 1.2 }],
+  ['circle', 'p', { cx: 9.4, cy: 10, r: 1.1 }],
+  ['circle', 'p', { cx: 14.6, cy: 10, r: 1.1 }],
+  ['path', 'p', { fillRule: 'evenodd', d: 'M12 13.8c3.2 0 5.6 1.6 5.6 3.8s-2.4 3.9-5.6 3.9-5.6-1.7-5.6-3.9 2.4-3.8 5.6-3.8zM9.6 16.8a1 1 0 1 0 0 2 1 1 0 1 0 0-2zM14.4 16.8a1 1 0 1 0 0 2 1 1 0 1 0 0-2z' }],
+])
+
+/** The `dog` icon, in the nature category. */
+export const DogIcon = /* #__PURE__ */ createIcon('dog', [
+  ['path', 's', { d: 'M12 5c3.6 0 6 2.6 6 6.4v3.2c0 3.6-2.6 6.4-6 6.4s-6-2.8-6-6.4v-3.2C6 7.6 8.4 5 12 5z' }],
+  ['path', 'p', { d: 'M7.6 5.6C5 4.6 2.5 6 2.5 9.4c0 2.6 1 4.6 2.6 5.3 1.4.6 2.5-.6 2.6-2.4zM16.4 5.6c2.6-1 5.1.4 5.1 3.8 0 2.6-1 4.6-2.6 5.3-1.4.6-2.5-.6-2.6-2.4z' }],
+  ['circle', 'p', { cx: 10, cy: 11.6, r: 1.1 }],
+  ['circle', 'p', { cx: 14, cy: 11.6, r: 1.1 }],
+  ['ellipse', 'p', { cx: 12, cy: 16.2, rx: 2.2, ry: 1.6 }],
+])
+
 /** The `drop` icon, in the nature category. */
 export const DropIcon = /* #__PURE__ */ createIcon('drop', [
   ['path', 's', { d: 'M5.8 3c1.2 1.6 2.4 3 2.4 4.4a2.4 2.4 0 0 1-4.8 0C3.4 6 4.6 4.6 5.8 3z' }],
   ['path', 'p', { d: 'M13.5 3c3 4 6.5 7.8 6.5 11.6a6.5 6.5 0 0 1-13 0C7 10.8 10.5 7 13.5 3z' }],
 ])
 
+/** The `feather` icon, in the nature category. */
+export const FeatherIcon = /* #__PURE__ */ createIcon('feather', [
+  ['path', 'p', { d: 'M20.6 3.4C14.4 3.4 8.6 7.6 7.2 14.4l2.4-.8-1.8 3c5.8 0 11-4.4 12.8-13.2z' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M3.2 20.8 9 15' }],
+])
+
 /** The `fish` icon, in the nature category. */
 export const FishIcon = /* #__PURE__ */ createIcon('fish', [
   ['path', 's', { d: 'M10.6 7c1-2.2 2.6-3.4 4.8-3.4-.4 1.2-.5 2.3-.3 3.4zM2.5 7.5 8.4 12l-5.9 4.5c.8-1.5 1.2-3 1.2-4.5s-.4-3-1.2-4.5z' }],
   ['path', 'p', { fillRule: 'evenodd', d: 'M6 12c2-3.8 5-6 8.5-6 3.2 0 5.8 2.4 7 6-1.2 3.6-3.8 6-7 6-3.5 0-6.5-2.2-8.5-6zM16 11a1.2 1.2 0 1 0 2.4 0 1.2 1.2 0 1 0-2.4 0z' }],
+])
+
+/** The `fish-tank` icon, in the nature category. */
+export const FishTankIcon = /* #__PURE__ */ createIcon('fish-tank', [
+  ['rect', 's', { x: 3, y: 5, width: 18, height: 16.5, rx: 2.5 }],
+  ['rect', 'p', { x: 2, y: 3, width: 20, height: 2.8, rx: 1.4 }],
+  ['path', 'p', { d: 'M5.4 10.6 9 13.4l-3.6 2.8zM8.4 13.4c1.4-2.2 3.2-3.2 5.2-3.2 2.2 0 3.8 1.2 4.6 3.2-.8 2-2.4 3.2-4.6 3.2-2 0-3.8-1-5.2-3.2z' }],
+  ['circle', 'p', { cx: 17.4, cy: 8, r: 1.1 }],
 ])
 
 /** The `flame` icon, in the nature category. */
@@ -5050,6 +7098,25 @@ export const FlowerIcon = /* #__PURE__ */ createIcon('flower', [
   ['circle', 'p', { cx: 12, cy: 12, r: 3 }],
 ])
 
+/** The `hamster` icon, in the nature category. */
+export const HamsterIcon = /* #__PURE__ */ createIcon('hamster', [
+  ['ellipse', 's', { cx: 12, cy: 13.6, rx: 8.6, ry: 7.6 }],
+  ['circle', 'p', { cx: 6.2, cy: 6.6, r: 2.4 }],
+  ['circle', 'p', { cx: 17.8, cy: 6.6, r: 2.4 }],
+  ['circle', 'p', { cx: 9, cy: 12.4, r: 1.1 }],
+  ['circle', 'p', { cx: 15, cy: 12.4, r: 1.1 }],
+  ['ellipse', 'p', { cx: 12, cy: 15.2, rx: 1.3, ry: 1 }],
+  ['ellipse', 'p', { cx: 8.8, cy: 19.4, rx: 1.8, ry: 1.3 }],
+  ['ellipse', 'p', { cx: 15.2, cy: 19.4, rx: 1.8, ry: 1.3 }],
+])
+
+/** The `horse` icon, in the nature category. */
+export const HorseIcon = /* #__PURE__ */ createIcon('horse', [
+  ['path', 's', { d: 'M14.4 2.5l1.2 3.2C18.6 7 20 10 20 14v7.5h-9v-5.1l-2.6 1.8a2 2 0 0 1-2.6-.2L4 16.2a2 2 0 0 1-.2-2.6L11 5.4z' }],
+  ['path', 'p', { d: 'M15.8 4.2c3.4 1.4 5.7 4.8 5.7 9.2v8.1h-3V13.6c0-3.2-1.2-5.6-3.4-7.2z' }],
+  ['circle', 'p', { cx: 12.4, cy: 9, r: 1.2 }],
+])
+
 /** The `insect` icon, in the nature category. */
 export const InsectIcon = /* #__PURE__ */ createIcon('insect', [
   ['ellipse', 's', { cx: 12, cy: 14.2, rx: 5.4, ry: 6.6 }],
@@ -5059,16 +7126,51 @@ export const InsectIcon = /* #__PURE__ */ createIcon('insect', [
   ['path', 'pk', { strokeWidth: 2, d: 'M10.4 3.8 9 2.6M13.6 3.8 15 2.6' }],
 ])
 
+/** The `ladybird` icon, in the nature category. */
+export const LadybirdIcon = /* #__PURE__ */ createIcon('ladybird', [
+  ['path', 'p', { d: 'M8.4 7.6a3.6 3.6 0 0 1 7.2 0z' }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M10.2 4.4 8.8 2.6M13.8 4.4l1.4-1.8' }],
+  ['circle', 's', { cx: 12, cy: 14.2, r: 7.4 }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M12 8.6v12.2' }],
+  ['circle', 'p', { cx: 7.8, cy: 12.4, r: 1.7 }],
+  ['circle', 'p', { cx: 16.2, cy: 12.4, r: 1.7 }],
+  ['circle', 'p', { cx: 8.4, cy: 17, r: 1.5 }],
+  ['circle', 'p', { cx: 15.6, cy: 17, r: 1.5 }],
+])
+
 /** The `leaf` icon, in the nature category. */
 export const LeafIcon = /* #__PURE__ */ createIcon('leaf', [
   ['path', 's', { d: 'M20 4c-9.5 0-15 4.5-15 11 0 2.2 1.8 4 4 4C15.5 19 20 13.5 20 4z' }],
   ['path', 'pk', { strokeWidth: 2.6, d: 'M3.6 20.4 13.4 10.6' }],
 ])
 
+/** The `leash` icon, in the nature category. */
+export const LeashIcon = /* #__PURE__ */ createIcon('leash', [
+  ['path', 'sk', { strokeWidth: 3, d: 'M8 11.8a4.4 4.4 0 1 0 0 8.8 4.4 4.4 0 1 0 0-8.8z' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M11.2 12.6 15.6 8.2' }],
+  ['circle', 'pk', { strokeWidth: 2.6, cx: 17.6, cy: 6, r: 2.8 }],
+  ['circle', 'p', { cx: 11, cy: 12.8, r: 2 }],
+])
+
+/** The `maple-leaf` icon, in the nature category. */
+export const MapleLeafIcon = /* #__PURE__ */ createIcon('maple-leaf', [
+  ['path', 'p', { d: 'M12 2.6l1.7 3.2 1.9-.9-.3 4.4 2.9-2.4.7 1.9 2.6-.5-1.3 3.3 1.5 1-4.6 3.6.6 1.6-4.4-.5h-2.6l-4.4.5.6-1.6-4.6-3.6 1.5-1L3.1 8.3l2.6.5.7-1.9 2.9 2.4-.3-4.4 1.9.9z' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M12 16.4v5' }],
+])
+
 /** The `moon` icon, in the nature category. */
 export const MoonIcon = /* #__PURE__ */ createIcon('moon', [
   ['circle', 's', { cx: 11, cy: 13, r: 8.5 }],
   ['path', 'p', { d: 'M10.4 4.5A8.5 8.5 0 1 0 19.5 13.6 6.5 6.5 0 0 1 10.4 4.5z' }],
+])
+
+/** The `moon-full` icon, in the nature category. */
+export const MoonFullIcon = /* #__PURE__ */ createIcon('moon-full', [
+  ['circle', 's', { cx: 12, cy: 12, r: 9.6 }],
+  ['circle', 'p', { cx: 8.6, cy: 9, r: 2.4 }],
+  ['circle', 'p', { cx: 15, cy: 14.6, r: 3 }],
+  ['circle', 'p', { cx: 9.4, cy: 16.4, r: 1.5 }],
+  ['circle', 'p', { cx: 15.4, cy: 7.4, r: 1.3 }],
 ])
 
 /** The `moon-star` icon, in the nature category. */
@@ -5084,6 +7186,19 @@ export const MountainIcon = /* #__PURE__ */ createIcon('mountain', [
   ['path', 'p', { d: 'M8.2 4.6a1.1 1.1 0 0 1 1.9 0l7.4 14.8a.8.8 0 0 1-.7 1.1H3a.8.8 0 0 1-.7-1.1z' }],
 ])
 
+/** The `mushroom` icon, in the nature category. */
+export const MushroomIcon = /* #__PURE__ */ createIcon('mushroom', [
+  ['path', 's', { d: 'M9 13h6v6.5a2 2 0 0 1-2 2h-2a2 2 0 0 1-2-2z' }],
+  ['path', 'p', { fillRule: 'evenodd', d: 'M12 3.5c5 0 9 3.6 9 8.2a1.3 1.3 0 0 1-1.3 1.3H4.3A1.3 1.3 0 0 1 3 11.7c0-4.6 4-8.2 9-8.2zM7.6 7.4a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 1 0 0-2.8zM14.4 6a1.6 1.6 0 1 0 0 3.2 1.6 1.6 0 1 0 0-3.2z' }],
+])
+
+/** The `palm-tree` icon, in the nature category. */
+export const PalmTreeIcon = /* #__PURE__ */ createIcon('palm-tree', [
+  ['path', 's', { d: 'M4.6 21.5c1.6-2 4.4-3 7.4-3s5.8 1 7.4 3z' }],
+  ['path', 'pk', { strokeWidth: 2.8, d: 'M12.6 19.4c0-4.6-.4-7.8-1.6-10.6' }],
+  ['path', 'pk', { strokeWidth: 2.8, d: 'M11 8.4C9.2 5.8 6.2 4.8 3 5.8M11 8.4c-3-.2-5.6 1.4-6.8 4.4M11 8.4c1.4-2.8 4.4-4.2 7.8-3.6M11 8.4c3.2-.8 6.2.6 7.8 3.6' }],
+])
+
 /** The `paw` icon, in the nature category. */
 export const PawIcon = /* #__PURE__ */ createIcon('paw', [
   ['path', 's', { d: 'M12 12c3 0 5.5 3.2 5.5 5.8 0 1.8-1.4 2.7-3 2.7-1 0-1.6-.6-2.5-.6s-1.5.6-2.5.6c-1.6 0-3-.9-3-2.7C6.5 15.2 9 12 12 12z' }],
@@ -5093,11 +7208,78 @@ export const PawIcon = /* #__PURE__ */ createIcon('paw', [
   ['ellipse', 'p', { cx: 19.1, cy: 10.8, rx: 1.9, ry: 2.4 }],
 ])
 
+/** The `pet-bowl` icon, in the nature category. */
+export const PetBowlIcon = /* #__PURE__ */ createIcon('pet-bowl', [
+  ['path', 's', { d: 'M4 14.4h16l-1.4 5.4a2.4 2.4 0 0 1-2.3 1.7H7.7a2.4 2.4 0 0 1-2.3-1.7z' }],
+  ['rect', 'p', { x: 2.5, y: 12, width: 19, height: 2.8, rx: 1.4 }],
+  ['path', 'p', { d: 'M8.4 5.6h7.2a1.7 1.7 0 1 1 1.4 2.6 1.7 1.7 0 1 1-1.4 2.6H8.4a1.7 1.7 0 1 1-1.4-2.6 1.7 1.7 0 1 1 1.4-2.6z' }],
+])
+
+/** The `pine-tree` icon, in the nature category. */
+export const PineTreeIcon = /* #__PURE__ */ createIcon('pine-tree', [
+  ['path', 's', { d: 'M11.3 2.9a.9.9 0 0 1 1.4 0l4.4 5.5h-2.6l4.2 5.4h-2.6l4.1 5a.8.8 0 0 1-.6 1.3H4.4a.8.8 0 0 1-.6-1.3l4.1-5H5.3l4.2-5.4H6.9z' }],
+  ['path', 'pk', { strokeWidth: 3, d: 'M12 21.4V11.6' }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M12 15.6l2.6-2.6' }],
+])
+
+/** The `pollen` icon, in the nature category. */
+export const PollenIcon = /* #__PURE__ */ createIcon('pollen', [
+  ['circle', 's', { cx: 8.6, cy: 11.6, r: 2.6 }],
+  ['circle', 's', { cx: 11.8, cy: 13.9, r: 2.6 }],
+  ['circle', 's', { cx: 10.6, cy: 17.8, r: 2.6 }],
+  ['circle', 's', { cx: 6.6, cy: 17.8, r: 2.6 }],
+  ['circle', 's', { cx: 5.4, cy: 13.9, r: 2.6 }],
+  ['circle', 'p', { cx: 8.6, cy: 15, r: 2.2 }],
+  ['circle', 'p', { cx: 17.6, cy: 4.6, r: 1.4 }],
+  ['circle', 'p', { cx: 20.2, cy: 9.6, r: 1.2 }],
+  ['circle', 'p', { cx: 14.6, cy: 9, r: 1.2 }],
+  ['circle', 'p', { cx: 18.2, cy: 14.2, r: 1.4 }],
+])
+
+/** The `rabbit` icon, in the nature category. */
+export const RabbitIcon = /* #__PURE__ */ createIcon('rabbit', [
+  ['circle', 's', { cx: 12, cy: 15.6, r: 6 }],
+  ['ellipse', 'p', { cx: 9.6, cy: 7, rx: 2, ry: 4.6, transform: 'rotate(-10 12 12)' }],
+  ['ellipse', 'p', { cx: 14.4, cy: 7, rx: 2, ry: 4.6, transform: 'rotate(10 12 12)' }],
+  ['circle', 'p', { cx: 9.8, cy: 15, r: 1.1 }],
+  ['circle', 'p', { cx: 14.2, cy: 15, r: 1.1 }],
+  ['ellipse', 'p', { cx: 12, cy: 18, rx: 1.4, ry: 1 }],
+])
+
 /** The `rainbow` icon, in the nature category. */
 export const RainbowIcon = /* #__PURE__ */ createIcon('rainbow', [
   ['path', 'sk', { strokeWidth: 3, d: 'M6.5 18.5a5.5 5.5 0 0 1 11 0' }],
   ['path', 'pk', { strokeWidth: 3, d: 'M3.5 18.5a8.5 8.5 0 0 1 17 0' }],
   ['path', 'pk', { strokeWidth: 2.6, d: 'M9.2 18.5a2.8 2.8 0 0 1 5.6 0' }],
+])
+
+/** The `rock` icon, in the nature category. */
+export const RockIcon = /* #__PURE__ */ createIcon('rock', [
+  ['path', 's', { d: 'M7.4 9.4l4.6-3a2 2 0 0 1 1.8-.2l4.4 1.8a2 2 0 0 1 1.2 1.3l2 8.4a2 2 0 0 1-2 2.4H8z' }],
+  ['path', 'p', { d: 'M2.6 19.2l1.6-4.4a1.4 1.4 0 0 1 1-.9l3.2-.8a1.4 1.4 0 0 1 1.3.4l2.4 2.4a1.4 1.4 0 0 1 .4 1.1l-.3 2.3a1.2 1.2 0 0 1-1.2 1.1H3.8a1.2 1.2 0 0 1-1.2-1.2z' }],
+])
+
+/** The `rose` icon, in the nature category. */
+export const RoseIcon = /* #__PURE__ */ createIcon('rose', [
+  ['path', 's', { d: 'M12 18.6c.6-2.6 2.6-4 5.4-4-.6 2.6-2.6 4-5.4 4zM12 19.6c-.6-2.6-2.6-4-5.4-4 .6 2.6 2.6 4 5.4 4z' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M12 14v7.4' }],
+  ['circle', 's', { cx: 12, cy: 7, r: 4.4 }],
+  ['path', 'p', { d: 'M6.6 7.6c0-.6.6-1 1.2-.8 1.8.6 3.2 1.6 4.2 3 1-1.4 2.4-2.4 4.2-3 .6-.2 1.2.2 1.2.8v1.8a5.4 5.4 0 0 1-10.8 0z' }],
+])
+
+/** The `shell` icon, in the nature category. */
+export const ShellIcon = /* #__PURE__ */ createIcon('shell', [
+  ['path', 's', { d: 'M12 21 2.6 13.4a10 10 0 0 1 18.8 0z' }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M7.6 16.5 4.6 14.4M16.4 16.5 19.4 14.4M9.6 14.7 7.4 10.3M12 14.2 12 9.2M14.4 14.7 16.6 10.3' }],
+  ['rect', 'p', { x: 9.6, y: 18.4, width: 4.8, height: 3, rx: 1.2 }],
+])
+
+/** The `snail` icon, in the nature category. */
+export const SnailIcon = /* #__PURE__ */ createIcon('snail', [
+  ['circle', 's', { cx: 15, cy: 11.4, r: 6.2 }],
+  ['path', 'p', { d: 'M4.4 9.6c1 0 1.8.8 1.8 1.8V16H20a1.5 1.5 0 0 1 0 3H4.4a1.8 1.8 0 0 1-1.8-1.8v-5.8c0-1 .8-1.8 1.8-1.8z' }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M3.6 9.6 2.8 6.8M5.4 9.6l.8-2.8' }],
+  ['path', 'pk', { strokeWidth: 2.2, d: 'M14 11.4a1.4 1.4 0 0 1 2.8 0 2.8 2.8 0 0 1-5.6 0 4.2 4.2 0 0 1 8.4 0' }],
 ])
 
 /** The `snowflake` icon, in the nature category. */
@@ -5122,6 +7304,15 @@ export const SproutIcon = /* #__PURE__ */ createIcon('sprout', [
   ['path', 'p', { d: 'M12 11c0-4 2.6-6.4 7-6.4 0 4-2.6 6.4-7 6.4z' }],
 ])
 
+/** The `storm` icon, in the nature category. */
+export const StormIcon = /* #__PURE__ */ createIcon('storm', [
+  ['rect', 's', { x: 3, y: 8, width: 18, height: 7, rx: 3.5 }],
+  ['circle', 's', { cx: 9.5, cy: 7.8, r: 4.6 }],
+  ['circle', 's', { cx: 15.6, cy: 9.2, r: 3.6 }],
+  ['path', 'p', { d: 'M13.4 11 9.4 16.6h3l-1 4.9 4.6-6.3h-3z' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M6.6 17.8 5.6 20.4M19 17.8l-1 2.6' }],
+])
+
 /** The `sun` icon, in the nature category. */
 export const SunIcon = /* #__PURE__ */ createIcon('sun', [
   ['circle', 's', { cx: 12, cy: 12, r: 4.4 }],
@@ -5132,6 +7323,21 @@ export const SunIcon = /* #__PURE__ */ createIcon('sun', [
   ['path', 'pk', { strokeWidth: 3, transform: 'rotate(180 12 12)', d: 'M12 2.6v1.6' }],
   ['path', 'pk', { strokeWidth: 3, transform: 'rotate(240 12 12)', d: 'M12 2.6v2.6' }],
   ['path', 'pk', { strokeWidth: 3, transform: 'rotate(300 12 12)', d: 'M12 2.6v1.6' }],
+])
+
+/** The `sunflower` icon, in the nature category. */
+export const SunflowerIcon = /* #__PURE__ */ createIcon('sunflower', [
+  ['ellipse', 's', { cx: 12, cy: 5, rx: 1.9, ry: 3, transform: 'rotate(0 12 12)' }],
+  ['ellipse', 's', { cx: 12, cy: 5, rx: 1.9, ry: 3, transform: 'rotate(36 12 12)' }],
+  ['ellipse', 's', { cx: 12, cy: 5, rx: 1.9, ry: 3, transform: 'rotate(72 12 12)' }],
+  ['ellipse', 's', { cx: 12, cy: 5, rx: 1.9, ry: 3, transform: 'rotate(108 12 12)' }],
+  ['ellipse', 's', { cx: 12, cy: 5, rx: 1.9, ry: 3, transform: 'rotate(144 12 12)' }],
+  ['ellipse', 's', { cx: 12, cy: 5, rx: 1.9, ry: 3, transform: 'rotate(180 12 12)' }],
+  ['ellipse', 's', { cx: 12, cy: 5, rx: 1.9, ry: 3, transform: 'rotate(216 12 12)' }],
+  ['ellipse', 's', { cx: 12, cy: 5, rx: 1.9, ry: 3, transform: 'rotate(252 12 12)' }],
+  ['ellipse', 's', { cx: 12, cy: 5, rx: 1.9, ry: 3, transform: 'rotate(288 12 12)' }],
+  ['ellipse', 's', { cx: 12, cy: 5, rx: 1.9, ry: 3, transform: 'rotate(324 12 12)' }],
+  ['circle', 'p', { cx: 12, cy: 12, r: 4.4 }],
 ])
 
 /** The `sunrise` icon, in the nature category. */
@@ -5158,6 +7364,29 @@ export const ThermometerIcon = /* #__PURE__ */ createIcon('thermometer', [
   ['path', 'pk', { strokeWidth: 2.6, d: 'M12 16.5V8.5' }],
 ])
 
+/** The `thermometer-cold` icon, in the nature category. */
+export const ThermometerColdIcon = /* #__PURE__ */ createIcon('thermometer-cold', [
+  ['rect', 's', { x: 5, y: 2.5, width: 6, height: 13, rx: 3 }],
+  ['circle', 's', { cx: 8, cy: 17.4, r: 4.6 }],
+  ['circle', 'p', { cx: 8, cy: 17.4, r: 2.5 }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M8 16.5V13' }],
+  ['path', 'pk', { strokeWidth: 2.2, d: 'M17.6 3.6v8.8M13.8 5.8l7.6 4.4M13.8 10.2l7.6-4.4' }],
+])
+
+/** The `thermometer-hot` icon, in the nature category. */
+export const ThermometerHotIcon = /* #__PURE__ */ createIcon('thermometer-hot', [
+  ['rect', 's', { x: 6, y: 2.5, width: 6, height: 13, rx: 3 }],
+  ['circle', 's', { cx: 9, cy: 17.4, r: 4.6 }],
+  ['circle', 'p', { cx: 9, cy: 17.4, r: 2.5 }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M9 16.5V5.6' }],
+  ['path', 'pk', { strokeWidth: 2.2, d: 'M16 5c-1.2 1.4-1.2 2.6 0 4s1.2 2.6 0 4M20 5c-1.2 1.4-1.2 2.6 0 4s1.2 2.6 0 4' }],
+])
+
+/** The `tornado` icon, in the nature category. */
+export const TornadoIcon = /* #__PURE__ */ createIcon('tornado', [
+  ['path', 'pk', { strokeWidth: 2.8, d: 'M3 3.6h18M5.6 8.2h13.2M8.4 12.8h8.4M10.4 17.4h4.4M12.2 21.4h.6' }],
+])
+
 /** The `tree` icon, in the nature category. */
 export const TreeIcon = /* #__PURE__ */ createIcon('tree', [
   ['circle', 's', { cx: 12, cy: 8.6, r: 6.2 }],
@@ -5167,11 +7396,41 @@ export const TreeIcon = /* #__PURE__ */ createIcon('tree', [
   ['path', 'pk', { strokeWidth: 2.4, d: 'M12 15.4l2.8-2.8' }],
 ])
 
+/** The `tulip` icon, in the nature category. */
+export const TulipIcon = /* #__PURE__ */ createIcon('tulip', [
+  ['path', 's', { d: 'M12 20.4c-.4-3.2-2.8-5.2-6.4-5.4.2 3.2 2.8 5.2 6.4 5.4zM12 20.4c.4-3.2 2.8-5.2 6.4-5.4-.2 3.2-2.8 5.2-6.4 5.4z' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M12 14v7.4' }],
+  ['path', 'p', { d: 'M7 4.6 9.6 7 12 3.4 14.4 7 17 4.6V10a5 5 0 0 1-10 0z' }],
+])
+
+/** The `turtle` icon, in the nature category. */
+export const TurtleIcon = /* #__PURE__ */ createIcon('turtle', [
+  ['path', 's', { d: 'M16.6 13.4h2.4a2.6 2.6 0 0 0 0-5.2 2.6 2.6 0 0 0-2.6 2.6z' }],
+  ['rect', 's', { x: 5, y: 14.6, width: 3.2, height: 5.8, rx: 1.6 }],
+  ['rect', 's', { x: 13.6, y: 14.6, width: 3.2, height: 5.8, rx: 1.6 }],
+  ['path', 'p', { d: 'M2.5 16.2a8 8 0 0 1 16 0 1 1 0 0 1-1 1h-14a1 1 0 0 1-1-1z' }],
+])
+
 /** The `umbrella` icon, in the nature category. */
 export const UmbrellaIcon = /* #__PURE__ */ createIcon('umbrella', [
   ['path', 's', { d: 'M2.5 12.5a9.5 9.5 0 0 1 19 0z' }],
   ['path', 'p', { d: 'M12 3c-2.4 2.3-4 5.6-4 9.5h8c0-3.9-1.6-7.2-4-9.5z' }],
   ['path', 'pk', { strokeWidth: 2.6, d: 'M12 12.5v6.3a2 2 0 0 1-4 0' }],
+])
+
+/** The `uv-index` icon, in the nature category. */
+export const UvIndexIcon = /* #__PURE__ */ createIcon('uv-index', [
+  ['circle', 'p', { cx: 12, cy: 8.6, r: 3 }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M7.4 8.6 6.4 8.6M8.7 5.3 8 4.6M12 4 12 3M15.3 5.3 16 4.6M16.6 8.6 17.6 8.6M15.3 11.9 16 12.6M8.7 11.9 8 12.6' }],
+  ['rect', 's', { x: 2.5, y: 17.6, width: 19, height: 3.6, rx: 1.8 }],
+  ['rect', 'p', { x: 2.5, y: 17.6, width: 12.5, height: 3.6, rx: 1.8 }],
+])
+
+/** The `volcano` icon, in the nature category. */
+export const VolcanoIcon = /* #__PURE__ */ createIcon('volcano', [
+  ['path', 's', { d: 'M8.6 10h6.8l5.7 9.9a1 1 0 0 1-.9 1.6H3.8a1 1 0 0 1-.9-1.6z' }],
+  ['path', 'p', { d: 'M8.6 10h6.8l-.4 3.6-1.6-1.4-1.4 3-1.4-3-1.6 1.4z' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M12 6.4V3M8.4 7 6.8 5M15.6 7l1.6-2' }],
 ])
 
 /** The `wave` icon, in the nature category. */
@@ -5386,6 +7645,13 @@ export const BabyIcon = /* #__PURE__ */ createIcon('baby', [
   ['path', 'pk', { strokeWidth: 2.4, d: 'M9.8 16.4a2.6 2.6 0 0 0 4.4 0' }],
 ])
 
+/** The `carer` icon, in the people category. */
+export const CarerIcon = /* #__PURE__ */ createIcon('carer', [
+  ['path', 's', { d: 'M2.5 13.2h2.8a4 4 0 0 1 2.4.8l1.4 1h4a1.5 1.5 0 0 1 0 3H9.6h4.6l4.6-3.2a1.5 1.5 0 0 1 1.9 2.3l-4.6 4.2a2.4 2.4 0 0 1-1.6.6H2.5z' }],
+  ['circle', 'p', { cx: 14.6, cy: 3.8, r: 2 }],
+  ['path', 'p', { d: 'M11 11.8c0-2.4 1.6-4 3.6-4s3.6 1.6 3.6 4z' }],
+])
+
 /** The `child` icon, in the people category. */
 export const ChildIcon = /* #__PURE__ */ createIcon('child', [
   ['circle', 'p', { cx: 12, cy: 5, r: 3 }],
@@ -5402,6 +7668,15 @@ export const ContactCardIcon = /* #__PURE__ */ createIcon('contact-card', [
   ['path', 'pk', { strokeWidth: 2.4, d: 'M14.4 10h4M14.4 14h4' }],
 ])
 
+/** The `couple` icon, in the people category. */
+export const CoupleIcon = /* #__PURE__ */ createIcon('couple', [
+  ['path', 's', { d: 'M2.5 20.4c0-3.4 2.4-5.4 5.2-5.4s5.2 2 5.2 5.4a.8.8 0 0 1-.8.8H3.3a.8.8 0 0 1-.8-.8z' }],
+  ['path', 's', { d: 'M11.1 20.4c0-3.4 2.4-5.4 5.2-5.4s5.2 2 5.2 5.4a.8.8 0 0 1-.8.8h-8.8a.8.8 0 0 1-.8-.8z' }],
+  ['circle', 'p', { cx: 7.6, cy: 10.2, r: 3 }],
+  ['circle', 'p', { cx: 16.4, cy: 10.2, r: 3 }],
+  ['path', 'p', { d: 'M12 8.2c0 0-2.6-1.5-2.6-3.3A1.4 1.4 0 0 1 12 4.1a1.4 1.4 0 0 1 2.6.8c0 1.8-2.6 3.3-2.6 3.3z' }],
+])
+
 /** The `crowd` icon, in the people category. */
 export const CrowdIcon = /* #__PURE__ */ createIcon('crowd', [
   ['circle', 's', { cx: 8.7, cy: 4.6, r: 2.2 }],
@@ -5412,6 +7687,15 @@ export const CrowdIcon = /* #__PURE__ */ createIcon('crowd', [
   ['circle', 'p', { cx: 18.8, cy: 10.6, r: 2.6 }],
 ])
 
+/** The `elderly` icon, in the people category. */
+export const ElderlyIcon = /* #__PURE__ */ createIcon('elderly', [
+  ['circle', 'p', { cx: 10.4, cy: 4.4, r: 2.2 }],
+  ['path', 'pk', { strokeWidth: 3, d: 'M7.2 8.6c1.4.2 2.4 1.2 2.6 2.6l.4 3.4' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M9.6 10.4l3.6 2' }],
+  ['path', 'pk', { strokeWidth: 2.2, d: 'M14.6 21.5v-9a1.8 1.8 0 0 0-3.6 0' }],
+  ['path', 'pk', { strokeWidth: 2.8, d: 'M10.2 14.8 7.8 21.2M10.2 14.8l1.2 6.4' }],
+])
+
 /** The `face-angry` icon, in the people category. */
 export const FaceAngryIcon = /* #__PURE__ */ createIcon('face-angry', [
   ['circle', 's', { cx: 12, cy: 12, r: 9.6 }],
@@ -5419,6 +7703,31 @@ export const FaceAngryIcon = /* #__PURE__ */ createIcon('face-angry', [
   ['circle', 'p', { cx: 8.6, cy: 11.4, r: 1.4 }],
   ['circle', 'p', { cx: 15.4, cy: 11.4, r: 1.4 }],
   ['path', 'pk', { strokeWidth: 2.6, d: 'M8.6 17.4a4 4 0 0 1 6.8 0' }],
+])
+
+/** The `face-anxious` icon, in the people category. */
+export const FaceAnxiousIcon = /* #__PURE__ */ createIcon('face-anxious', [
+  ['circle', 's', { cx: 12, cy: 12, r: 9.6 }],
+  ['path', 'pk', { strokeWidth: 2.2, d: 'M6.4 7.4l3.6-1.4M17.6 7.4l-3.6-1.4' }],
+  ['circle', 'p', { cx: 8.8, cy: 10.6, r: 1.5 }],
+  ['circle', 'p', { cx: 15.2, cy: 10.6, r: 1.5 }],
+  ['ellipse', 'p', { cx: 12, cy: 16.2, rx: 1.6, ry: 2 }],
+])
+
+/** The `face-calm` icon, in the people category. */
+export const FaceCalmIcon = /* #__PURE__ */ createIcon('face-calm', [
+  ['circle', 's', { cx: 12, cy: 12, r: 9.6 }],
+  ['path', 'pk', { strokeWidth: 2.2, d: 'M7.2 10a1.8 1.8 0 0 0 3.4 0M13.4 10a1.8 1.8 0 0 0 3.4 0' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M9.4 15a3.2 3.2 0 0 0 5.2 0' }],
+])
+
+/** The `face-cold` icon, in the people category. */
+export const FaceColdIcon = /* #__PURE__ */ createIcon('face-cold', [
+  ['circle', 's', { cx: 12, cy: 12, r: 9.6 }],
+  ['path', 'p', { d: 'M3.4 8.6a9.6 9.6 0 0 1 17.2 0z' }],
+  ['circle', 'p', { cx: 8.8, cy: 11.6, r: 1.4 }],
+  ['circle', 'p', { cx: 15.2, cy: 11.6, r: 1.4 }],
+  ['path', 'pk', { strokeWidth: 2.2, d: 'M7.8 16.4l1.4-1 1.4 1 1.4-1 1.4 1 1.4-1 1.4 1' }],
 ])
 
 /** The `face-confused` icon, in the people category. */
@@ -5438,12 +7747,46 @@ export const FaceCoolIcon = /* #__PURE__ */ createIcon('face-cool', [
   ['path', 'pk', { strokeWidth: 2.6, d: 'M8.6 15.4a4 4 0 0 0 6.8 0' }],
 ])
 
+/** The `face-crying` icon, in the people category. */
+export const FaceCryingIcon = /* #__PURE__ */ createIcon('face-crying', [
+  ['circle', 's', { cx: 12, cy: 12, r: 9.6 }],
+  ['path', 'pk', { strokeWidth: 2.2, d: 'M7.2 9.4a1.8 1.8 0 0 1 3.4 0M13.4 9.4a1.8 1.8 0 0 1 3.4 0' }],
+  ['path', 'p', { d: 'M8.9 11.4c.9 1.3 1.6 2.4 1.6 3.2a1.6 1.6 0 0 1-3.2 0c0-.8.7-1.9 1.6-3.2zM15.1 11.4c.9 1.3 1.6 2.4 1.6 3.2a1.6 1.6 0 0 1-3.2 0c0-.8.7-1.9 1.6-3.2z' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M10 18a2.6 2.6 0 0 1 4 0' }],
+])
+
+/** The `face-dizzy` icon, in the people category. */
+export const FaceDizzyIcon = /* #__PURE__ */ createIcon('face-dizzy', [
+  ['circle', 's', { cx: 12, cy: 12, r: 9.6 }],
+  ['path', 'pk', { strokeWidth: 2.2, d: 'M7.4 7.8l2.8 2.8M10.2 7.8l-2.8 2.8M13.8 7.8l2.8 2.8M16.6 7.8l-2.8 2.8' }],
+  ['ellipse', 'p', { cx: 12, cy: 16, rx: 1.8, ry: 1.8 }],
+])
+
 /** The `face-frown` icon, in the people category. */
 export const FaceFrownIcon = /* #__PURE__ */ createIcon('face-frown', [
   ['circle', 's', { cx: 12, cy: 12, r: 9.6 }],
   ['circle', 'p', { cx: 8.8, cy: 9.8, r: 1.5 }],
   ['circle', 'p', { cx: 15.2, cy: 9.8, r: 1.5 }],
   ['path', 'pk', { strokeWidth: 2.6, d: 'M8.4 16.8a4.2 4.2 0 0 1 7.2 0' }],
+])
+
+/** The `face-grimace` icon, in the people category. */
+export const FaceGrimaceIcon = /* #__PURE__ */ createIcon('face-grimace', [
+  ['circle', 's', { cx: 12, cy: 12, r: 9.6 }],
+  ['circle', 'p', { cx: 8.8, cy: 9.4, r: 1.5 }],
+  ['circle', 'p', { cx: 15.2, cy: 9.4, r: 1.5 }],
+  ['path', 'p', { fillRule: 'evenodd', d: 'M8.6 13.2h6.8a2.2 2.2 0 0 1 0 4.4H8.6a2.2 2.2 0 0 1 0-4.4zM8.6 14.7v1.4h6.8v-1.4z' }],
+])
+
+/** The `face-hot` icon, in the people category. */
+export const FaceHotIcon = /* #__PURE__ */ createIcon('face-hot', [
+  ['circle', 's', { cx: 12, cy: 12, r: 9.6 }],
+  ['circle', 'p', { cx: 8.8, cy: 9.4, r: 1.5 }],
+  ['circle', 'p', { cx: 15.2, cy: 9.4, r: 1.5 }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M8 13.4a4 4 0 0 0 8 0' }],
+  ['path', 'p', { d: 'M10.6 15.6h2.8v1.6a1.4 1.4 0 0 1-2.8 0z' }],
+  ['path', 'p', { d: 'M4.8 3.4c1 1.4 1.8 2.5 1.8 3.4a1.8 1.8 0 0 1-3.6 0c0-.9.8-2 1.8-3.4z' }],
+  ['path', 'p', { d: 'M19.2 3.4c1 1.4 1.8 2.5 1.8 3.4a1.8 1.8 0 0 1-3.6 0c0-.9.8-2 1.8-3.4z' }],
 ])
 
 /** The `face-laugh` icon, in the people category. */
@@ -5461,12 +7804,35 @@ export const FaceLoveIcon = /* #__PURE__ */ createIcon('face-love', [
   ['path', 'pk', { strokeWidth: 2.6, d: 'M8.2 14.6a4.4 4.4 0 0 0 7.6 0' }],
 ])
 
+/** The `face-mask` icon, in the people category. */
+export const FaceMaskIcon = /* #__PURE__ */ createIcon('face-mask', [
+  ['circle', 's', { cx: 12, cy: 12, r: 9.6 }],
+  ['circle', 'p', { cx: 8.8, cy: 8.6, r: 1.5 }],
+  ['circle', 'p', { cx: 15.2, cy: 8.6, r: 1.5 }],
+  ['rect', 'p', { x: 6.4, y: 11.6, width: 11.2, height: 7.4, rx: 2.4 }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M6.4 12.4 3 10.8M17.6 12.4l3.4-1.6' }],
+])
+
 /** The `face-meh` icon, in the people category. */
 export const FaceMehIcon = /* #__PURE__ */ createIcon('face-meh', [
   ['circle', 's', { cx: 12, cy: 12, r: 9.6 }],
   ['circle', 'p', { cx: 8.8, cy: 9.8, r: 1.5 }],
   ['circle', 'p', { cx: 15.2, cy: 9.8, r: 1.5 }],
   ['path', 'pk', { strokeWidth: 2.6, d: 'M8.6 15.4h6.8' }],
+])
+
+/** The `face-neutral` icon, in the people category. */
+export const FaceNeutralIcon = /* #__PURE__ */ createIcon('face-neutral', [
+  ['circle', 's', { cx: 12, cy: 12, r: 9.6 }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M7.2 10h3.2M13.6 10h3.2' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M8.6 15.4h6.8' }],
+])
+
+/** The `face-overwhelmed` icon, in the people category. */
+export const FaceOverwhelmedIcon = /* #__PURE__ */ createIcon('face-overwhelmed', [
+  ['circle', 's', { cx: 12, cy: 12, r: 9.6 }],
+  ['path', 'pk', { strokeWidth: 2.2, d: 'M7 7.6l3 2-3 2M17 7.6l-3 2 3 2' }],
+  ['path', 'p', { d: 'M8 18.2a4 4 0 0 1 8 0z' }],
 ])
 
 /** The `face-plus` icon, in the people category. */
@@ -5476,6 +7842,41 @@ export const FacePlusIcon = /* #__PURE__ */ createIcon('face-plus', [
   ['circle', 'p', { cx: 14.4, cy: 8.6, r: 1.5 }],
   ['path', 'pk', { strokeWidth: 2.6, d: 'M7.4 13.4a4 4 0 0 0 4.8 1.4' }],
   ['path', 'pk', { strokeWidth: 2.6, d: 'M18 15v6M15 18h6' }],
+])
+
+/** The `face-relieved` icon, in the people category. */
+export const FaceRelievedIcon = /* #__PURE__ */ createIcon('face-relieved', [
+  ['circle', 's', { cx: 12, cy: 12, r: 9.6 }],
+  ['path', 'pk', { strokeWidth: 2.2, d: 'M7.2 10a1.8 1.8 0 0 0 3.4 0M13.4 10a1.8 1.8 0 0 0 3.4 0' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M8.2 14.4a4.4 4.4 0 0 0 7.6 0' }],
+  ['path', 'p', { d: 'M17.6 2.6c1 1.4 1.8 2.5 1.8 3.4a1.8 1.8 0 0 1-3.6 0c0-.9.8-2 1.8-3.4z' }],
+])
+
+/** The `face-sad` icon, in the people category. */
+export const FaceSadIcon = /* #__PURE__ */ createIcon('face-sad', [
+  ['circle', 's', { cx: 12, cy: 12, r: 9.6 }],
+  ['path', 'pk', { strokeWidth: 2.2, d: 'M6.4 7.4l3.6-1.4M17.6 7.4l-3.6-1.4' }],
+  ['circle', 'p', { cx: 8.8, cy: 10.6, r: 1.5 }],
+  ['circle', 'p', { cx: 15.2, cy: 10.6, r: 1.5 }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M8.6 17a4 4 0 0 1 6.8 0' }],
+])
+
+/** The `face-shy` icon, in the people category. */
+export const FaceShyIcon = /* #__PURE__ */ createIcon('face-shy', [
+  ['circle', 's', { cx: 12, cy: 12, r: 9.6 }],
+  ['circle', 'p', { cx: 8.8, cy: 10.2, r: 1.4 }],
+  ['circle', 'p', { cx: 15.2, cy: 10.2, r: 1.4 }],
+  ['ellipse', 'p', { cx: 6.6, cy: 13.6, rx: 1.8, ry: 1 }],
+  ['ellipse', 'p', { cx: 17.4, cy: 13.6, rx: 1.8, ry: 1 }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M10.2 15.8a2.4 2.4 0 0 0 3.6 0' }],
+])
+
+/** The `face-sick` icon, in the people category. */
+export const FaceSickIcon = /* #__PURE__ */ createIcon('face-sick', [
+  ['circle', 's', { cx: 12, cy: 12, r: 9.6 }],
+  ['path', 'pk', { strokeWidth: 2.2, d: 'M7.2 9.8h3.2M13.6 9.8h3.2' }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M8.8 15.4h3.4l6.6 3' }],
+  ['circle', 'p', { cx: 19.6, cy: 18.8, r: 1.6 }],
 ])
 
 /** The `face-sleepy` icon, in the people category. */
@@ -5501,6 +7902,33 @@ export const FaceSurprisedIcon = /* #__PURE__ */ createIcon('face-surprised', [
   ['path', 'p', { d: 'M12 13.2a2.2 2.8 0 1 1 0 5.6 2.2 2.8 0 1 1 0-5.6z' }],
 ])
 
+/** The `face-sweat` icon, in the people category. */
+export const FaceSweatIcon = /* #__PURE__ */ createIcon('face-sweat', [
+  ['circle', 's', { cx: 12, cy: 12, r: 9.6 }],
+  ['circle', 'p', { cx: 8.8, cy: 10.6, r: 1.5 }],
+  ['circle', 'p', { cx: 15.2, cy: 10.6, r: 1.5 }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M8.6 16.2h6.8' }],
+  ['path', 'p', { d: 'M17.4 2.6c1 1.4 1.8 2.5 1.8 3.4a1.8 1.8 0 0 1-3.6 0c0-.9.8-2 1.8-3.4z' }],
+])
+
+/** The `face-thinking` icon, in the people category. */
+export const FaceThinkingIcon = /* #__PURE__ */ createIcon('face-thinking', [
+  ['circle', 's', { cx: 12, cy: 12, r: 9.6 }],
+  ['circle', 'p', { cx: 9.4, cy: 9.4, r: 1.5 }],
+  ['circle', 'p', { cx: 15.6, cy: 9.4, r: 1.5 }],
+  ['path', 'pk', { strokeWidth: 2.2, d: 'M13.8 5.8a2.6 2.6 0 0 1 3.6 0' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M11.4 14.6h4' }],
+  ['rect', 'p', { x: 5.8, y: 17.2, width: 7.6, height: 3.6, rx: 1.8 }],
+  ['path', 'pk', { strokeWidth: 2.2, d: 'M12.2 17.6 9.6 14.8' }],
+])
+
+/** The `face-tired` icon, in the people category. */
+export const FaceTiredIcon = /* #__PURE__ */ createIcon('face-tired', [
+  ['circle', 's', { cx: 12, cy: 12, r: 9.6 }],
+  ['path', 'p', { d: 'M7 9.8h3.6a1.8 1.8 0 0 1-3.6 0zM13.4 9.8H17a1.8 1.8 0 0 1-3.6 0z' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M9.4 16h5.2' }],
+])
+
 /** The `face-tongue` icon, in the people category. */
 export const FaceTongueIcon = /* #__PURE__ */ createIcon('face-tongue', [
   ['circle', 's', { cx: 12, cy: 12, r: 9.6 }],
@@ -5518,10 +7946,74 @@ export const FaceWinkIcon = /* #__PURE__ */ createIcon('face-wink', [
   ['path', 'pk', { strokeWidth: 2.6, d: 'M8.2 14.4a4.4 4.4 0 0 0 7.6 0' }],
 ])
 
+/** The `face-yawn` icon, in the people category. */
+export const FaceYawnIcon = /* #__PURE__ */ createIcon('face-yawn', [
+  ['circle', 's', { cx: 12, cy: 12, r: 9.6 }],
+  ['path', 'pk', { strokeWidth: 2.2, d: 'M7.2 9.4h3.2M13.6 9.4h3.2' }],
+  ['ellipse', 'p', { cx: 12, cy: 15.6, rx: 3, ry: 3.6 }],
+])
+
+/** The `family` icon, in the people category. */
+export const FamilyIcon = /* #__PURE__ */ createIcon('family', [
+  ['path', 's', { d: 'M2.5 19.4c0-4 2.2-6.4 4.8-6.4s4.8 2.4 4.8 6.4M11.9 19.4c0-4 2.2-6.4 4.8-6.4s4.8 2.4 4.8 6.4v1.3H2.5z' }],
+  ['path', 's', { d: 'M7.8 21c0-2.4 1.8-4 4.2-4s4.2 1.6 4.2 4z' }],
+  ['circle', 'p', { cx: 7.2, cy: 7, r: 2.8 }],
+  ['circle', 'p', { cx: 16.8, cy: 7, r: 2.8 }],
+  ['circle', 'p', { cx: 12, cy: 12.8, r: 2.2 }],
+])
+
+/** The `fist` icon, in the people category. */
+export const FistIcon = /* #__PURE__ */ createIcon('fist', [
+  ['path', 's', { d: 'M5.2 7a2.6 2.6 0 0 1 2.6-2.6h8.4a2.6 2.6 0 0 1 2.6 2.6v5.4a3.4 3.4 0 0 1-3.4 3.4H8.6a3.4 3.4 0 0 1-3.4-3.4z' }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M8.8 4.8v2.8M12 4.8v2.8M15.2 4.8v2.8' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M6.8 11.2h6.4' }],
+  ['rect', 'p', { x: 8.4, y: 17.4, width: 7.2, height: 4.1, rx: 1.2 }],
+])
+
+/** The `footprints` icon, in the people category. */
+export const FootprintsIcon = /* #__PURE__ */ createIcon('footprints', [
+  ['path', 'p', { d: 'M7.4 9.8c1.8 0 2.6 1.6 2.6 3.8s-.6 3.6-1.4 4.6v1.6a1.6 1.6 0 0 1-3.2 0v-1.8C4.8 16.6 4.6 15 4.8 13c.2-1.8 1-3.2 2.6-3.2z' }],
+  ['circle', 'p', { cx: 6.4, cy: 7.2, r: 1.1 }],
+  ['circle', 'p', { cx: 9.2, cy: 7.6, r: 1 }],
+  ['path', 'p', { d: 'M16.6 6c1.8 0 2.6 1.6 2.6 3.8s-.6 3.6-1.4 4.6v1.6a1.6 1.6 0 0 1-3.2 0v-1.8c-.6-1.4-.8-3-.6-5 .2-1.8 1-3.2 2.6-3.2z' }],
+  ['circle', 'p', { cx: 15.6, cy: 3.4, r: 1.1 }],
+  ['circle', 'p', { cx: 18.4, cy: 3.8, r: 1 }],
+])
+
 /** The `hand-heart` icon, in the people category. */
 export const HandHeartIcon = /* #__PURE__ */ createIcon('hand-heart', [
   ['path', 's', { d: 'M2.5 13.2h2.8a4 4 0 0 1 2.4.8l1.4 1h4a1.5 1.5 0 0 1 0 3H9.6h4.6l4.6-3.2a1.5 1.5 0 0 1 1.9 2.3l-4.6 4.2a2.4 2.4 0 0 1-1.6.6H2.5z' }],
   ['path', 'p', { d: 'M12.6 10.7c0 0-4-2.3-4-5.1A2.2 2.2 0 0 1 12.6 4.2a2.2 2.2 0 0 1 4 1.4c0 2.8-4 5.1-4 5.1z' }],
+])
+
+/** The `hand-holding` icon, in the people category. */
+export const HandHoldingIcon = /* #__PURE__ */ createIcon('hand-holding', [
+  ['path', 's', { d: 'M6.4 10.4h2.2a4 4 0 0 1 2.4.8l1.8 1.4h3.4a1.6 1.6 0 0 1 0 3.2h-3.4 4.2l3.6-2.6a1.6 1.6 0 0 1 2 2.4l-4.4 4.4a3.2 3.2 0 0 1-2.2.9H6.4z' }],
+  ['rect', 'p', { x: 2.5, y: 9.4, width: 2.6, height: 12.1, rx: 1.2 }],
+  ['path', 'pk', { strokeWidth: 2.2, d: 'M12.4 15.6h3.4' }],
+])
+
+/** The `hand-ok` icon, in the people category. */
+export const HandOkIcon = /* #__PURE__ */ createIcon('hand-ok', [
+  ['path', 's', { d: 'M6.4 11.2h12.4v4.6a6 6 0 0 1-6 6h-.8a5.6 5.6 0 0 1-5.6-5.6z' }],
+  ['circle', 'pk', { strokeWidth: 2.4, cx: 9.4, cy: 9, r: 2.6 }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M12.8 11.4V5M16 11.4V4M19.2 11.4V7' }],
+])
+
+/** The `hand-peace` icon, in the people category. */
+export const HandPeaceIcon = /* #__PURE__ */ createIcon('hand-peace', [
+  ['path', 's', { d: 'M6.8 11.6h11.4v4.4a5.8 5.8 0 0 1-5.8 5.8h-.4a5.2 5.2 0 0 1-5.2-5.2z' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M10 11.6 8.8 3.4M13.6 11.6l1.6-8' }],
+  ['path', 'pk', { strokeWidth: 2.2, d: 'M6.8 15.4 4 12.8' }],
+])
+
+/** The `hand-point` icon, in the people category. */
+export const HandPointIcon = /* #__PURE__ */ createIcon('hand-point', [
+  ['path', 's', { d: 'M8 9.2h4.4v11.4h-1.6A4.4 4.4 0 0 1 6.4 16.2V10.8A1.6 1.6 0 0 1 8 9.2z' }],
+  ['path', 's', { d: 'M12.4 13.4h5v7.2h-5z' }],
+  ['path', 'pk', { strokeWidth: 2.8, d: 'M12.6 10.6h8.4' }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M14 15.4h2.8M14 18.6h2.8' }],
+  ['rect', 'p', { x: 2.5, y: 10.4, width: 3, height: 10.6, rx: 1 }],
 ])
 
 /** The `hand-raised` icon, in the people category. */
@@ -5529,6 +8021,26 @@ export const HandRaisedIcon = /* #__PURE__ */ createIcon('hand-raised', [
   ['path', 's', { d: 'M6.6 10.2h13.4v5.2a6.2 6.2 0 0 1-6.2 6.2h-1.4a5.8 5.8 0 0 1-5.8-5.8z' }],
   ['path', 'pk', { strokeWidth: 2.2, d: 'M8 11.4V6.4M11.6 11.4V3.6M15.2 11.4V4.6M18.8 11.4V8' }],
   ['path', 'pk', { strokeWidth: 2.2, d: 'M6.6 16.8 3.4 13' }],
+])
+
+/** The `hand-stop` icon, in the people category. */
+export const HandStopIcon = /* #__PURE__ */ createIcon('hand-stop', [
+  ['path', 's', { d: 'M8.2 2.5h7.6l5.7 5.7v7.6l-5.7 5.7H8.2l-5.7-5.7V8.2z' }],
+  ['path', 'p', { d: 'M7.6 11.6V8.4a1.1 1.1 0 0 1 2.2 0V11h.4V6.6a1.1 1.1 0 0 1 2.2 0V11h.4V7.2a1.1 1.1 0 0 1 2.2 0V11.4h.4V9a1.1 1.1 0 0 1 2.2 0v5a4.4 4.4 0 0 1-4.4 4.4h-.6a4.4 4.4 0 0 1-4.2-3l-1.4-4a1 1 0 0 1 1.4-1z' }],
+])
+
+/** The `hand-thumbs-down` icon, in the people category. */
+export const HandThumbsDownIcon = /* #__PURE__ */ createIcon('hand-thumbs-down', [
+  ['path', 's', { transform: 'rotate(180 12 12)', d: 'M9.4 10.4l2.8-6.6a1.9 1.9 0 0 1 3.4 1.6L14.6 9h4.4a2 2 0 0 1 2 2.4l-1.4 8a2.2 2.2 0 0 1-2.2 1.8H9.4z' }],
+  ['path', 'pk', { transform: 'rotate(180 12 12)', strokeWidth: 2, d: 'M15.6 13h3.6M15.4 16.6h3.4' }],
+  ['rect', 'p', { transform: 'rotate(180 12 12)', x: 3, y: 9.6, width: 4.6, height: 12, rx: 1.2 }],
+])
+
+/** The `hand-thumbs-up` icon, in the people category. */
+export const HandThumbsUpIcon = /* #__PURE__ */ createIcon('hand-thumbs-up', [
+  ['path', 's', { d: 'M9.4 10.4l2.8-6.6a1.9 1.9 0 0 1 3.4 1.6L14.6 9h4.4a2 2 0 0 1 2 2.4l-1.4 8a2.2 2.2 0 0 1-2.2 1.8H9.4z' }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M15.6 13h3.6M15.4 16.6h3.4' }],
+  ['rect', 'p', { x: 3, y: 9.6, width: 4.6, height: 12, rx: 1.2 }],
 ])
 
 /** The `hand-wave` icon, in the people category. */
@@ -5539,6 +8051,21 @@ export const HandWaveIcon = /* #__PURE__ */ createIcon('hand-wave', [
   ['path', 'pk', { strokeWidth: 2, d: 'M2.8 6.4c.4-1.8 1.4-3 3-3.6' }],
 ])
 
+/** The `hands-clapping` icon, in the people category. */
+export const HandsClappingIcon = /* #__PURE__ */ createIcon('hands-clapping', [
+  ['rect', 's', { transform: 'rotate(-24 12 12)', x: 4.4, y: 8, width: 6.4, height: 13.4, rx: 3.2 }],
+  ['rect', 'p', { transform: 'rotate(18 12 12)', x: 12.6, y: 8.4, width: 6.2, height: 13.4, rx: 3.1 }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M12 2.4v1.8M7.4 3.6l1 1.4M16.6 3.6l-1 1.4' }],
+])
+
+/** The `hands-praying` icon, in the people category. */
+export const HandsPrayingIcon = /* #__PURE__ */ createIcon('hands-praying', [
+  ['path', 's', { d: 'M2.5 18.4l3.6-3.4 4.6 4.8-1.6 1.7H6.4z' }],
+  ['path', 's', { d: 'M21.5 18.4l-3.6-3.4-4.6 4.8 1.6 1.7h2.7z' }],
+  ['path', 'p', { d: 'M11.3 2.8C9.6 3.4 8.6 5.4 8.2 7.4l-1.4 6.6 4.5 4.6z' }],
+  ['path', 'p', { d: 'M12.7 2.8c1.7.6 2.7 2.6 3.1 4.6l1.4 6.6-4.5 4.6z' }],
+])
+
 /** The `id-badge` icon, in the people category. */
 export const IdBadgeIcon = /* #__PURE__ */ createIcon('id-badge', [
   ['rect', 's', { x: 4.5, y: 3.5, width: 15, height: 18, rx: 2.5 }],
@@ -5547,11 +8074,209 @@ export const IdBadgeIcon = /* #__PURE__ */ createIcon('id-badge', [
   ['path', 'p', { d: 'M7.6 18.2a4.4 3.6 0 0 1 8.8 0z' }],
 ])
 
+/** The `parent-child` icon, in the people category. */
+export const ParentChildIcon = /* #__PURE__ */ createIcon('parent-child', [
+  ['circle', 'p', { cx: 7.6, cy: 4.2, r: 2.2 }],
+  ['path', 'pk', { strokeWidth: 3, d: 'M7.6 8.8v6' }],
+  ['path', 'pk', { strokeWidth: 2.8, d: 'M7.6 14.8 5.6 21.2M7.6 14.8l2 6.4' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M7.6 9.6l3.2 3.6 3.8.6' }],
+  ['circle', 'p', { cx: 16.6, cy: 10, r: 1.9 }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M16.6 13.6v3.4M16.6 14.4l-2 .4' }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M16.6 17l-1.2 4.2M16.6 17l1.2 4.2' }],
+])
+
+/** The `people-hugging` icon, in the people category. */
+export const PeopleHuggingIcon = /* #__PURE__ */ createIcon('people-hugging', [
+  ['path', 's', { d: 'M2.5 20.4c0-4.2 2.6-7 6-7s6 2.8 6 7v1.1h-11.2a.8.8 0 0 1-.8-.8z' }],
+  ['path', 's', { d: 'M12.2 20.4c0-3.4 2.2-5.6 4.6-5.6s4.7 2.2 4.7 5.6v.3a.8.8 0 0 1-.8.8h-8.5z' }],
+  ['circle', 'p', { cx: 8.4, cy: 6.6, r: 3 }],
+  ['circle', 'p', { cx: 16.6, cy: 9.2, r: 2.6 }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M9.8 14.8c3.4-2 7.8-2.6 10.6.8' }],
+])
+
+/** The `people-talking` icon, in the people category. */
+export const PeopleTalkingIcon = /* #__PURE__ */ createIcon('people-talking', [
+  ['path', 's', { d: 'M2.5 20.4c0-3.4 2.4-5.4 5.2-5.4s5.2 2 5.2 5.4a.8.8 0 0 1-.8.8H3.3a.8.8 0 0 1-.8-.8z' }],
+  ['path', 's', { d: 'M11.1 20.4c0-3.4 2.4-5.4 5.2-5.4s5.2 2 5.2 5.4a.8.8 0 0 1-.8.8h-8.8a.8.8 0 0 1-.8-.8z' }],
+  ['circle', 'p', { cx: 7.4, cy: 10.6, r: 3 }],
+  ['circle', 'p', { cx: 16.6, cy: 10.6, r: 3 }],
+  ['path', 'p', { d: 'M9.6 2.5h4.8a1.2 1.2 0 0 1 1.2 1.2v2.4a1.2 1.2 0 0 1-1.2 1.2h-1.4L12 8.6l-1-1.3H9.6a1.2 1.2 0 0 1-1.2-1.2V3.7a1.2 1.2 0 0 1 1.2-1.2z' }],
+])
+
 /** The `person-arms-up` icon, in the people category. */
 export const PersonArmsUpIcon = /* #__PURE__ */ createIcon('person-arms-up', [
   ['circle', 'p', { cx: 12, cy: 9.4, r: 2.2 }],
   ['path', 'pk', { strokeWidth: 2.8, d: 'M6.2 3.4l2.2 5.4 3.6 3.2 3.6-3.2 2.2-5.4M12 12v3.4' }],
   ['path', 'pk', { strokeWidth: 2.8, d: 'M12 15.2 9.6 21M12 15.2l2.4 5.8' }],
+])
+
+/** The `person-bathing` icon, in the people category. */
+export const PersonBathingIcon = /* #__PURE__ */ createIcon('person-bathing', [
+  ['path', 's', { d: 'M2.5 13h19v2.6a5.4 5.4 0 0 1-5.4 5.4H7.9a5.4 5.4 0 0 1-5.4-5.4z' }],
+  ['path', 'pk', { strokeWidth: 3, d: 'M2.5 12.8h19' }],
+  ['circle', 'p', { cx: 7.4, cy: 7.6, r: 2.4 }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M18.6 9.8V5.4a2 2 0 0 0-4 0' }],
+  ['circle', 'p', { cx: 14.6, cy: 9.4, r: 1 }],
+])
+
+/** The `person-cane` icon, in the people category. */
+export const PersonCaneIcon = /* #__PURE__ */ createIcon('person-cane', [
+  ['circle', 'p', { cx: 10.6, cy: 4.2, r: 2.2 }],
+  ['path', 'pk', { strokeWidth: 3, d: 'M10.6 8.8v6' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M10.6 9.6l3.2 3.4' }],
+  ['path', 'pk', { strokeWidth: 2.2, d: 'M14.2 21.5V11.6a1.8 1.8 0 0 1 3.6 0' }],
+  ['path', 'pk', { strokeWidth: 2.8, d: 'M10.6 14.8 8.4 21.2M10.6 14.8l1.4 6.4' }],
+])
+
+/** The `person-cleaning` icon, in the people category. */
+export const PersonCleaningIcon = /* #__PURE__ */ createIcon('person-cleaning', [
+  ['circle', 'p', { cx: 8.4, cy: 4.2, r: 2.2 }],
+  ['path', 'pk', { strokeWidth: 3, d: 'M8.4 8.8v6' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M8.4 9.6l3.4 1.4 1.6 2.4' }],
+  ['path', 'pk', { strokeWidth: 2.2, d: 'M10.6 5.6l6.4 11.2' }],
+  ['path', 'p', { d: 'M14.4 17.4 18.6 15l2.9 5.2-1.4.9-3.6.3z' }],
+  ['path', 'pk', { strokeWidth: 2.8, d: 'M8.4 14.8 6.4 21.2M8.4 14.8l2.2 6.4' }],
+])
+
+/** The `person-climbing` icon, in the people category. */
+export const PersonClimbingIcon = /* #__PURE__ */ createIcon('person-climbing', [
+  ['path', 's', { d: 'M2.5 21.5V19.4H8.5V16.6H14.5V13.8H21.5V21.5z' }],
+  ['circle', 'p', { cx: 12.4, cy: 3.8, r: 2 }],
+  ['path', 'pk', { strokeWidth: 3, d: 'M11.6 7.8 10.6 11.8' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M11.6 8.4l2.8 1.8M11.4 8.6l-2.4 2.4' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M10.6 11.8l2.2 1.6v1.8M10.6 11.8l-1.4 2.6-3.4 2.4' }],
+])
+
+/** The `person-cooking` icon, in the people category. */
+export const PersonCookingIcon = /* #__PURE__ */ createIcon('person-cooking', [
+  ['rect', 's', { x: 3, y: 12.6, width: 9.2, height: 8.4, rx: 2.2 }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M2.5 12.6h10.2' }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M6 3.4c-1 1-1 2 0 3s1 2 0 3' }],
+  ['circle', 'p', { cx: 17.2, cy: 4.2, r: 2.2 }],
+  ['path', 'pk', { strokeWidth: 3, d: 'M17 8.8v6' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M16.6 9.6 12.6 11 10 6.8' }],
+  ['path', 'pk', { strokeWidth: 2.8, d: 'M17 14.8 15.4 21.5M17 14.8l1.8 6.7' }],
+])
+
+/** The `person-crutches` icon, in the people category. */
+export const PersonCrutchesIcon = /* #__PURE__ */ createIcon('person-crutches', [
+  ['circle', 'p', { cx: 12, cy: 4.2, r: 2.2 }],
+  ['path', 'pk', { strokeWidth: 2.2, d: 'M6.4 8.4 5 21.5M17.6 8.4 19 21.5' }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M5.6 8.2h2.2M16.2 8.2h2.2' }],
+  ['path', 'pk', { strokeWidth: 3, d: 'M12 8.8v5.6' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M12 9.6l-4.6 3.4M12 9.6l4.6 3.4' }],
+  ['path', 'pk', { strokeWidth: 2.8, d: 'M12 14.4 11 21.2M12 14.4l2 3.4 2.2-1' }],
+])
+
+/** The `person-cycling` icon, in the people category. */
+export const PersonCyclingIcon = /* #__PURE__ */ createIcon('person-cycling', [
+  ['circle', 'pk', { strokeWidth: 2.4, cx: 6, cy: 17.2, r: 3.6 }],
+  ['circle', 'pk', { strokeWidth: 2.4, cx: 18, cy: 17.2, r: 3.6 }],
+  ['circle', 'p', { cx: 15.2, cy: 4.2, r: 2.2 }],
+  ['path', 'pk', { strokeWidth: 3, d: 'M13.2 8.4 10.2 12.6' }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M13.2 8.8l3 2.8' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M10.2 12.6l3.4 1.6-1.6 3' }],
+])
+
+/** The `person-dancing` icon, in the people category. */
+export const PersonDancingIcon = /* #__PURE__ */ createIcon('person-dancing', [
+  ['circle', 'p', { cx: 13.6, cy: 4.2, r: 2.2 }],
+  ['path', 'pk', { strokeWidth: 3, d: 'M12.8 8.8 11.6 14.2' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M7 4.4l1.6 4.6 4.2.2 3.4 3.2' }],
+  ['path', 'pk', { strokeWidth: 2.8, d: 'M11.6 14.2 9.2 21M11.6 14.2l4.6 1.8.6 4.4' }],
+])
+
+/** The `person-desk` icon, in the people category. */
+export const PersonDeskIcon = /* #__PURE__ */ createIcon('person-desk', [
+  ['rect', 's', { x: 15.6, y: 3.5, width: 6, height: 5, rx: 1.2 }],
+  ['path', 'pk', { strokeWidth: 3, d: 'M11.4 11.6h10.1M20 11.6v9.9' }],
+  ['circle', 'p', { cx: 6.4, cy: 4.2, r: 2.2 }],
+  ['path', 'pk', { strokeWidth: 3, d: 'M6.2 8.8 5.8 14.4' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M6.4 9.6l2.2 2h3' }],
+  ['path', 'pk', { strokeWidth: 2.8, d: 'M5.8 14.4h4.6v7.1' }],
+])
+
+/** The `person-driving` icon, in the people category. */
+export const PersonDrivingIcon = /* #__PURE__ */ createIcon('person-driving', [
+  ['path', 's', { d: 'M3.8 20.6C3.8 16.4 7.5 12.6 12 12.6s8.2 3.8 8.2 8v.9H3.8z' }],
+  ['circle', 'p', { cx: 12, cy: 5.4, r: 3 }],
+  ['circle', 'pk', { strokeWidth: 2.4, cx: 12, cy: 16, r: 4.8 }],
+  ['path', 'pk', { strokeWidth: 2.2, d: 'M7.2 16h9.6M12 16v4.8' }],
+  ['circle', 'p', { cx: 12, cy: 16, r: 1.8 }],
+])
+
+/** The `person-gardening` icon, in the people category. */
+export const PersonGardeningIcon = /* #__PURE__ */ createIcon('person-gardening', [
+  ['rect', 's', { x: 2, y: 19.6, width: 20, height: 2.2, rx: 1.1 }],
+  ['circle', 'p', { cx: 10.6, cy: 4.8, r: 2.2 }],
+  ['path', 'pk', { strokeWidth: 3, d: 'M9.2 9.2 6.8 13.8' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M9.2 9.8l3 2.6 1.6 2.6' }],
+  ['path', 'pk', { strokeWidth: 2.8, d: 'M6.8 13.8l3.6 3.4H4.4' }],
+  ['path', 'pk', { strokeWidth: 2.2, d: 'M18 18.4v-4' }],
+  ['path', 'p', { d: 'M18 14.4c0-2.6 1.4-4 3.5-4 0 2.6-1.4 4-3.5 4z' }],
+  ['path', 'p', { d: 'M18 14.4c0-2.2-1.2-3.4-3-3.4 0 2.2 1.2 3.4 3 3.4z' }],
+])
+
+/** The `person-hiking` icon, in the people category. */
+export const PersonHikingIcon = /* #__PURE__ */ createIcon('person-hiking', [
+  ['rect', 's', { x: 6.8, y: 7.8, width: 4.6, height: 7, rx: 1.6 }],
+  ['circle', 'p', { cx: 14.4, cy: 4.2, r: 2.2 }],
+  ['path', 'pk', { strokeWidth: 3, d: 'M12.8 9.2 11.6 14.8' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M12.8 9.8l2.4 2.6h2.6' }],
+  ['path', 'pk', { strokeWidth: 2.2, d: 'M18.6 9.4v12' }],
+  ['path', 'pk', { strokeWidth: 2.8, d: 'M8.2 21l3.4-6.2 2.8 2.6.8 3.6' }],
+])
+
+/** The `person-laptop` icon, in the people category. */
+export const PersonLaptopIcon = /* #__PURE__ */ createIcon('person-laptop', [
+  ['path', 's', { d: 'M3.8 20.6C3.8 16.4 7.5 14 12 14s8.2 2.4 8.2 6.6v.9H3.8z' }],
+  ['circle', 'p', { cx: 12, cy: 7.4, r: 4.2 }],
+  ['rect', 'p', { x: 5, y: 12.4, width: 14, height: 7.4, rx: 1.4 }],
+  ['path', 'pk', { strokeWidth: 3, d: 'M2.5 21h19' }],
+])
+
+/** The `person-lifting` icon, in the people category. */
+export const PersonLiftingIcon = /* #__PURE__ */ createIcon('person-lifting', [
+  ['rect', 'p', { x: 3, y: 2, width: 2.6, height: 5.6, rx: 1 }],
+  ['rect', 'p', { x: 18.4, y: 2, width: 2.6, height: 5.6, rx: 1 }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M5.6 4.8h12.8' }],
+  ['circle', 'p', { cx: 12, cy: 9.6, r: 2.2 }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M8 5.4l.6 7.8h6.8l.6-7.8' }],
+  ['path', 'pk', { strokeWidth: 3, d: 'M12 13.6v2' }],
+  ['path', 'pk', { strokeWidth: 2.8, d: 'M12 15.6 9.4 21M12 15.6l2.6 5.4' }],
+])
+
+/** The `person-lying` icon, in the people category. */
+export const PersonLyingIcon = /* #__PURE__ */ createIcon('person-lying', [
+  ['rect', 's', { x: 2.5, y: 15.4, width: 19, height: 3.2, rx: 1.5 }],
+  ['rect', 's', { x: 2.5, y: 15.4, width: 2.8, height: 6.1, rx: 1.4 }],
+  ['rect', 's', { x: 18.7, y: 15.4, width: 2.8, height: 6.1, rx: 1.4 }],
+  ['circle', 'p', { cx: 5.2, cy: 11.4, r: 2.2 }],
+  ['path', 'pk', { strokeWidth: 3, d: 'M8.8 12.2h5.6' }],
+  ['path', 'pk', { strokeWidth: 2.8, d: 'M14.4 12.2 17 8.6l3.2 3.6' }],
+])
+
+/** The `person-meditating` icon, in the people category. */
+export const PersonMeditatingIcon = /* #__PURE__ */ createIcon('person-meditating', [
+  ['path', 's', { d: 'M2.5 18.4c2.6-2.4 16.4-2.4 19 0-2.6 2.6-16.4 2.6-19 0z' }],
+  ['circle', 'p', { cx: 12, cy: 4.6, r: 2.2 }],
+  ['path', 'pk', { strokeWidth: 3, d: 'M12 9.4v5.2' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M5.4 15.8 8 10.2h8l2.6 5.6' }],
+])
+
+/** The `person-phone` icon, in the people category. */
+export const PersonPhoneIcon = /* #__PURE__ */ createIcon('person-phone', [
+  ['path', 's', { d: 'M3.8 20.6C3.8 16.4 7.5 14 12 14s8.2 2.4 8.2 6.6v.9H3.8z' }],
+  ['circle', 'p', { cx: 10, cy: 7.4, r: 4.2 }],
+  ['path', 'p', { fillRule: 'evenodd', d: 'M15 9.6h4.6a1.4 1.4 0 0 1 1.4 1.4v9.1a1.4 1.4 0 0 1-1.4 1.4H15a1.4 1.4 0 0 1-1.4-1.4V11a1.4 1.4 0 0 1 1.4-1.4zM15.6 11.6v6.8h3.4v-6.8z' }],
+])
+
+/** The `person-reading` icon, in the people category. */
+export const PersonReadingIcon = /* #__PURE__ */ createIcon('person-reading', [
+  ['path', 's', { d: 'M4 20.6C4 16.4 7.6 14 12 14s8 2.4 8 6.6v.9H4z' }],
+  ['circle', 'p', { cx: 12, cy: 7.4, r: 4.2 }],
+  ['path', 'p', { d: 'M3 14.8c3-.6 5.8.2 8 1.6v5.1c-2.2-1.4-5-2.2-8-1.6z' }],
+  ['path', 'p', { d: 'M21 14.8c-3-.6-5.8.2-8 1.6v5.1c2.2-1.4 5-2.2 8-1.6z' }],
 ])
 
 /** The `person-running` icon, in the people category. */
@@ -5562,11 +8287,68 @@ export const PersonRunningIcon = /* #__PURE__ */ createIcon('person-running', [
   ['path', 'pk', { strokeWidth: 2.8, d: 'M4.4 17.6h3l3-3.2 3.6 2.2-1.2 4.4' }],
 ])
 
+/** The `person-shopping` icon, in the people category. */
+export const PersonShoppingIcon = /* #__PURE__ */ createIcon('person-shopping', [
+  ['circle', 'p', { cx: 5.6, cy: 4.2, r: 2.2 }],
+  ['path', 'pk', { strokeWidth: 3, d: 'M5.6 8.8v5.8' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M5.6 9.6l3.4 2.4h2' }],
+  ['path', 'pk', { strokeWidth: 2.8, d: 'M5.6 14.6 4 21.2M5.6 14.6l2.2 6.6' }],
+  ['path', 's', { d: 'M11.4 9.2h10.1l-1.6 6.6h-7.2z' }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M9.6 9.2h1.8l1.4 6.6h7.4' }],
+  ['circle', 'p', { cx: 13.6, cy: 19.8, r: 1.6 }],
+  ['circle', 'p', { cx: 19.2, cy: 19.8, r: 1.6 }],
+])
+
+/** The `person-sitting` icon, in the people category. */
+export const PersonSittingIcon = /* #__PURE__ */ createIcon('person-sitting', [
+  ['rect', 's', { x: 3.5, y: 6.5, width: 3, height: 15, rx: 1.5 }],
+  ['rect', 's', { x: 3.5, y: 15.6, width: 10.5, height: 3, rx: 1.5 }],
+  ['rect', 's', { x: 11, y: 15.6, width: 3, height: 5.9, rx: 1.5 }],
+  ['circle', 'p', { cx: 10.8, cy: 4.2, r: 2.2 }],
+  ['path', 'pk', { strokeWidth: 3, d: 'M10.4 8.8 9.8 14' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M10.4 9.6l1.6 3.4h3' }],
+  ['path', 'pk', { strokeWidth: 2.8, d: 'M9.8 14h6.6v7' }],
+])
+
+/** The `person-skiing` icon, in the people category. */
+export const PersonSkiingIcon = /* #__PURE__ */ createIcon('person-skiing', [
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M2.5 13.6l17.2 7.8' }],
+  ['circle', 'p', { cx: 16.4, cy: 4.2, r: 2.2 }],
+  ['path', 'pk', { strokeWidth: 3, d: 'M14.6 8.4 10.6 11' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M14.4 9l2.4 3.4' }],
+  ['path', 'pk', { strokeWidth: 2.2, d: 'M18.4 9.4 16.4 17' }],
+  ['path', 'pk', { strokeWidth: 2.8, d: 'M10.6 11l3.6 2.8-2.6 3.2' }],
+])
+
+/** The `person-sleeping` icon, in the people category. */
+export const PersonSleepingIcon = /* #__PURE__ */ createIcon('person-sleeping', [
+  ['path', 's', { d: 'M9.2 10.2h9.8a2.5 2.5 0 0 1 2.5 2.5v3.6H9.2z' }],
+  ['path', 'pk', { strokeWidth: 3, d: 'M3.5 8.4v13M3.5 17.4h17.5v4' }],
+  ['circle', 'p', { cx: 7.4, cy: 12.8, r: 2.2 }],
+  ['path', 'p', { d: 'M17.6 2.5a3.6 3.6 0 1 0 3.9 4.6 2.8 2.8 0 0 1-3.9-4.6z' }],
+])
+
 /** The `person-standing` icon, in the people category. */
 export const PersonStandingIcon = /* #__PURE__ */ createIcon('person-standing', [
   ['circle', 'p', { cx: 12, cy: 4.2, r: 2.2 }],
   ['path', 'pk', { strokeWidth: 3, d: 'M6.6 9.2h10.8M12 9.2v5.6' }],
   ['path', 'pk', { strokeWidth: 2.8, d: 'M12 14.6 9.6 21M12 14.6l2.4 6.4' }],
+])
+
+/** The `person-stretching` icon, in the people category. */
+export const PersonStretchingIcon = /* #__PURE__ */ createIcon('person-stretching', [
+  ['circle', 'p', { cx: 8, cy: 9.4, r: 2.2 }],
+  ['path', 'pk', { strokeWidth: 3, d: 'M12.8 15C13.6 10.4 12.4 5.6 7.2 3' }],
+  ['path', 'pk', { strokeWidth: 2.8, d: 'M12.8 15 9.8 21.2M12.8 15l3.2 6.2' }],
+])
+
+/** The `person-swimming` icon, in the people category. */
+export const PersonSwimmingIcon = /* #__PURE__ */ createIcon('person-swimming', [
+  ['path', 's', { d: 'M2 17.8c1.6-1.4 3.4-1.4 5 0s3.4 1.4 5 0 3.4-1.4 5 0 3.4 1.4 5 0v3.7H2z' }],
+  ['circle', 'p', { cx: 17.4, cy: 10.4, r: 2.2 }],
+  ['path', 'pk', { strokeWidth: 3, d: 'M13.6 12.6 6.4 14' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M13.4 12.4 10.4 7.6l5.2-3' }],
+  ['path', 'pk', { strokeWidth: 2.8, d: 'M6.4 14 3 12.2' }],
 ])
 
 /** The `person-walking` icon, in the people category. */
@@ -5575,6 +8357,23 @@ export const PersonWalkingIcon = /* #__PURE__ */ createIcon('person-walking', [
   ['path', 'pk', { strokeWidth: 3, d: 'M12.4 9.2 11.2 14.8' }],
   ['path', 'pk', { strokeWidth: 2.6, d: 'M7.4 12.8 9 9.8l3.4-.6 2.4 2.8 2.8.6' }],
   ['path', 'pk', { strokeWidth: 2.8, d: 'M7.8 21l3.4-6.2 2.8 2.6.8 3.6' }],
+])
+
+/** The `person-yoga` icon, in the people category. */
+export const PersonYogaIcon = /* #__PURE__ */ createIcon('person-yoga', [
+  ['circle', 'p', { cx: 12, cy: 4.4, r: 2.2 }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M3 9.4h18' }],
+  ['path', 'pk', { strokeWidth: 3, d: 'M12 9v5.2' }],
+  ['path', 'pk', { strokeWidth: 2.8, d: 'M12 14.2 6.2 21.2M12 14.2l4.6 1.6v5.4' }],
+])
+
+/** The `pregnant` icon, in the people category. */
+export const PregnantIcon = /* #__PURE__ */ createIcon('pregnant', [
+  ['circle', 'p', { cx: 10.4, cy: 4.2, r: 2.2 }],
+  ['path', 'pk', { strokeWidth: 3, d: 'M10.2 8.8v6' }],
+  ['path', 'p', { d: 'M11.4 9.6c3.6.4 5.4 2.6 5.4 5 0 1.6-1.4 2.6-3 2.6h-2.4z' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M10.2 9.8l1.8 3.6' }],
+  ['path', 'pk', { strokeWidth: 2.8, d: 'M10.2 14.8l-.8 6.4M11.6 17l.6 4.2' }],
 ])
 
 /** The `user` icon, in the people category. */
@@ -5787,6 +8586,14 @@ export const WheelchairIcon = /* #__PURE__ */ createIcon('wheelchair', [
   ['path', 'pk', { strokeWidth: 2.4, d: 'M11.4 10.2h4' }],
 ])
 
+/** The `airport` icon, in the places category. */
+export const AirportIcon = /* #__PURE__ */ createIcon('airport', [
+  ['path', 's', { d: 'M10 13.4h4l4.8 8.1H5.2z' }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M12 15.6v.4M12 19v.6' }],
+  ['rect', 'p', { x: 10.8, y: 2.5, width: 2.4, height: 9.4, rx: 1.2 }],
+  ['path', 'p', { d: 'M4.4 8.6 12 4.8l7.6 3.8v1.8L12 8.2l-7.6 2.2z' }],
+])
+
 /** The `beach` icon, in the places category. */
 export const BeachIcon = /* #__PURE__ */ createIcon('beach', [
   ['path', 's', { d: 'M2.5 21.5c3-3 6-4 9.5-4s6.5 1 9.5 4z' }],
@@ -5795,10 +8602,38 @@ export const BeachIcon = /* #__PURE__ */ createIcon('beach', [
   ['circle', 'p', { cx: 19.2, cy: 5, r: 2.2 }],
 ])
 
+/** The `bus-stop` icon, in the places category. */
+export const BusStopIcon = /* #__PURE__ */ createIcon('bus-stop', [
+  ['rect', 's', { x: 10, y: 4, width: 11.5, height: 14.5, rx: 2.5 }],
+  ['rect', 'p', { x: 11.8, y: 6, width: 7.9, height: 4.8, rx: 1 }],
+  ['circle', 'p', { cx: 13.4, cy: 14.4, r: 1.3 }],
+  ['circle', 'p', { cx: 18.1, cy: 14.4, r: 1.3 }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M11.6 20.6h1.4M18.5 20.6h1.4' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M5 10v11.4' }],
+  ['circle', 'p', { cx: 5, cy: 5.6, r: 3 }],
+])
+
+/** The `cafe` icon, in the places category. */
+export const CafeIcon = /* #__PURE__ */ createIcon('cafe', [
+  ['circle', 's', { cx: 12, cy: 12, r: 9.6 }],
+  ['path', 'p', { d: 'M7 7.6h8.6v4.4a4.3 4.3 0 0 1-8.6 0z' }],
+  ['path', 'pk', { strokeWidth: 2.2, d: 'M15.6 9h.8a1.8 1.8 0 0 1 0 3.6h-1' }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M6.8 18.4h9' }],
+])
+
 /** The `castle` icon, in the places category. */
 export const CastleIcon = /* #__PURE__ */ createIcon('castle', [
   ['rect', 's', { x: 9.5, y: 2.5, width: 5, height: 8, rx: 1 }],
   ['path', 'p', { fillRule: 'evenodd', d: 'M3 21V7h3.2v2.6h2.6V7h6.4v2.6h2.6V7H21v14zM10 21v-4a2 2 0 0 1 4 0v4z' }],
+])
+
+/** The `cinema` icon, in the places category. */
+export const CinemaIcon = /* #__PURE__ */ createIcon('cinema', [
+  ['rect', 's', { x: 2.5, y: 3, width: 19, height: 11, rx: 2 }],
+  ['path', 'p', { d: 'M10 6.4v4.2l3.6-2.1z' }],
+  ['rect', 'p', { x: 3, y: 16.2, width: 5, height: 5.3, rx: 1.6 }],
+  ['rect', 'p', { x: 9.5, y: 16.2, width: 5, height: 5.3, rx: 1.6 }],
+  ['rect', 'p', { x: 16, y: 16.2, width: 5, height: 5.3, rx: 1.6 }],
 ])
 
 /** The `city` icon, in the places category. */
@@ -5813,11 +8648,53 @@ export const CompassIcon = /* #__PURE__ */ createIcon('compass', [
   ['path', 'p', { fillRule: 'evenodd', d: 'M16.8 7.2 14 14 7.2 16.8 10 10zM12 10.8a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 1 0 0-2.4z' }],
 ])
 
+/** The `dentist` icon, in the places category. */
+export const DentistIcon = /* #__PURE__ */ createIcon('dentist', [
+  ['path', 'p', { d: 'M7.5 3.5c1.8 0 2.8 1 4.5 1s2.7-1 4.5-1c2.8 0 4.5 2.4 4.5 5.4 0 2.4-1 4-1.6 6.2l-1.2 5a1.6 1.6 0 0 1-3.1 0L14 15.4a2 2 0 0 0-4 0l-1.1 4.7a1.6 1.6 0 0 1-3.1 0l-1.2-5C4 12.9 3 11.3 3 8.9c0-3 1.7-5.4 4.5-5.4z' }],
+])
+
+/** The `farm` icon, in the places category. */
+export const FarmIcon = /* #__PURE__ */ createIcon('farm', [
+  ['path', 's', { d: 'M3.5 21.5V10.2l2.8-4.8L12 2.8l5.7 2.6 2.8 4.8v11.3z' }],
+  ['rect', 'p', { x: 10.5, y: 7, width: 3, height: 3, rx: 0.8 }],
+  ['rect', 'p', { x: 8, y: 12.6, width: 8, height: 8.9, rx: 1 }],
+])
+
+/** The `garden` icon, in the places category. */
+export const GardenIcon = /* #__PURE__ */ createIcon('garden', [
+  ['circle', 's', { cx: 14.8, cy: 6.2, r: 2.2 }],
+  ['circle', 's', { cx: 13.4, cy: 8.6, r: 2.2 }],
+  ['circle', 's', { cx: 10.6, cy: 8.6, r: 2.2 }],
+  ['circle', 's', { cx: 9.2, cy: 6.2, r: 2.2 }],
+  ['circle', 's', { cx: 10.6, cy: 3.8, r: 2.2 }],
+  ['circle', 's', { cx: 13.4, cy: 3.8, r: 2.2 }],
+  ['circle', 'p', { cx: 12, cy: 6.2, r: 1.8 }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M4.4 13.4v7.6M9.4 13.4v7.6M14.6 13.4v7.6M19.6 13.4v7.6' }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M3 17.2h18' }],
+])
+
 /** The `globe` icon, in the places category. */
 export const GlobeIcon = /* #__PURE__ */ createIcon('globe', [
   ['circle', 's', { cx: 12, cy: 12, r: 9.6 }],
   ['ellipse', 'pk', { strokeWidth: 2.4, cx: 12, cy: 12, rx: 4.2, ry: 8.4 }],
   ['path', 'pk', { strokeWidth: 2.4, d: 'M4 12h16' }],
+])
+
+/** The `gym` icon, in the places category. */
+export const GymIcon = /* #__PURE__ */ createIcon('gym', [
+  ['circle', 's', { cx: 12, cy: 12, r: 9.6 }],
+  ['rect', 'p', { x: 5.2, y: 7.4, width: 3.2, height: 9.2, rx: 1.2 }],
+  ['rect', 'p', { x: 15.6, y: 7.4, width: 3.2, height: 9.2, rx: 1.2 }],
+  ['path', 'pk', { strokeWidth: 2.8, d: 'M8.4 12h7.2' }],
+])
+
+/** The `hair-salon` icon, in the places category. */
+export const HairSalonIcon = /* #__PURE__ */ createIcon('hair-salon', [
+  ['rect', 's', { x: 2.5, y: 3, width: 4.4, height: 18.5, rx: 1.6 }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M6.9 6h2.4M6.9 9.6h2.4M6.9 13.2h2.4M6.9 16.8h2.4' }],
+  ['circle', 'pk', { strokeWidth: 2.4, cx: 13.6, cy: 17.8, r: 2.4 }],
+  ['circle', 'pk', { strokeWidth: 2.4, cx: 19.2, cy: 17.8, r: 2.4 }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M14.6 15.4 20.2 3.4M18.2 15.4 12.6 3.4' }],
 ])
 
 /** The `home` icon, in the places category. */
@@ -5871,6 +8748,14 @@ export const LandmarkIcon = /* #__PURE__ */ createIcon('landmark', [
   ['rect', 'p', { x: 3, y: 18.6, width: 18, height: 2.8, rx: 1.4 }],
 ])
 
+/** The `laundrette` icon, in the places category. */
+export const LaundretteIcon = /* #__PURE__ */ createIcon('laundrette', [
+  ['rect', 's', { x: 3.5, y: 2.5, width: 17, height: 19, rx: 2.5 }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M6.8 6h3' }],
+  ['circle', 'p', { cx: 16.6, cy: 6, r: 1.3 }],
+  ['path', 'p', { fillRule: 'evenodd', d: 'M12 8.4a5.4 5.4 0 1 1 0 10.8 5.4 5.4 0 0 1 0-10.8zM12 11a2.8 2.8 0 1 0 0 5.6 2.8 2.8 0 1 0 0-5.6z' }],
+])
+
 /** The `location-target` icon, in the places category. */
 export const LocationTargetIcon = /* #__PURE__ */ createIcon('location-target', [
   ['circle', 's', { cx: 12, cy: 12, r: 4.8 }],
@@ -5912,6 +8797,13 @@ export const MapPinXIcon = /* #__PURE__ */ createIcon('map-pin-x', [
   ['path', 'pk', { strokeWidth: 2.6, d: 'M15.4 15.2l4.6 4.6M20 15.2l-4.6 4.6' }],
 ])
 
+/** The `museum` icon, in the places category. */
+export const MuseumIcon = /* #__PURE__ */ createIcon('museum', [
+  ['rect', 's', { x: 4, y: 8, width: 16, height: 13.5, rx: 1.5 }],
+  ['path', 'p', { d: 'M11.1 2.9a1.8 1.8 0 0 1 1.8 0l7.6 4.3a.6.6 0 0 1-.3 1.1H3.8a.6.6 0 0 1-.3-1.1z' }],
+  ['path', 'p', { fillRule: 'evenodd', d: 'M7.4 11.4h9.2a1 1 0 0 1 1 1v6.4a1 1 0 0 1-1 1H7.4a1 1 0 0 1-1-1v-6.4a1 1 0 0 1 1-1zM8.6 13.6v4h6.8v-4z' }],
+])
+
 /** The `navigation` icon, in the places category. */
 export const NavigationIcon = /* #__PURE__ */ createIcon('navigation', [
   ['path', 's', { d: 'M20.5 3.5 13.2 20.6 10.6 13.4 3.4 10.8z' }],
@@ -5933,6 +8825,36 @@ export const ParkIcon = /* #__PURE__ */ createIcon('park', [
   ['circle', 'p', { cx: 8.5, cy: 10, r: 5 }],
   ['path', 'pk', { strokeWidth: 2.8, d: 'M8.5 14.6v5' }],
   ['path', 'pk', { strokeWidth: 2.6, d: 'M3 20.6h18' }],
+])
+
+/** The `pharmacy` icon, in the places category. */
+export const PharmacyIcon = /* #__PURE__ */ createIcon('pharmacy', [
+  ['rect', 's', { x: 3.5, y: 8, width: 17, height: 13.5, rx: 2 }],
+  ['path', 'p', { d: 'M3.9 3h16.2a1.4 1.4 0 0 1 1.4 1.4V8a1.6 1.6 0 0 1-1.6 1.6H4.1A1.6 1.6 0 0 1 2.5 8V4.4A1.4 1.4 0 0 1 3.9 3z' }],
+  ['path', 'pk', { strokeWidth: 3, d: 'M12 11.6v7M8.5 15.1h7' }],
+])
+
+/** The `place-of-worship` icon, in the places category. */
+export const PlaceOfWorshipIcon = /* #__PURE__ */ createIcon('place-of-worship', [
+  ['rect', 's', { x: 3.5, y: 11, width: 17, height: 10.5, rx: 1.5 }],
+  ['path', 'p', { d: 'M6.4 11a5.6 5.6 0 0 1 11.2 0z' }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M12 5.4V3' }],
+  ['path', 'p', { d: 'M10 21.5v-4a2 2 0 0 1 4 0v4z' }],
+])
+
+/** The `playground` icon, in the places category. */
+export const PlaygroundIcon = /* #__PURE__ */ createIcon('playground', [
+  ['path', 's', { d: 'M6.6 6h10.8l2.6 15.5H4z' }],
+  ['path', 'pk', { strokeWidth: 2.8, d: 'M3.4 21.4 6.2 4.6h11.6l2.8 16.8' }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M10 6.4v7.2M14 6.4v7.2' }],
+  ['rect', 'p', { x: 8.4, y: 13.6, width: 7.2, height: 2.6, rx: 1.3 }],
+])
+
+/** The `post-office` icon, in the places category. */
+export const PostOfficeIcon = /* #__PURE__ */ createIcon('post-office', [
+  ['rect', 's', { x: 3, y: 3, width: 18, height: 18.5, rx: 2.5 }],
+  ['path', 'p', { fillRule: 'evenodd', d: 'M7.4 6.6h9.2a1.4 1.4 0 0 1 1.4 1.4v6a1.4 1.4 0 0 1-1.4 1.4H7.4A1.4 1.4 0 0 1 6 14V8a1.4 1.4 0 0 1 1.4-1.4zM8 8.4l4 3.2 4-3.2v1.8l-4 3.2-4-3.2z' }],
+  ['rect', 'p', { x: 10, y: 17.6, width: 4, height: 3.9, rx: 1 }],
 ])
 
 /** The `restaurant` icon, in the places category. */
@@ -5959,6 +8881,14 @@ export const SchoolIcon = /* #__PURE__ */ createIcon('school', [
   ['path', 'p', { d: 'M12.6 2h3.8l-1 1.4 1 1.4h-3.8z' }],
 ])
 
+/** The `shop` icon, in the places category. */
+export const ShopIcon = /* #__PURE__ */ createIcon('shop', [
+  ['rect', 's', { x: 3.5, y: 8, width: 17, height: 13.5, rx: 2 }],
+  ['path', 'p', { d: 'M3.9 3h16.2a1.4 1.4 0 0 1 1.4 1.4V8a1.6 1.6 0 0 1-1.6 1.6H4.1A1.6 1.6 0 0 1 2.5 8V4.4A1.4 1.4 0 0 1 3.9 3z' }],
+  ['rect', 'p', { x: 5.6, y: 12, width: 6.6, height: 5, rx: 1 }],
+  ['rect', 'p', { x: 14, y: 12.6, width: 4, height: 8.9, rx: 1 }],
+])
+
 /** The `signpost` icon, in the places category. */
 export const SignpostIcon = /* #__PURE__ */ createIcon('signpost', [
   ['path', 's', { d: 'M12 11.5H5.6a1 1 0 0 0-.7.3L3 14l1.9 2.2a1 1 0 0 0 .7.3H12z' }],
@@ -5966,11 +8896,44 @@ export const SignpostIcon = /* #__PURE__ */ createIcon('signpost', [
   ['path', 'pk', { strokeWidth: 3, d: 'M12 21.5V3' }],
 ])
 
+/** The `stadium` icon, in the places category. */
+export const StadiumIcon = /* #__PURE__ */ createIcon('stadium', [
+  ['ellipse', 's', { cx: 12, cy: 10.6, rx: 9.5, ry: 5.2 }],
+  ['ellipse', 'p', { cx: 12, cy: 10.6, rx: 5.4, ry: 2.4 }],
+  ['path', 'p', { d: 'M2.5 11.2v3.2c0 3.6 4.2 6.6 9.5 6.6s9.5-3 9.5-6.6v-3.2c0 3.6-4.2 6.4-9.5 6.4s-9.5-2.8-9.5-6.4z' }],
+])
+
+/** The `supermarket` icon, in the places category. */
+export const SupermarketIcon = /* #__PURE__ */ createIcon('supermarket', [
+  ['rect', 's', { x: 3, y: 5, width: 18, height: 16.5, rx: 2 }],
+  ['rect', 'p', { x: 2, y: 3, width: 20, height: 3.4, rx: 1.7 }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M5.6 9.4h1.8l1.6 6.4h7.4l1.6-4.6H8.2' }],
+  ['circle', 'p', { cx: 10, cy: 19, r: 1.4 }],
+  ['circle', 'p', { cx: 15.6, cy: 19, r: 1.4 }],
+])
+
 /** The `tent` icon, in the places category. */
 export const TentIcon = /* #__PURE__ */ createIcon('tent', [
   ['path', 's', { d: 'M11.1 4.2a1 1 0 0 1 1.8 0l7.6 14.3H3.5z' }],
   ['path', 'p', { d: 'M12 10.5l4 8H8z' }],
   ['path', 'pk', { strokeWidth: 2.8, d: 'M3.4 21h17.2' }],
+])
+
+/** The `theatre` icon, in the places category. */
+export const TheatreIcon = /* #__PURE__ */ createIcon('theatre', [
+  ['rect', 's', { x: 3, y: 3, width: 18, height: 18.5, rx: 2 }],
+  ['path', 'p', { d: 'M5 3h5.4C10 9 8.2 13 5.6 14.6v6.9H3V5a2 2 0 0 1 2-2zM19 3h-5.4c.4 6 2.2 10 4.8 11.6v6.9H21V5a2 2 0 0 0-2-2z' }],
+])
+
+/** The `train-station` icon, in the places category. */
+export const TrainStationIcon = /* #__PURE__ */ createIcon('train-station', [
+  ['rect', 'p', { x: 2, y: 2.6, width: 20, height: 3, rx: 1.5 }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M4 6v14.6M20 6v14.6' }],
+  ['rect', 's', { x: 7, y: 7.6, width: 10, height: 11.4, rx: 3 }],
+  ['rect', 'p', { x: 8.8, y: 9.6, width: 6.4, height: 3.6, rx: 1 }],
+  ['circle', 'p', { cx: 9.8, cy: 15.8, r: 1.2 }],
+  ['circle', 'p', { cx: 14.2, cy: 15.8, r: 1.2 }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M2.6 21h18.8' }],
 ])
 
 /** The `badge-id` icon, in the security category. */
@@ -6180,6 +9143,467 @@ export const VaultIcon = /* #__PURE__ */ createIcon('vault', [
   ['rect', 'p', { x: 15.4, y: 20, width: 3.6, height: 2, rx: 1 }],
   ['circle', 'pk', { strokeWidth: 2.6, cx: 12, cy: 11, r: 3.6 }],
   ['path', 'pk', { strokeWidth: 2.4, d: 'M15 14L16.5 15.5M9 14L7.5 15.5M9 8L7.5 6.5M15 8L16.5 6.5' }],
+])
+
+/** The `badminton` icon, in the sport category. */
+export const BadmintonIcon = /* #__PURE__ */ createIcon('badminton', [
+  ['path', 's', { d: 'M8.8 16 4.6 3.2a.6.6 0 0 1 .6-.7h13.6a.6.6 0 0 1 .6.7L15.2 16z' }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M10.6 15.4 9.4 3.2M13.4 15.4l1.2-12.2' }],
+  ['path', 'p', { d: 'M8.4 16.6h7.2v1.4a3.6 3.6 0 0 1-7.2 0z' }],
+])
+
+/** The `barbell` icon, in the sport category. */
+export const BarbellIcon = /* #__PURE__ */ createIcon('barbell', [
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M1.6 12h20.8' }],
+  ['rect', 'p', { x: 4.4, y: 3.6, width: 3, height: 16.8, rx: 1.4 }],
+  ['rect', 'p', { x: 16.6, y: 3.6, width: 3, height: 16.8, rx: 1.4 }],
+  ['rect', 'p', { x: 7.8, y: 6.6, width: 2.4, height: 10.8, rx: 1.2 }],
+  ['rect', 'p', { x: 13.8, y: 6.6, width: 2.4, height: 10.8, rx: 1.2 }],
+])
+
+/** The `baseball` icon, in the sport category. */
+export const BaseballIcon = /* #__PURE__ */ createIcon('baseball', [
+  ['path', 'p', { transform: 'rotate(45 12 12)', d: 'M10.2 2.5h3.6a1.8 1.8 0 0 1 1.8 1.8L13.4 17.6h-2.8L8.4 4.3a1.8 1.8 0 0 1 1.8-1.8z' }],
+  ['path', 'pk', { strokeWidth: 2.8, transform: 'rotate(45 12 12)', d: 'M12 18.8v2' }],
+  ['circle', 's', { cx: 6.2, cy: 6.2, r: 3.4 }],
+  ['circle', 'pk', { strokeWidth: 2.2, cx: 6.2, cy: 6.2, r: 2.4 }],
+])
+
+/** The `basketball` icon, in the sport category. */
+export const BasketballIcon = /* #__PURE__ */ createIcon('basketball', [
+  ['circle', 's', { cx: 12, cy: 12, r: 9.6 }],
+  ['circle', 'pk', { strokeWidth: 2, cx: 12, cy: 12, r: 8.8 }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M12 3.2v17.6M3.2 12h17.6M6 5.6a9.4 9.4 0 0 1 0 12.8M18 5.6a9.4 9.4 0 0 0 0 12.8' }],
+])
+
+/** The `bow-arrow` icon, in the sport category. */
+export const BowArrowIcon = /* #__PURE__ */ createIcon('bow-arrow', [
+  ['path', 'pk', { strokeWidth: 2.8, transform: 'rotate(-45 12 12)', d: 'M6 4.8c4.4 1.8 7 4.2 7 7.2s-2.6 5.4-7 7.2' }],
+  ['path', 'pk', { strokeWidth: 2, transform: 'rotate(-45 12 12)', d: 'M6 4.8v14.4' }],
+  ['path', 'pk', { strokeWidth: 2.4, transform: 'rotate(-45 12 12)', d: 'M3.6 12H16' }],
+  ['path', 'p', { transform: 'rotate(-45 12 12)', d: 'M21.6 12l-6 3.4V8.6z' }],
+])
+
+/** The `bowling` icon, in the sport category. */
+export const BowlingIcon = /* #__PURE__ */ createIcon('bowling', [
+  ['path', 's', { d: 'M6.6 2.5a2.2 2.2 0 0 1 2.2 2.2c0 1.2-.8 2-.8 3.2 0 1.6 2 3.4 2 7.2 0 3-1 5.2-1.6 6.4H4.8c-.6-1.2-1.6-3.4-1.6-6.4 0-3.8 2-5.6 2-7.2 0-1.2-.8-2-.8-3.2a2.2 2.2 0 0 1 2.2-2.2z' }],
+  ['path', 'p', { fillRule: 'evenodd', d: 'M21.8 15.2a6.4 6.4 0 1 0-12.8 0a6.4 6.4 0 1 0 12.8 0zM14.5 12.6a1.1 1.1 0 1 0-2.2 0a1.1 1.1 0 1 0 2.2 0zM17.9 12a1.1 1.1 0 1 0-2.2 0a1.1 1.1 0 1 0 2.2 0zM16.9 15.4a1.1 1.1 0 1 0-2.2 0a1.1 1.1 0 1 0 2.2 0z' }],
+])
+
+/** The `boxing-glove` icon, in the sport category. */
+export const BoxingGloveIcon = /* #__PURE__ */ createIcon('boxing-glove', [
+  ['path', 'p', { d: 'M12.8 2.5h2.2a4.6 4.6 0 0 1 4.6 4.6v4.8a4.6 4.6 0 0 1-4.6 4.6h-2.2A4.6 4.6 0 0 1 8.4 11.9V7.1a4.6 4.6 0 0 1 4.4-4.6zM4.4 8.6L4.4 13.4A2.2 2.2 0 0 0 8.8 13.4L8.8 8.6A2.2 2.2 0 0 0 4.4 8.6z' }],
+  ['rect', 'p', { x: 8.4, y: 17.9, width: 10.6, height: 3.6, rx: 1.4 }],
+])
+
+/** The `canoe` icon, in the sport category. */
+export const CanoeIcon = /* #__PURE__ */ createIcon('canoe', [
+  ['path', 'p', { d: 'M2.5 11.4c1.6.2 2.6 1 3.4 2h12.2c.8-1 1.8-1.8 3.4-2-1 4.8-4.6 7.4-9.5 7.4S3.5 16.2 2.5 11.4z' }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M3.8 6.4h11.6' }],
+  ['path', 'p', { d: 'M16.4 8.3L19.8 8.3A1.9 1.9 0 0 0 19.8 4.5L16.4 4.5A1.9 1.9 0 0 0 16.4 8.3z' }],
+])
+
+/** The `carabiner` icon, in the sport category. */
+export const CarabinerIcon = /* #__PURE__ */ createIcon('carabiner', [
+  ['path', 'pk', { strokeWidth: 3, transform: 'rotate(30 12 12)', d: 'M8.4 9V7a3.6 3.6 0 0 1 7.2 0v10a3.6 3.6 0 0 1-7.2 0v-.6' }],
+  ['path', 'pk', { strokeWidth: 2.2, transform: 'rotate(30 12 12)', d: 'M10.6 15.6 10.6 9.4' }],
+  ['rect', 'p', { transform: 'rotate(30 12 12)', x: 9.2, y: 10.8, width: 2.8, height: 3.6, rx: 1 }],
+])
+
+/** The `climbing-wall` icon, in the sport category. */
+export const ClimbingWallIcon = /* #__PURE__ */ createIcon('climbing-wall', [
+  ['path', 's', { d: 'M7 2.5h12a2 2 0 0 1 2 2v15a2 2 0 0 1-2 2H4.6a2 2 0 0 1-2-2.3l2.4-15a2 2 0 0 1 2-1.7z' }],
+  ['ellipse', 'p', { cx: 11.2, cy: 5.7, rx: 2.6, ry: 1.5, transform: 'rotate(-25 12 12)' }],
+  ['circle', 'p', { cx: 16, cy: 4.9, r: 1.3 }],
+  ['ellipse', 'p', { cx: 13.3, cy: 10.3, rx: 1.5, ry: 2.6, transform: 'rotate(20 12 12)' }],
+  ['circle', 'p', { cx: 7.8, cy: 13.8, r: 1.7 }],
+  ['ellipse', 'p', { cx: 16.9, cy: 15.8, rx: 2.6, ry: 1.5, transform: 'rotate(10 12 12)' }],
+  ['circle', 'p', { cx: 9.4, cy: 19, r: 1.2 }],
+])
+
+/** The `cricket` icon, in the sport category. */
+export const CricketIcon = /* #__PURE__ */ createIcon('cricket', [
+  ['rect', 's', { x: 3, y: 18.4, width: 18, height: 3.2, rx: 1.6 }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M7.6 7.6v12.2M12 7.6v12.2M16.4 7.6v12.2' }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M6.8 4.4h4M13.2 4.4h4' }],
+])
+
+/** The `darts` icon, in the sport category. */
+export const DartsIcon = /* #__PURE__ */ createIcon('darts', [
+  ['circle', 's', { cx: 10.6, cy: 13.4, r: 8.4 }],
+  ['circle', 'pk', { strokeWidth: 2, cx: 10.6, cy: 13.4, r: 4.4 }],
+  ['circle', 'p', { cx: 10.6, cy: 13.4, r: 1.6 }],
+  ['path', 'pk', { strokeWidth: 2.2, d: 'M12.4 11.6 18.6 5.4' }],
+  ['path', 'p', { d: 'M17.4 4.2 20 2.5l.4 1.1 1.1.4-1.7 2.6z' }],
+])
+
+/** The `dumbbell` icon, in the sport category. */
+export const DumbbellIcon = /* #__PURE__ */ createIcon('dumbbell', [
+  ['path', 'pk', { strokeWidth: 2.8, transform: 'rotate(-45 12 12)', d: 'M4.6 12h14.8' }],
+  ['rect', 'p', { transform: 'rotate(-45 12 12)', x: 4.8, y: 6.4, width: 3.6, height: 11.2, rx: 1.4 }],
+  ['rect', 'p', { transform: 'rotate(-45 12 12)', x: 15.6, y: 6.4, width: 3.6, height: 11.2, rx: 1.4 }],
+  ['path', 'pk', { strokeWidth: 2.8, transform: 'rotate(-45 12 12)', d: 'M2.8 10.2v3.6M21.2 10.2v3.6' }],
+])
+
+/** The `exercise-ball` icon, in the sport category. */
+export const ExerciseBallIcon = /* #__PURE__ */ createIcon('exercise-ball', [
+  ['path', 'p', { fillRule: 'evenodd', d: 'M20.6 11a8.6 8.6 0 1 0-17.2 0a8.6 8.6 0 1 0 17.2 0zM8.8 4.4c-2.8 4.2-2.8 9 0 13.2l1.2-.8c-2.4-3.8-2.4-7.8 0-11.6z' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M6 21.4h12' }],
+])
+
+/** The `exercise-bike` icon, in the sport category. */
+export const ExerciseBikeIcon = /* #__PURE__ */ createIcon('exercise-bike', [
+  ['circle', 's', { cx: 15.6, cy: 14.4, r: 4.6 }],
+  ['circle', 'p', { cx: 15.6, cy: 14.4, r: 1.6 }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M3.4 21h17.2M7.6 7.6 10.4 21M9 14l7.6-4.8V4.4h-2.6' }],
+  ['rect', 'p', { x: 4.4, y: 4.6, width: 5.6, height: 2.8, rx: 1.4 }],
+])
+
+/** The `finish-flag` icon, in the sport category. */
+export const FinishFlagIcon = /* #__PURE__ */ createIcon('finish-flag', [
+  ['rect', 's', { x: 6.4, y: 3, width: 14.4, height: 9.6, rx: 1 }],
+  ['path', 'p', { d: 'M6.4 3h3.6v3.2H6.4zM13.6 3h3.6v3.2h-3.6zM10 6.2h3.6v3.2H10zM17.2 6.2h3.6v3.2h-3.6zM6.4 9.4h3.6v3.2H6.4zM13.6 9.4h3.6v3.2h-3.6z' }],
+  ['path', 'pk', { strokeWidth: 2.8, d: 'M5 21.4V3' }],
+])
+
+/** The `fishing-rod` icon, in the sport category. */
+export const FishingRodIcon = /* #__PURE__ */ createIcon('fishing-rod', [
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M3.6 21C9 15.4 13.4 9 18.6 3.4' }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M18.6 3.4v14.4a1.8 1.8 0 0 1-3.6 0' }],
+  ['circle', 'p', { cx: 18.6, cy: 11.4, r: 2 }],
+  ['circle', 'p', { cx: 7.4, cy: 15.6, r: 2.4 }],
+])
+
+/** The `foam-roller` icon, in the sport category. */
+export const FoamRollerIcon = /* #__PURE__ */ createIcon('foam-roller', [
+  ['rect', 's', { x: 2.5, y: 7, width: 16, height: 10, rx: 2.2 }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M6.6 9.6v4.8M10.6 9.6v4.8' }],
+  ['path', 'p', { fillRule: 'evenodd', d: 'M18.4 7a3.2 5 0 1 1 0 10a3.2 5 0 1 1 0-10z M18.4 10.2a1.2 1.8 0 1 1 0 3.6a1.2 1.8 0 1 1 0-3.6z' }],
+])
+
+/** The `football` icon, in the sport category. */
+export const FootballIcon = /* #__PURE__ */ createIcon('football', [
+  ['circle', 's', { cx: 12, cy: 12, r: 9.6 }],
+  ['path', 'p', { d: 'M12 8.6L15.2 10.9L14 14.8L10 14.8L8.8 10.9z' }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M12 8.6L12 4.4M15.2 10.9L19.2 9.7M14 14.8L16.5 18.1M10 14.8L7.5 18.1M8.8 10.9L4.8 9.7' }],
+  ['path', 'p', { d: 'M15.3 3A9.6 9.6 0 0 1 19.6 6.1L17.7 7.6A7.2 7.2 0 0 0 14.5 5.2z' }],
+  ['path', 'p', { d: 'M21.6 12.3A9.6 9.6 0 0 1 20 17.4L18 16A7.2 7.2 0 0 0 19.2 12.3z' }],
+  ['path', 'p', { d: 'M14.6 21.2A9.6 9.6 0 0 1 9.4 21.2L10 18.9A7.2 7.2 0 0 0 14 18.9z' }],
+  ['path', 'p', { d: 'M4 17.4A9.6 9.6 0 0 1 2.4 12.3L4.8 12.3A7.2 7.2 0 0 0 6 16z' }],
+  ['path', 'p', { d: 'M4.4 6.1A9.6 9.6 0 0 1 8.7 3L9.5 5.2A7.2 7.2 0 0 0 6.3 7.6z' }],
+])
+
+/** The `frisbee` icon, in the sport category. */
+export const FrisbeeIcon = /* #__PURE__ */ createIcon('frisbee', [
+  ['ellipse', 's', { cx: 12, cy: 11.4, rx: 9.6, ry: 5.6 }],
+  ['path', 'p', { d: 'M2.4 11.4a9.6 5.6 0 0 0 19.2 0a9.6 3.4 0 0 1-19.2 0z' }],
+  ['ellipse', 'pk', { strokeWidth: 2, cx: 12, cy: 10.6, rx: 4.4, ry: 2 }],
+])
+
+/** The `goal` icon, in the sport category. */
+export const GoalIcon = /* #__PURE__ */ createIcon('goal', [
+  ['rect', 's', { x: 3.5, y: 5.5, width: 17, height: 15.5, rx: 0 }],
+  ['path', 'pk', { strokeWidth: 3, d: 'M3.5 21V5.5h17V21' }],
+  ['circle', 'p', { cx: 12, cy: 16, r: 3 }],
+])
+
+/** The `golf` icon, in the sport category. */
+export const GolfIcon = /* #__PURE__ */ createIcon('golf', [
+  ['ellipse', 's', { cx: 8.4, cy: 19.6, rx: 6, ry: 2.2 }],
+  ['path', 'pk', { strokeWidth: 2.8, d: 'M7.4 19.4V3.2' }],
+  ['path', 'p', { d: 'M8.8 2.6l9.2 3.8-9.2 3.8z' }],
+  ['circle', 'p', { cx: 18, cy: 17.6, r: 2.4 }],
+])
+
+/** The `gym-mat` icon, in the sport category. */
+export const GymMatIcon = /* #__PURE__ */ createIcon('gym-mat', [
+  ['rect', 's', { x: 9, y: 15.4, width: 12.6, height: 4.6, rx: 1.4 }],
+  ['path', 'p', { fillRule: 'evenodd', d: 'M15 13.4a6.4 6.4 0 1 0-12.8 0a6.4 6.4 0 1 0 12.8 0zM11 13.4a2.4 2.4 0 1 0-4.8 0a2.4 2.4 0 1 0 4.8 0z' }],
+])
+
+/** The `helmet` icon, in the sport category. */
+export const HelmetIcon = /* #__PURE__ */ createIcon('helmet', [
+  ['path', 's', { d: 'M2.5 15.6C2.5 9.2 7 5 13 5c4.8 0 8.5 3.4 8.5 8.4v2.2z' }],
+  ['path', 'p', { d: 'M7.7 11.6L9.7 8.6A1.1 1.1 0 0 0 7.9 7.4L5.9 10.4A1.1 1.1 0 0 0 7.7 11.6zM12.7 10.7L13.5 7.3A1.1 1.1 0 0 0 11.3 6.7L10.5 10.1A1.1 1.1 0 0 0 12.7 10.7zM17.3 10.9L17.7 7.7A1.1 1.1 0 0 0 15.5 7.5L15.1 10.7A1.1 1.1 0 0 0 17.3 10.9z' }],
+  ['rect', 'p', { x: 2.5, y: 14.2, width: 19, height: 3, rx: 1.5 }],
+  ['path', 'pk', { strokeWidth: 2.2, d: 'M8 17.6l2.6 3.6h3.4' }],
+])
+
+/** The `hiking-boot` icon, in the sport category. */
+export const HikingBootIcon = /* #__PURE__ */ createIcon('hiking-boot', [
+  ['path', 's', { d: 'M6 2.5h4.4a1.4 1.4 0 0 1 1.4 1.4v5.2l5.4 2.2c1.6.6 3.2 2.2 3.2 4v1.2H4.6V3.9A1.4 1.4 0 0 1 6 2.5z' }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M8 6.4h3.4M8 9.8h3.4' }],
+  ['path', 'p', { d: 'M3.6 16.6h17.8v2.6a1.4 1.4 0 0 1-1.4 1.4h-1.2v1h-3v-1h-3.4v1h-3v-1H8v1H5v-1a1.4 1.4 0 0 1-1.4-1.4z' }],
+])
+
+/** The `hockey` icon, in the sport category. */
+export const HockeyIcon = /* #__PURE__ */ createIcon('hockey', [
+  ['path', 'pk', { strokeWidth: 3, d: 'M15.6 2.6 9.4 19.6H4' }],
+  ['rect', 'p', { x: 14, y: 17, width: 7, height: 4, rx: 1.6 }],
+])
+
+/** The `ice-skate` icon, in the sport category. */
+export const IceSkateIcon = /* #__PURE__ */ createIcon('ice-skate', [
+  ['path', 's', { d: 'M6.4 3h2.8a1.4 1.4 0 0 1 1.4 1.4v5.2l6.4 2.4c1.4.5 2.4 1.8 2.4 3.3V17H5V4.4A1.4 1.4 0 0 1 6.4 3z' }],
+  ['rect', 'p', { x: 5, y: 3, width: 5.6, height: 2.8, rx: 1.4 }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M3.4 20.4h15.2a2.4 2.4 0 0 0 2.4-2.4M7.4 17.4v3M16.4 17.4v3' }],
+])
+
+/** The `jump-rope` icon, in the sport category. */
+export const JumpRopeIcon = /* #__PURE__ */ createIcon('jump-rope', [
+  ['path', 'pk', { strokeWidth: 2.2, d: 'M9.4 15C3.6 12 3.8 2.6 12 2.6s8.4 9.4 2.6 12.4' }],
+  ['path', 'p', { d: 'M7.8 15.3L4.8 19.9A1.7 1.7 0 0 0 7.6 21.7L10.6 17.1A1.7 1.7 0 0 0 7.8 15.3zM13.4 17.1L16.4 21.7A1.7 1.7 0 0 0 19.2 19.9L16.2 15.3A1.7 1.7 0 0 0 13.4 17.1z' }],
+])
+
+/** The `kayak` icon, in the sport category. */
+export const KayakIcon = /* #__PURE__ */ createIcon('kayak', [
+  ['path', 'p', { fillRule: 'evenodd', d: 'M2.5 12c4-3 15-3 19 0-4 3-15 3-19 0z M14.4 12a2.4 1.1 0 1 1-4.8 0a2.4 1.1 0 1 1 4.8 0z' }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M6.4 20 17.6 4' }],
+  ['ellipse', 'p', { cx: 11.5, cy: 22.8, rx: 1.6, ry: 2.6, transform: 'rotate(35 12 12)' }],
+  ['ellipse', 'p', { cx: 12.5, cy: 1.2, rx: 1.6, ry: 2.6, transform: 'rotate(35 12 12)' }],
+])
+
+/** The `kettlebell` icon, in the sport category. */
+export const KettlebellIcon = /* #__PURE__ */ createIcon('kettlebell', [
+  ['path', 'pk', { strokeWidth: 2.8, d: 'M8.2 10.4V8a3.8 3.8 0 0 1 7.6 0v2.4' }],
+  ['path', 'p', { d: 'M12 7.4a7 7 0 0 1 5.6 11.2l-.8 1.2a2 2 0 0 1-1.6.8H8.8a2 2 0 0 1-1.6-.8l-.8-1.2A7 7 0 0 1 12 7.4z' }],
+])
+
+/** The `martial-arts-belt` icon, in the sport category. */
+export const MartialArtsBeltIcon = /* #__PURE__ */ createIcon('martial-arts-belt', [
+  ['ellipse', 'pk', { strokeWidth: 3, cx: 12, cy: 7.4, rx: 8.6, ry: 4.2 }],
+  ['rect', 'p', { x: 9.4, y: 9.6, width: 5.2, height: 5, rx: 1.2 }],
+  ['path', 'pk', { strokeWidth: 3, d: 'M10.6 15 8.4 21M13.4 15l2.2 6' }],
+])
+
+/** The `paddle` icon, in the sport category. */
+export const PaddleIcon = /* #__PURE__ */ createIcon('paddle', [
+  ['path', 'pk', { strokeWidth: 2.6, transform: 'rotate(45 12 12)', d: 'M12 4.4v10' }],
+  ['path', 'pk', { strokeWidth: 2.6, transform: 'rotate(45 12 12)', d: 'M9.6 2.8h4.8' }],
+  ['path', 'p', { transform: 'rotate(45 12 12)', d: 'M12 13.2c2 0 3 1.6 3 3.6v2.4c0 1.4-1.4 2.4-3 2.4s-3-1-3-2.4v-2.4c0-2 1-3.6 3-3.6z' }],
+])
+
+/** The `pedometer` icon, in the sport category. */
+export const PedometerIcon = /* #__PURE__ */ createIcon('pedometer', [
+  ['rect', 's', { x: 4.5, y: 3.5, width: 15, height: 18, rx: 3 }],
+  ['ellipse', 'p', { cx: 9.4, cy: 9.2, rx: 1.8, ry: 2.8 }],
+  ['circle', 'p', { cx: 9.4, cy: 15, r: 1.5 }],
+  ['ellipse', 'p', { cx: 14.6, cy: 12, rx: 1.8, ry: 2.8 }],
+  ['circle', 'p', { cx: 14.6, cy: 17.8, r: 1.5 }],
+])
+
+/** The `podium` icon, in the sport category. */
+export const PodiumIcon = /* #__PURE__ */ createIcon('podium', [
+  ['rect', 's', { x: 2.5, y: 11, width: 6, height: 10.5, rx: 1 }],
+  ['rect', 's', { x: 15.5, y: 14, width: 6, height: 7.5, rx: 1 }],
+  ['rect', 'p', { x: 8.6, y: 6, width: 6.8, height: 15.5, rx: 1 }],
+])
+
+/** The `pull-up-bar` icon, in the sport category. */
+export const PullUpBarIcon = /* #__PURE__ */ createIcon('pull-up-bar', [
+  ['path', 'pk', { strokeWidth: 3, d: 'M2.8 3.6h18.4' }],
+  ['circle', 'p', { cx: 12, cy: 8.6, r: 2 }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M5.8 4.6 9.4 13.2h5.2l3.6-8.6M12 13.2v3.6l-2.2 4.6M12 16.8l2.2 4.6' }],
+])
+
+/** The `punching-bag` icon, in the sport category. */
+export const PunchingBagIcon = /* #__PURE__ */ createIcon('punching-bag', [
+  ['rect', 's', { x: 6.4, y: 5.8, width: 11.2, height: 15.7, rx: 3 }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M12 2.5v2.4' }],
+  ['rect', 'p', { x: 6.4, y: 5.8, width: 11.2, height: 3, rx: 1.5 }],
+  ['rect', 'p', { x: 6.4, y: 18.5, width: 11.2, height: 3, rx: 1.5 }],
+])
+
+/** The `racket` icon, in the sport category. */
+export const RacketIcon = /* #__PURE__ */ createIcon('racket', [
+  ['ellipse', 's', { cx: 12, cy: 8.2, rx: 5, ry: 6, transform: 'rotate(45 12 12)' }],
+  ['ellipse', 'pk', { strokeWidth: 2.4, cx: 12, cy: 8.2, rx: 5, ry: 6, transform: 'rotate(45 12 12)' }],
+  ['path', 'pk', { strokeWidth: 2, transform: 'rotate(45 12 12)', d: 'M10.4 4v8.4M13.6 4v8.4M7.6 6.6h8.8M7.6 9.8h8.8' }],
+  ['path', 'pk', { strokeWidth: 2.8, transform: 'rotate(45 12 12)', d: 'M12 14.2v7.4' }],
+])
+
+/** The `resistance-band` icon, in the sport category. */
+export const ResistanceBandIcon = /* #__PURE__ */ createIcon('resistance-band', [
+  ['rect', 'p', { x: 2.5, y: 4.4, width: 3.4, height: 15.2, rx: 1.7 }],
+  ['rect', 'p', { x: 18.1, y: 4.4, width: 3.4, height: 15.2, rx: 1.7 }],
+  ['path', 'pk', { strokeWidth: 2.2, d: 'M6 8.4q6 2.6 12 0M6 15.6q6-2.6 12 0' }],
+])
+
+/** The `roller-skate` icon, in the sport category. */
+export const RollerSkateIcon = /* #__PURE__ */ createIcon('roller-skate', [
+  ['path', 's', { d: 'M6.4 3h2.8a1.4 1.4 0 0 1 1.4 1.4v5.2l6.4 2.4c1.4.5 2.4 1.8 2.4 3.3V17H5V4.4A1.4 1.4 0 0 1 6.4 3z' }],
+  ['rect', 'p', { x: 5, y: 3, width: 5.6, height: 2.8, rx: 1.4 }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M4.6 17.4h14.8' }],
+  ['circle', 'p', { cx: 7.6, cy: 19.6, r: 2.2 }],
+  ['circle', 'p', { cx: 16.4, cy: 19.6, r: 2.2 }],
+])
+
+/** The `rowing-machine` icon, in the sport category. */
+export const RowingMachineIcon = /* #__PURE__ */ createIcon('rowing-machine', [
+  ['circle', 's', { cx: 17.4, cy: 14.6, r: 4.2 }],
+  ['circle', 'p', { cx: 17.4, cy: 14.6, r: 1.6 }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M2.6 20.2h18.6' }],
+  ['rect', 'p', { x: 4.4, y: 15.4, width: 5.6, height: 3, rx: 1.4 }],
+  ['path', 'pk', { strokeWidth: 2.2, d: 'M15.4 13.4 10.6 11' }],
+  ['path', 'p', { d: 'M8.1 8L8.1 12.4A1.3 1.3 0 0 0 10.7 12.4L10.7 8A1.3 1.3 0 0 0 8.1 8z' }],
+])
+
+/** The `rugby` icon, in the sport category. */
+export const RugbyIcon = /* #__PURE__ */ createIcon('rugby', [
+  ['ellipse', 's', { cx: 12, cy: 12, rx: 10.4, ry: 6, transform: 'rotate(-45 12 12)' }],
+  ['path', 'pk', { strokeWidth: 2.2, transform: 'rotate(-45 12 12)', d: 'M8 12h8M10 10.2v3.6M12 10.2v3.6M14 10.2v3.6' }],
+])
+
+/** The `running-shoe` icon, in the sport category. */
+export const RunningShoeIcon = /* #__PURE__ */ createIcon('running-shoe', [
+  ['path', 's', { d: 'M3 16V9.4c0-1 .9-1.6 1.8-1.4l3.2.8c.8 1.6 2.2 2.4 3.8 2.4l5.6 2.2c1.6.6 3.4 1 3.8 2.6z' }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M10.4 10.6 12 8.6M13.4 11.8 15 9.8' }],
+  ['rect', 'p', { x: 2.5, y: 16, width: 19, height: 3.6, rx: 1.8 }],
+])
+
+/** The `scoreboard` icon, in the sport category. */
+export const ScoreboardIcon = /* #__PURE__ */ createIcon('scoreboard', [
+  ['rect', 's', { x: 2.5, y: 3.5, width: 19, height: 14, rx: 2 }],
+  ['rect', 'p', { x: 4.6, y: 7, width: 4.8, height: 7.4, rx: 1 }],
+  ['rect', 'p', { x: 14.6, y: 7, width: 4.8, height: 7.4, rx: 1 }],
+  ['circle', 'p', { cx: 12, cy: 9, r: 1 }],
+  ['circle', 'p', { cx: 12, cy: 12.4, r: 1 }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M7 17.6v3.6M17 17.6v3.6' }],
+])
+
+/** The `skateboard` icon, in the sport category. */
+export const SkateboardIcon = /* #__PURE__ */ createIcon('skateboard', [
+  ['path', 'pk', { strokeWidth: 2.8, d: 'M2.6 10.6c.6 1.6 1.6 2.4 3 2.4h12.8c1.4 0 2.4-.8 3-2.4' }],
+  ['circle', 'p', { cx: 7, cy: 18.2, r: 2.4 }],
+  ['circle', 'p', { cx: 17, cy: 18.2, r: 2.4 }],
+])
+
+/** The `ski` icon, in the sport category. */
+export const SkiIcon = /* #__PURE__ */ createIcon('ski', [
+  ['path', 'pk', { strokeWidth: 2.8, d: 'M4.6 21 18.2 4.6a2.2 2.2 0 0 1 3-.6' }],
+  ['path', 'pk', { strokeWidth: 2.8, d: 'M19.4 21 5.8 4.6a2.2 2.2 0 0 0-3-.6' }],
+  ['rect', 'p', { x: 9.2, y: 15.6, width: 5.6, height: 3, rx: 1.4 }],
+])
+
+/** The `skipping-counter` icon, in the sport category. */
+export const SkippingCounterIcon = /* #__PURE__ */ createIcon('skipping-counter', [
+  ['rect', 's', { x: 7, y: 6.4, width: 10, height: 15.2, rx: 4 }],
+  ['rect', 'p', { x: 9.6, y: 9.6, width: 4.8, height: 5, rx: 1 }],
+  ['circle', 'p', { cx: 12, cy: 18.2, r: 1.4 }],
+  ['path', 'pk', { strokeWidth: 2.2, d: 'M12 6.4C12 3.4 15 2.6 18.6 4' }],
+])
+
+/** The `snowboard` icon, in the sport category. */
+export const SnowboardIcon = /* #__PURE__ */ createIcon('snowboard', [
+  ['rect', 's', { transform: 'rotate(45 12 12)', x: 8.8, y: 2.5, width: 6.4, height: 19, rx: 3.2 }],
+  ['rect', 'p', { transform: 'rotate(45 12 12)', x: 9.4, y: 6.2, width: 5.2, height: 3, rx: 1.2 }],
+  ['rect', 'p', { transform: 'rotate(45 12 12)', x: 9.4, y: 14.8, width: 5.2, height: 3, rx: 1.2 }],
+])
+
+/** The `sports-bag` icon, in the sport category. */
+export const SportsBagIcon = /* #__PURE__ */ createIcon('sports-bag', [
+  ['rect', 's', { x: 4, y: 9, width: 16, height: 12, rx: 2 }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M8.4 9V6.6a1.6 1.6 0 0 1 1.6-1.6h4a1.6 1.6 0 0 1 1.6 1.6V9' }],
+  ['rect', 'p', { x: 2.5, y: 9.6, width: 3.6, height: 10.8, rx: 1.8 }],
+  ['rect', 'p', { x: 17.9, y: 9.6, width: 3.6, height: 10.8, rx: 1.8 }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M8.6 13h6.8' }],
+])
+
+/** The `step-platform` icon, in the sport category. */
+export const StepPlatformIcon = /* #__PURE__ */ createIcon('step-platform', [
+  ['rect', 's', { x: 3.4, y: 13.6, width: 5.4, height: 7.8, rx: 1.2 }],
+  ['rect', 's', { x: 15.2, y: 13.6, width: 5.4, height: 7.8, rx: 1.2 }],
+  ['rect', 'p', { x: 2.5, y: 8.8, width: 19, height: 3.6, rx: 1.8 }],
+])
+
+/** The `stretching-strap` icon, in the sport category. */
+export const StretchingStrapIcon = /* #__PURE__ */ createIcon('stretching-strap', [
+  ['ellipse', 'pk', { strokeWidth: 2.8, cx: 12, cy: 7.8, rx: 7, ry: 4.4 }],
+  ['rect', 'p', { x: 8.8, y: 10.4, width: 6.4, height: 3.8, rx: 1.2 }],
+  ['path', 'pk', { strokeWidth: 2.8, d: 'M12 14.2c0 3.6 4 3 4 7' }],
+])
+
+/** The `surfboard` icon, in the sport category. */
+export const SurfboardIcon = /* #__PURE__ */ createIcon('surfboard', [
+  ['path', 's', { transform: 'rotate(45 12 12)', d: 'M12 2.5c3.4 3 4.4 7 4.4 10.4 0 3.8-1.6 6.6-4.4 8.6-2.8-2-4.4-4.8-4.4-8.6 0-3.4 1-7.4 4.4-10.4z' }],
+  ['path', 'pk', { strokeWidth: 2, transform: 'rotate(45 12 12)', d: 'M12 6v12.6' }],
+  ['path', 'p', { transform: 'rotate(45 12 12)', d: 'M10.6 15.6h2.8l-1.4 3.6z' }],
+])
+
+/** The `swim-ring` icon, in the sport category. */
+export const SwimRingIcon = /* #__PURE__ */ createIcon('swim-ring', [
+  ['path', 's', { fillRule: 'evenodd', d: 'M21.6 12a9.6 9.6 0 1 0-19.2 0a9.6 9.6 0 1 0 19.2 0zM16.2 12a4.2 4.2 0 1 0-8.4 0a4.2 4.2 0 1 0 8.4 0z' }],
+  ['path', 'p', { d: 'M8.7 3A9.6 9.6 0 0 1 15.3 3L13.4 8.1A4.2 4.2 0 0 0 10.6 8.1z' }],
+  ['path', 'p', { d: 'M21.5 13.7A9.6 9.6 0 0 1 18.2 19.4L14.7 15.2A4.2 4.2 0 0 0 16.1 12.7z' }],
+  ['path', 'p', { d: 'M5.8 19.4A9.6 9.6 0 0 1 2.5 13.7L7.9 12.7A4.2 4.2 0 0 0 9.3 15.2z' }],
+])
+
+/** The `swimming-goggles` icon, in the sport category. */
+export const SwimmingGogglesIcon = /* #__PURE__ */ createIcon('swimming-goggles', [
+  ['rect', 's', { x: 2.5, y: 10.4, width: 19, height: 3.2, rx: 1.6 }],
+  ['ellipse', 'p', { cx: 7.4, cy: 12, rx: 4, ry: 3.4 }],
+  ['ellipse', 'p', { cx: 16.6, cy: 12, rx: 4, ry: 3.4 }],
+  ['path', 'pk', { strokeWidth: 2.2, d: 'M11 12.6h2' }],
+])
+
+/** The `table-tennis` icon, in the sport category. */
+export const TableTennisIcon = /* #__PURE__ */ createIcon('table-tennis', [
+  ['path', 'p', { d: 'M20 9.6a6.6 6.6 0 1 0-13.2 0a6.6 6.6 0 1 0 13.2 0zM7.8 13.2L3.8 18.2A2 2 0 0 0 7 20.6L11 15.6A2 2 0 0 0 7.8 13.2z' }],
+  ['circle', 'p', { cx: 18.6, cy: 18.6, r: 2.4 }],
+])
+
+/** The `tennis` icon, in the sport category. */
+export const TennisIcon = /* #__PURE__ */ createIcon('tennis', [
+  ['ellipse', 's', { cx: 12, cy: 8.2, rx: 5, ry: 6, transform: 'rotate(-45 12 12)' }],
+  ['ellipse', 'pk', { strokeWidth: 2.4, cx: 12, cy: 8.2, rx: 5, ry: 6, transform: 'rotate(-45 12 12)' }],
+  ['path', 'pk', { strokeWidth: 2, transform: 'rotate(-45 12 12)', d: 'M10.4 4v8.4M13.6 4v8.4M7.6 6.6h8.8M7.6 9.8h8.8' }],
+  ['path', 'pk', { strokeWidth: 2.8, transform: 'rotate(-45 12 12)', d: 'M12 14.2v7.4' }],
+  ['circle', 'p', { cx: 18.4, cy: 5.6, r: 2.6 }],
+])
+
+/** The `tennis-ball` icon, in the sport category. */
+export const TennisBallIcon = /* #__PURE__ */ createIcon('tennis-ball', [
+  ['circle', 's', { cx: 12, cy: 12, r: 9.6 }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M5.6 5.6a8 8 0 0 1 0 12.8M18.4 5.6a8 8 0 0 0 0 12.8' }],
+])
+
+/** The `treadmill` icon, in the sport category. */
+export const TreadmillIcon = /* #__PURE__ */ createIcon('treadmill', [
+  ['rect', 's', { x: 2.5, y: 15.8, width: 17.6, height: 4.8, rx: 2.4 }],
+  ['circle', 'p', { cx: 5.2, cy: 18.2, r: 1.2 }],
+  ['circle', 'p', { cx: 17.4, cy: 18.2, r: 1.2 }],
+  ['path', 'pk', { strokeWidth: 2.8, d: 'M17.4 15.6 19.4 5.8M19 8.2h-6.4' }],
+  ['rect', 'p', { x: 16.4, y: 2.5, width: 5.2, height: 3.2, rx: 1.2 }],
+])
+
+/** The `trekking-poles` icon, in the sport category. */
+export const TrekkingPolesIcon = /* #__PURE__ */ createIcon('trekking-poles', [
+  ['path', 'pk', { strokeWidth: 2.2, d: 'M6.4 3.6L10.4 21.4M17.6 3.6L13.6 21.4' }],
+  ['path', 'pk', { strokeWidth: 2.2, d: 'M7.5 18.6L11.8 17.6M12.2 17.6L16.5 18.6' }],
+  ['path', 'p', { d: 'M4.7 4L5.9 9A1.7 1.7 0 0 0 9.2 8.3L8.1 3.2A1.7 1.7 0 0 0 4.7 4z' }],
+  ['path', 'p', { d: 'M15.9 3.2L14.8 8.3A1.7 1.7 0 0 0 18.1 9L19.3 4A1.7 1.7 0 0 0 15.9 3.2z' }],
+])
+
+/** The `volleyball` icon, in the sport category. */
+export const VolleyballIcon = /* #__PURE__ */ createIcon('volleyball', [
+  ['circle', 's', { cx: 12, cy: 12, r: 9.6 }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M12 12c0-3.8 1.6-6.6 4.6-8.4M12 12c3.4 1.8 5.4 4.6 5.8 8' }],
+  ['path', 'pk', { strokeWidth: 2, transform: 'rotate(120 12 12)', d: 'M12 12c0-3.8 1.6-6.6 4.6-8.4M12 12c3.4 1.8 5.4 4.6 5.8 8' }],
+  ['path', 'pk', { strokeWidth: 2, transform: 'rotate(240 12 12)', d: 'M12 12c0-3.8 1.6-6.6 4.6-8.4M12 12c3.4 1.8 5.4 4.6 5.8 8' }],
+])
+
+/** The `weight-plate` icon, in the sport category. */
+export const WeightPlateIcon = /* #__PURE__ */ createIcon('weight-plate', [
+  ['path', 's', { fillRule: 'evenodd', d: 'M21.6 12a9.6 9.6 0 1 0-19.2 0a9.6 9.6 0 1 0 19.2 0zM14 12a2 2 0 1 0-4 0a2 2 0 1 0 4 0z' }],
+  ['circle', 'pk', { strokeWidth: 2.6, cx: 12, cy: 12, r: 5.4 }],
+])
+
+/** The `whistle` icon, in the sport category. */
+export const WhistleIcon = /* #__PURE__ */ createIcon('whistle', [
+  ['circle', 's', { cx: 9.4, cy: 14.2, r: 6.6 }],
+  ['rect', 's', { x: 9.4, y: 7.6, width: 12.1, height: 5.2, rx: 1.6 }],
+  ['circle', 'p', { cx: 9.4, cy: 14.2, r: 2.4 }],
+  ['circle', 'pk', { strokeWidth: 2, cx: 4.4, cy: 5, r: 1.8 }],
 ])
 
 /** The `activity` icon, in the status category. */
@@ -7050,6 +10474,14 @@ export const CalendarDaysIcon = /* #__PURE__ */ createIcon('calendar-days', [
   ['rect', 'p', { x: 15.6, y: 16.6, width: 2.6, height: 2.6, rx: 0.8 }],
 ])
 
+/** The `calendar-heart` icon, in the time category. */
+export const CalendarHeartIcon = /* #__PURE__ */ createIcon('calendar-heart', [
+  ['rect', 's', { x: 3, y: 4.5, width: 18, height: 16.5, rx: 2.5 }],
+  ['path', 'p', { d: 'M5.5 4.5h13A2.5 2.5 0 0 1 21 7v3H3V7a2.5 2.5 0 0 1 2.5-2.5z' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M8 2.6v1.4M16 2.6v1.4' }],
+  ['path', 'p', { d: 'M12 19.6s-4.2-2.5-4.2-5.4a2.3 2.3 0 0 1 4.2-1.3 2.3 2.3 0 0 1 4.2 1.3c0 2.9-4.2 5.4-4.2 5.4z' }],
+])
+
 /** The `calendar-minus` icon, in the time category. */
 export const CalendarMinusIcon = /* #__PURE__ */ createIcon('calendar-minus', [
   ['rect', 's', { x: 3, y: 4.5, width: 18, height: 16.5, rx: 2.5 }],
@@ -7080,6 +10512,14 @@ export const CalendarRangeIcon = /* #__PURE__ */ createIcon('calendar-range', [
   ['path', 'pk', { strokeWidth: 2.6, d: 'M8 2.6v1.4M16 2.6v1.4' }],
   ['rect', 'p', { x: 5.6, y: 12.4, width: 12.8, height: 2.6, rx: 1.3 }],
   ['rect', 'p', { x: 5.6, y: 16.6, width: 7.4, height: 2.6, rx: 1.3 }],
+])
+
+/** The `calendar-star` icon, in the time category. */
+export const CalendarStarIcon = /* #__PURE__ */ createIcon('calendar-star', [
+  ['rect', 's', { x: 3, y: 4.5, width: 18, height: 16.5, rx: 2.5 }],
+  ['path', 'p', { d: 'M5.5 4.5h13A2.5 2.5 0 0 1 21 7v3H3V7a2.5 2.5 0 0 1 2.5-2.5z' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M8 2.6v1.4M16 2.6v1.4' }],
+  ['path', 'p', { d: 'M12 11.6 13.2 14.6 16.4 14.8 13.9 16.8 14.7 19.9 12 18.2 9.3 19.9 10.1 16.8 7.6 14.8 10.8 14.6z' }],
 ])
 
 /** The `calendar-x` icon, in the time category. */
@@ -7132,6 +10572,25 @@ export const ClockXIcon = /* #__PURE__ */ createIcon('clock-x', [
   ['path', 'pk', { strokeWidth: 2.6, d: 'M16.2 16.2l4.4 4.4M20.6 16.2l-4.4 4.4' }],
 ])
 
+/** The `habit-tracker` icon, in the time category. */
+export const HabitTrackerIcon = /* #__PURE__ */ createIcon('habit-tracker', [
+  ['rect', 's', { x: 2.6, y: 2.6, width: 5.6, height: 5.6, rx: 1.4 }],
+  ['rect', 's', { x: 9.2, y: 2.6, width: 5.6, height: 5.6, rx: 1.4 }],
+  ['rect', 's', { x: 15.799999999999999, y: 2.6, width: 5.6, height: 5.6, rx: 1.4 }],
+  ['rect', 's', { x: 2.6, y: 9.2, width: 5.6, height: 5.6, rx: 1.4 }],
+  ['rect', 's', { x: 9.2, y: 9.2, width: 5.6, height: 5.6, rx: 1.4 }],
+  ['rect', 's', { x: 15.799999999999999, y: 9.2, width: 5.6, height: 5.6, rx: 1.4 }],
+  ['rect', 's', { x: 2.6, y: 15.799999999999999, width: 5.6, height: 5.6, rx: 1.4 }],
+  ['rect', 's', { x: 9.2, y: 15.799999999999999, width: 5.6, height: 5.6, rx: 1.4 }],
+  ['rect', 's', { x: 15.799999999999999, y: 15.799999999999999, width: 5.6, height: 5.6, rx: 1.4 }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M4.1 5.6l1.2 1.2 2.3-2.4' }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M10.7 5.6l1.2 1.2 2.3-2.4' }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M17.3 5.6l1.2 1.2 2.3-2.4' }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M4.1 12.2l1.2 1.2 2.3-2.4' }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M10.7 12.2l1.2 1.2 2.3-2.4' }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M4.1 18.8l1.2 1.2 2.3-2.4' }],
+])
+
 /** The `history` icon, in the time category. */
 export const HistoryIcon = /* #__PURE__ */ createIcon('history', [
   ['circle', 's', { cx: 12, cy: 12, r: 5.4 }],
@@ -7162,6 +10621,17 @@ export const HourglassStartIcon = /* #__PURE__ */ createIcon('hourglass-start', 
   ['path', 'p', { d: 'M7.8 6.2h8.4c-.6 2-2.4 3.6-4.2 5-1.8-1.4-3.6-3-4.2-5z' }],
 ])
 
+/** The `routine` icon, in the time category. */
+export const RoutineIcon = /* #__PURE__ */ createIcon('routine', [
+  ['circle', 'sk', { strokeWidth: 2.4, cx: 12, cy: 12, r: 7 }],
+  ['circle', 'p', { cx: 12, cy: 5, r: 2.4 }],
+  ['circle', 'p', { cx: 18.1, cy: 15.5, r: 2.4 }],
+  ['circle', 'p', { cx: 5.9, cy: 15.5, r: 2.4 }],
+  ['path', 'p', { d: 'M19.1 10.2 19.3 6.2 15.5 8.4z' }],
+  ['path', 'p', { d: 'M10 19 13.4 21.2 13.4 16.8z' }],
+  ['path', 'p', { d: 'M6.9 6.8 3.3 8.6 7.1 10.8z' }],
+])
+
 /** The `schedule` icon, in the time category. */
 export const ScheduleIcon = /* #__PURE__ */ createIcon('schedule', [
   ['path', 's', { d: 'M5 2.5H17a2.5 2.5 0 0 1 2.5 2.5V10.8A6.6 6.6 0 0 0 10.8 19.5H5a2.5 2.5 0 0 1-2.5-2.5V5a2.5 2.5 0 0 1 2.5-2.5z' }],
@@ -7177,6 +10647,39 @@ export const StopwatchIcon = /* #__PURE__ */ createIcon('stopwatch', [
   ['path', 'pk', { strokeWidth: 2.4, d: 'M18.4 5.6l1.4-1.4' }],
   ['path', 'pk', { strokeWidth: 2.8, d: 'M12 13.4V9' }],
   ['circle', 'p', { cx: 12, cy: 13.4, r: 1.8 }],
+])
+
+/** The `time-afternoon` icon, in the time category. */
+export const TimeAfternoonIcon = /* #__PURE__ */ createIcon('time-afternoon', [
+  ['path', 'sk', { strokeWidth: 2, d: 'M4 18a8 8 0 0 1 16 0' }],
+  ['path', 'pk', { strokeWidth: 2.8, d: 'M2.6 20.8h18.8' }],
+  ['circle', 's', { cx: 12, cy: 10, r: 4.6 }],
+  ['circle', 'p', { cx: 12, cy: 10, r: 3.2 }],
+])
+
+/** The `time-evening` icon, in the time category. */
+export const TimeEveningIcon = /* #__PURE__ */ createIcon('time-evening', [
+  ['path', 'sk', { strokeWidth: 2, d: 'M4 18a8 8 0 0 1 16 0' }],
+  ['path', 'pk', { strokeWidth: 2.8, d: 'M2.6 20.8h18.8' }],
+  ['circle', 's', { cx: 17.7, cy: 12.4, r: 4 }],
+  ['circle', 'p', { cx: 17.7, cy: 12.4, r: 2.6 }],
+])
+
+/** The `time-morning` icon, in the time category. */
+export const TimeMorningIcon = /* #__PURE__ */ createIcon('time-morning', [
+  ['path', 'sk', { strokeWidth: 2, d: 'M4 18a8 8 0 0 1 16 0' }],
+  ['path', 'pk', { strokeWidth: 2.8, d: 'M2.6 20.8h18.8' }],
+  ['circle', 's', { cx: 6.3, cy: 12.4, r: 4 }],
+  ['circle', 'p', { cx: 6.3, cy: 12.4, r: 2.6 }],
+])
+
+/** The `time-night` icon, in the time category. */
+export const TimeNightIcon = /* #__PURE__ */ createIcon('time-night', [
+  ['path', 'sk', { strokeWidth: 2, d: 'M4 18a8 8 0 0 1 16 0' }],
+  ['path', 'pk', { strokeWidth: 2.8, d: 'M2.6 20.8h18.8' }],
+  ['path', 'p', { d: 'M11.4 6.2a4.4 4.4 0 1 0 4.8 5.6 3.6 3.6 0 0 1-4.8-5.6z' }],
+  ['path', 'p', { d: 'M5.6 6 6.1 7.5 7.6 8 6.1 8.5 5.6 10 5.1 8.5 3.6 8 5.1 7.5z' }],
+  ['path', 'p', { d: 'M18.4 3.6 18.8 5 20.2 5.4 18.8 5.8 18.4 7.2 18 5.8 16.6 5.4 18 5z' }],
 ])
 
 /** The `timer` icon, in the time category. */
@@ -7387,4 +10890,447 @@ export const TruckIcon = /* #__PURE__ */ createIcon('truck', [
   ['path', 'p', { d: 'M15.5 8.5h3l2.5 3.5v4.5h-5.5z' }],
   ['circle', 'p', { cx: 6.6, cy: 18.2, r: 2.4 }],
   ['circle', 'p', { cx: 17.6, cy: 18.2, r: 2.4 }],
+])
+
+/** The `bathtub` icon, in the wellbeing category. */
+export const BathtubIcon = /* #__PURE__ */ createIcon('bathtub', [
+  ['path', 's', { d: 'M3 12h18v2.5a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5z' }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M6.5 19.5l-1 2M17.5 19.5l1 2' }],
+  ['path', 'pk', { strokeWidth: 2.8, d: 'M2.5 12h19' }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M5.5 12V6a2.5 2.5 0 0 1 5 0' }],
+])
+
+/** The `blanket` icon, in the wellbeing category. */
+export const BlanketIcon = /* #__PURE__ */ createIcon('blanket', [
+  ['rect', 's', { x: 3, y: 3, width: 18, height: 15.5, rx: 2 }],
+  ['rect', 'p', { x: 3, y: 7.5, width: 18, height: 3 }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M5 18.5v3M8.5 18.5v3M12 18.5v3M15.5 18.5v3M19 18.5v3' }],
+])
+
+/** The `boot` icon, in the wellbeing category. */
+export const BootIcon = /* #__PURE__ */ createIcon('boot', [
+  ['path', 's', { d: 'M5.5 2.5h7.5v11l6.5 2.5a2 2 0 0 1 1.5 1.9v.1h-15.5z' }],
+  ['rect', 'p', { x: 5.5, y: 18, width: 15.5, height: 3.5, rx: 1 }],
+  ['rect', 'p', { x: 5.5, y: 2.5, width: 7.5, height: 2.8, rx: 1 }],
+])
+
+/** The `bra` icon, in the wellbeing category. */
+export const BraIcon = /* #__PURE__ */ createIcon('bra', [
+  ['path', 'pk', { strokeWidth: 2, d: 'M6 12 8 4M18 12l-2-8' }],
+  ['path', 'p', { d: 'M2.5 12h9a4.5 4.5 0 0 1-9 0zM12.5 12h9a4.5 4.5 0 0 1-9 0z' }],
+  ['rect', 's', { x: 2.5, y: 15, width: 19, height: 3, rx: 1.5 }],
+])
+
+/** The `cap` icon, in the wellbeing category. */
+export const CapIcon = /* #__PURE__ */ createIcon('cap', [
+  ['path', 's', { d: 'M3 15.5a8 7.5 0 0 1 16 0z' }],
+  ['path', 'p', { d: 'M11 15.5h9.5a1.5 1.5 0 0 1 0 3H11z' }],
+  ['circle', 'p', { cx: 11, cy: 6.2, r: 1.4 }],
+])
+
+/** The `coat` icon, in the wellbeing category. */
+export const CoatIcon = /* #__PURE__ */ createIcon('coat', [
+  ['path', 's', { d: 'M8.5 2.5 4 4.5a1.5 1.5 0 0 0-1 1.4V20a1.5 1.5 0 0 0 1.5 1.5h15A1.5 1.5 0 0 0 21 20V5.9a1.5 1.5 0 0 0-1-1.4l-4.5-2L12 7z' }],
+  ['path', 'p', { d: 'M8.5 2.5 12 7l-1.8 4.5-3-6.2zM15.5 2.5 12 7l1.8 4.5 3-6.2z' }],
+  ['circle', 'p', { cx: 12, cy: 14.5, r: 1.2 }],
+  ['circle', 'p', { cx: 12, cy: 18.5, r: 1.2 }],
+])
+
+/** The `comb` icon, in the wellbeing category. */
+export const CombIcon = /* #__PURE__ */ createIcon('comb', [
+  ['rect', 's', { x: 3, y: 4, width: 18, height: 6, rx: 2 }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M5 10v9M8.5 10v9M12 10v9M15.5 10v9M19 10v9' }],
+])
+
+/** The `contact-lens` icon, in the wellbeing category. */
+export const ContactLensIcon = /* #__PURE__ */ createIcon('contact-lens', [
+  ['path', 's', { d: 'M2.5 12C5 7.5 8.3 5.5 12 5.5s7 2 9.5 6.5c-2.5 4.5-5.8 6.5-9.5 6.5S5 16.5 2.5 12z' }],
+  ['circle', 'p', { cx: 12, cy: 12, r: 2.6 }],
+  ['circle', 'pk', { strokeWidth: 2, cx: 12, cy: 12, r: 5.2 }],
+])
+
+/** The `cream-jar` icon, in the wellbeing category. */
+export const CreamJarIcon = /* #__PURE__ */ createIcon('cream-jar', [
+  ['rect', 's', { x: 4, y: 11, width: 16, height: 10.5, rx: 2.5 }],
+  ['rect', 'p', { x: 3, y: 5.5, width: 18, height: 4.5, rx: 1.5 }],
+  ['rect', 'p', { x: 7, y: 14.5, width: 10, height: 3, rx: 1 }],
+])
+
+/** The `deodorant` icon, in the wellbeing category. */
+export const DeodorantIcon = /* #__PURE__ */ createIcon('deodorant', [
+  ['rect', 's', { x: 6.5, y: 8, width: 10, height: 13.5, rx: 2 }],
+  ['rect', 'p', { x: 8.5, y: 3.5, width: 6, height: 3.5, rx: 1 }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M18 4.5h2.5M18.5 8.5l2 1' }],
+])
+
+/** The `dress` icon, in the wellbeing category. */
+export const DressIcon = /* #__PURE__ */ createIcon('dress', [
+  ['path', 's', { d: 'M9 2.5h6l-.5 4 1.5 3-1 1.5 5 9a1 1 0 0 1-.9 1.5H4.9a1 1 0 0 1-.9-1.5l5-9-1-1.5 1.5-3z' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M8.6 10.4h6.8' }],
+])
+
+/** The `ear-defenders` icon, in the wellbeing category. */
+export const EarDefendersIcon = /* #__PURE__ */ createIcon('ear-defenders', [
+  ['path', 'pk', { strokeWidth: 3, d: 'M5.25 10V9a6.75 6.75 0 0 1 13.5 0v1' }],
+  ['rect', 's', { x: 2.5, y: 10, width: 5.5, height: 11, rx: 2.5 }],
+  ['rect', 's', { x: 16, y: 10, width: 5.5, height: 11, rx: 2.5 }],
+  ['rect', 'p', { x: 4.5, y: 12.5, width: 3.5, height: 6, rx: 1 }],
+  ['rect', 'p', { x: 16, y: 12.5, width: 3.5, height: 6, rx: 1 }],
+])
+
+/** The `earplugs` icon, in the wellbeing category. */
+export const EarplugsIcon = /* #__PURE__ */ createIcon('earplugs', [
+  ['path', 'p', { d: 'M4.6 8.6a2.4 2.4 0 0 1 4.8 0l.6 7.4a1.5 1.5 0 0 1-1.5 1.6h-3A1.5 1.5 0 0 1 4 16z' }],
+  ['path', 'p', { transform: 'rotate(40 12 12)', d: 'M12.6 3.6a2.4 2.4 0 0 1 4.8 0l.6 7.4a1.5 1.5 0 0 1-1.5 1.6h-3a1.5 1.5 0 0 1-1.5-1.6z' }],
+])
+
+/** The `essential-oil` icon, in the wellbeing category. */
+export const EssentialOilIcon = /* #__PURE__ */ createIcon('essential-oil', [
+  ['rect', 's', { x: 6.5, y: 10.5, width: 11, height: 11, rx: 2.5 }],
+  ['rect', 'p', { x: 8.5, y: 7, width: 7, height: 3, rx: 1 }],
+  ['path', 'p', { d: 'M10.5 6.5V4.2a1.5 1.5 0 0 1 3 0v2.3z' }],
+  ['path', 'p', { d: 'M12 12.5c1.2 1.4 2.2 2.6 2.2 3.8a2.2 2.2 0 0 1-4.4 0c0-1.2 1-2.4 2.2-3.8z' }],
+])
+
+/** The `eye-mask` icon, in the wellbeing category. */
+export const EyeMaskIcon = /* #__PURE__ */ createIcon('eye-mask', [
+  ['path', 's', { d: 'M2.5 9.5C2.5 7.5 4 6 6 6h12c2 0 3.5 1.5 3.5 3.5v1.5c0 3.3-2.2 6-5 6-2 0-3-2-4.5-2s-2.5 2-4.5 2c-2.8 0-5-2.7-5-6z' }],
+  ['path', 'pk', { strokeWidth: 2.2, d: 'M5.6 11a2.6 2.6 0 0 0 4 0M14.4 11a2.6 2.6 0 0 0 4 0' }],
+])
+
+/** The `fidget-spinner` icon, in the wellbeing category. */
+export const FidgetSpinnerIcon = /* #__PURE__ */ createIcon('fidget-spinner', [
+  ['circle', 's', { cx: 12, cy: 12.8, r: 4.2 }],
+  ['circle', 's', { cx: 12, cy: 6.4, r: 3.8 }],
+  ['circle', 's', { cx: 17.5, cy: 16, r: 3.8 }],
+  ['circle', 's', { cx: 6.5, cy: 16, r: 3.8 }],
+  ['circle', 'p', { cx: 12, cy: 12.8, r: 2 }],
+  ['circle', 'p', { cx: 12, cy: 6.4, r: 1.6 }],
+  ['circle', 'p', { cx: 17.5, cy: 16, r: 1.6 }],
+  ['circle', 'p', { cx: 6.5, cy: 16, r: 1.6 }],
+])
+
+/** The `gloves` icon, in the wellbeing category. */
+export const GlovesIcon = /* #__PURE__ */ createIcon('gloves', [
+  ['path', 's', { d: 'M8 18V9a4.5 4.5 0 0 1 9 0v9z' }],
+  ['path', 's', { d: 'M8.4 14.2 4.8 11a1.8 1.8 0 0 1 2.4-2.6L9 10z' }],
+  ['rect', 'p', { x: 7, y: 17.5, width: 11, height: 4, rx: 1 }],
+])
+
+/** The `hair-dryer` icon, in the wellbeing category. */
+export const HairDryerIcon = /* #__PURE__ */ createIcon('hair-dryer', [
+  ['path', 's', { d: 'M8.2 3h11.3A1.5 1.5 0 0 1 21 4.5v5.5a1.5 1.5 0 0 1-1.5 1.5H8.2a4.25 4.25 0 0 1 0-8.5z' }],
+  ['circle', 'p', { cx: 8.2, cy: 7.25, r: 2 }],
+  ['path', 'p', { d: 'M7 11.5h5.5l-1.3 8.8a1.5 1.5 0 0 1-1.5 1.2H8.6a1.5 1.5 0 0 1-1.5-1.3z' }],
+])
+
+/** The `hairbrush` icon, in the wellbeing category. */
+export const HairbrushIcon = /* #__PURE__ */ createIcon('hairbrush', [
+  ['ellipse', 's', { transform: 'rotate(35 12 12)', cx: 12, cy: 8.2, rx: 6, ry: 6.2 }],
+  ['circle', 'p', { transform: 'rotate(35 12 12)', cx: 9.4, cy: 6.4, r: 1.1 }],
+  ['circle', 'p', { transform: 'rotate(35 12 12)', cx: 12, cy: 5, r: 1.1 }],
+  ['circle', 'p', { transform: 'rotate(35 12 12)', cx: 14.6, cy: 6.4, r: 1.1 }],
+  ['circle', 'p', { transform: 'rotate(35 12 12)', cx: 10.7, cy: 9.6, r: 1.1 }],
+  ['circle', 'p', { transform: 'rotate(35 12 12)', cx: 13.3, cy: 9.6, r: 1.1 }],
+  ['path', 'pk', { strokeWidth: 3, transform: 'rotate(35 12 12)', d: 'M12 14.4v7' }],
+])
+
+/** The `handbag` icon, in the wellbeing category. */
+export const HandbagIcon = /* #__PURE__ */ createIcon('handbag', [
+  ['path', 's', { d: 'M4.5 9h15l1.5 10.3a2 2 0 0 1-2 2.2H5a2 2 0 0 1-2-2.2z' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M8 9V7a4 4 0 0 1 8 0v2' }],
+  ['rect', 'p', { x: 10, y: 11.5, width: 4, height: 3, rx: 1 }],
+])
+
+/** The `hat` icon, in the wellbeing category. */
+export const HatIcon = /* #__PURE__ */ createIcon('hat', [
+  ['path', 's', { d: 'M2.5 16.8c0-1.5 4.3-2.6 9.5-2.6s9.5 1.1 9.5 2.6-4.3 2.7-9.5 2.7-9.5-1.2-9.5-2.7z' }],
+  ['path', 's', { d: 'M7 15V9.5C7 7 9 5 12 5s5 2 5 4.5V15z' }],
+  ['rect', 'p', { x: 7, y: 11, width: 10, height: 2.6 }],
+])
+
+/** The `incense` icon, in the wellbeing category. */
+export const IncenseIcon = /* #__PURE__ */ createIcon('incense', [
+  ['rect', 's', { x: 3, y: 18, width: 18, height: 3.5, rx: 1.75 }],
+  ['path', 'pk', { strokeWidth: 2.2, d: 'M8 17.5l6.5-8' }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M17 7.5c-1.8-1.5 1.8-2.6 0-4.5' }],
+])
+
+/** The `jacket` icon, in the wellbeing category. */
+export const JacketIcon = /* #__PURE__ */ createIcon('jacket', [
+  ['path', 's', { d: 'M8.5 3.5 3 6.5l1.8 4.5 2.7-1.2V20a1.5 1.5 0 0 0 1.5 1.5h6a1.5 1.5 0 0 0 1.5-1.5V9.8l2.7 1.2L21 6.5l-5.5-3a3.5 3.5 0 0 1-7 0z' }],
+  ['path', 'pk', { strokeWidth: 2.2, d: 'M12 8.5v13' }],
+  ['path', 'p', { d: 'M8.5 3.5 12 8l-2.5 2-2-5.5zM15.5 3.5 12 8l2.5 2 2-5.5z' }],
+])
+
+/** The `lipstick` icon, in the wellbeing category. */
+export const LipstickIcon = /* #__PURE__ */ createIcon('lipstick', [
+  ['rect', 's', { x: 7, y: 13, width: 10, height: 8.5, rx: 1.5 }],
+  ['path', 'p', { d: 'M9 11.5V6.5a1 1 0 0 1 .5-.9l4.5-3a.6.6 0 0 1 1 .5v8.4z' }],
+])
+
+/** The `makeup` icon, in the wellbeing category. */
+export const MakeupIcon = /* #__PURE__ */ createIcon('makeup', [
+  ['path', 'p', { transform: 'rotate(40 12 12)', d: 'M12 2c2.6 1.6 3.6 4.2 3.6 6.8v1.4H8.4V8.8C8.4 6.2 9.4 3.6 12 2z' }],
+  ['rect', 's', { transform: 'rotate(40 12 12)', x: 8.4, y: 11.4, width: 7.2, height: 3.2, rx: 1 }],
+  ['path', 'pk', { strokeWidth: 3, transform: 'rotate(40 12 12)', d: 'M12 16.4v5.4' }],
+])
+
+/** The `massage` icon, in the wellbeing category. */
+export const MassageIcon = /* #__PURE__ */ createIcon('massage', [
+  ['rect', 's', { x: 7.5, y: 14, width: 14, height: 4.5, rx: 2.25 }],
+  ['circle', 'p', { cx: 4.6, cy: 16.2, r: 2.3 }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M2.5 21.2h19' }],
+  ['path', 'p', { d: 'M8.5 4.5h6l-3 7z' }],
+  ['path', 'p', { d: 'M14.5 4.5h6l-3 7z' }],
+])
+
+/** The `mirror` icon, in the wellbeing category. */
+export const MirrorIcon = /* #__PURE__ */ createIcon('mirror', [
+  ['ellipse', 's', { cx: 12, cy: 12, rx: 6.8, ry: 9.2 }],
+  ['ellipse', 'pk', { strokeWidth: 2.6, cx: 12, cy: 12, rx: 6.8, ry: 9.2 }],
+  ['path', 'pk', { strokeWidth: 2.2, d: 'M9.4 11.2l3.2-3.4M10 15.4l5-5.2' }],
+])
+
+/** The `nail-clipper` icon, in the wellbeing category. */
+export const NailClipperIcon = /* #__PURE__ */ createIcon('nail-clipper', [
+  ['path', 's', { d: 'M3 15.5a2 2 0 0 1 2-2h13.5a2.5 2.5 0 0 1 0 5H5a2 2 0 0 1-2-2z' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M3.5 10.8 19 6.5' }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M14 9v4.5' }],
+  ['rect', 'p', { x: 2.5, y: 12.5, width: 4, height: 3, rx: 1 }],
+])
+
+/** The `necktie` icon, in the wellbeing category. */
+export const NecktieIcon = /* #__PURE__ */ createIcon('necktie', [
+  ['path', 's', { d: 'M10.6 7h2.8l2.4 10.5L12 21.5l-3.8-4z' }],
+  ['path', 'p', { d: 'M9.5 2.5h5l-1.1 3.5h-2.8z' }],
+])
+
+/** The `perfume` icon, in the wellbeing category. */
+export const PerfumeIcon = /* #__PURE__ */ createIcon('perfume', [
+  ['rect', 's', { x: 5, y: 10, width: 14, height: 11.5, rx: 3 }],
+  ['rect', 'p', { x: 10.2, y: 7, width: 3.6, height: 3 }],
+  ['rect', 'p', { x: 8.5, y: 2.5, width: 7, height: 3.5, rx: 1 }],
+  ['circle', 'p', { cx: 12, cy: 15.75, r: 2.2 }],
+])
+
+/** The `pillow` icon, in the wellbeing category. */
+export const PillowIcon = /* #__PURE__ */ createIcon('pillow', [
+  ['path', 's', { d: 'M3.8 6.2c2.6-1 5.2-1.5 8.2-1.5s5.6.5 8.2 1.5c.9 3.8.9 7.8 0 11.6-2.6 1-5.2 1.5-8.2 1.5s-5.6-.5-8.2-1.5c-.9-3.8-.9-7.8 0-11.6z' }],
+  ['path', 'pk', { strokeWidth: 2.2, d: 'M8.5 10.5c2.3.9 4.7.9 7 0' }],
+])
+
+/** The `pyjamas` icon, in the wellbeing category. */
+export const PyjamasIcon = /* #__PURE__ */ createIcon('pyjamas', [
+  ['path', 's', { d: 'M8.5 3.5 3 6.5l1.8 4.5 2.7-1.2V20a1.5 1.5 0 0 0 1.5 1.5h6a1.5 1.5 0 0 0 1.5-1.5V9.8l2.7 1.2L21 6.5l-5.5-3a3.5 3.5 0 0 1-7 0z' }],
+  ['path', 'p', { d: 'M13.2 10.4a3.4 3.4 0 1 0 2.4 5.8 3 3 0 0 1-2.4-5.8z' }],
+])
+
+/** The `razor` icon, in the wellbeing category. */
+export const RazorIcon = /* #__PURE__ */ createIcon('razor', [
+  ['rect', 's', { x: 4, y: 3, width: 16, height: 5.6, rx: 2 }],
+  ['rect', 'p', { x: 3, y: 5, width: 18, height: 2, rx: 1 }],
+  ['path', 'pk', { strokeWidth: 3, d: 'M12 10.5V21' }],
+])
+
+/** The `ring` icon, in the wellbeing category. */
+export const RingIcon = /* #__PURE__ */ createIcon('ring', [
+  ['circle', 'pk', { strokeWidth: 2.8, cx: 12, cy: 15, r: 6 }],
+  ['path', 'p', { d: 'M9 3h6l1.6 2.2L12 9.4 7.4 5.2z' }],
+])
+
+/** The `sauna` icon, in the wellbeing category. */
+export const SaunaIcon = /* #__PURE__ */ createIcon('sauna', [
+  ['rect', 's', { x: 3, y: 13.5, width: 18, height: 5, rx: 1.5 }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M5.5 18.5v3M18.5 18.5v3' }],
+  ['path', 'pk', { strokeWidth: 2.2, d: 'M7.5 10.5c-1.6-1.6 1.6-2.6 0-4.2s1.6-2.6 0-4M12 10.5c-1.6-1.6 1.6-2.6 0-4.2s1.6-2.6 0-4M16.5 10.5c-1.6-1.6 1.6-2.6 0-4.2s1.6-2.6 0-4' }],
+])
+
+/** The `scarf` icon, in the wellbeing category. */
+export const ScarfIcon = /* #__PURE__ */ createIcon('scarf', [
+  ['path', 's', { fillRule: 'evenodd', d: 'M4.5 7c0-2.5 3.4-4.5 7.5-4.5s7.5 2 7.5 4.5-3.4 4.5-7.5 4.5S4.5 9.5 4.5 7zM12 4.8c-2.2 0-4 .9-4 2s1.8 2 4 2 4-.9 4-2-1.8-2-4-2z' }],
+  ['path', 'p', { d: 'M8 10.5h4l-.5 10H7a.5.5 0 0 1-.5-.5z' }],
+  ['path', 'p', { d: 'M13.4 11.5h3.8l1.3 8.4a.5.5 0 0 1-.5.6h-4.1z' }],
+])
+
+/** The `shampoo` icon, in the wellbeing category. */
+export const ShampooIcon = /* #__PURE__ */ createIcon('shampoo', [
+  ['rect', 's', { x: 6, y: 10, width: 12, height: 11.5, rx: 2.5 }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M12 9.5V4h5' }],
+  ['rect', 'p', { x: 8.5, y: 13.5, width: 7, height: 4.5, rx: 1 }],
+])
+
+/** The `shoe` icon, in the wellbeing category. */
+export const ShoeIcon = /* #__PURE__ */ createIcon('shoe', [
+  ['path', 's', { d: 'M2.5 17V8.5a1 1 0 0 1 1-1H7c.5 2 2 3 4 3l8.5 3.4a3 3 0 0 1 2 2.8V17z' }],
+  ['rect', 'p', { x: 2.5, y: 17.5, width: 19, height: 3, rx: 1 }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M10.5 13.5l1.5-1.6M13.6 14.6l1.5-1.6' }],
+])
+
+/** The `shower` icon, in the wellbeing category. */
+export const ShowerIcon = /* #__PURE__ */ createIcon('shower', [
+  ['path', 's', { d: 'M10 12.5h9l2 8.5a.6.6 0 0 1-.6.7H8.6a.6.6 0 0 1-.6-.7z' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M4 21.5V6.5A3.5 3.5 0 0 1 7.5 3h3A3.5 3.5 0 0 1 14 6.5V7' }],
+  ['path', 'p', { d: 'M9 11.5a5.5 4.5 0 0 1 11 0z' }],
+  ['circle', 'p', { cx: 11.6, cy: 15.4, r: 1 }],
+  ['circle', 'p', { cx: 16.4, cy: 15.4, r: 1 }],
+  ['circle', 'p', { cx: 14, cy: 18.4, r: 1 }],
+])
+
+/** The `skirt` icon, in the wellbeing category. */
+export const SkirtIcon = /* #__PURE__ */ createIcon('skirt', [
+  ['path', 's', { d: 'M7.5 7h9l4 12.5a1 1 0 0 1-1 1.3h-15a1 1 0 0 1-1-1.3z' }],
+  ['rect', 'p', { x: 7, y: 3.5, width: 10, height: 3.2, rx: 1 }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M10 10.5l-1 6.5M14 10.5l1 6.5' }],
+])
+
+/** The `slipper` icon, in the wellbeing category. */
+export const SlipperIcon = /* #__PURE__ */ createIcon('slipper', [
+  ['path', 's', { d: 'M8 15.5c0-5 3.6-8.5 8-8.5 3.1 0 5.5 2.6 5.5 5.5v3z' }],
+  ['rect', 'p', { x: 2.5, y: 15.5, width: 19, height: 3.5, rx: 1.75 }],
+])
+
+/** The `soap` icon, in the wellbeing category. */
+export const SoapIcon = /* #__PURE__ */ createIcon('soap', [
+  ['rect', 's', { x: 2.5, y: 12, width: 19, height: 9, rx: 3 }],
+  ['circle', 'pk', { strokeWidth: 2, cx: 16.6, cy: 6, r: 2.6 }],
+  ['circle', 'p', { cx: 9.6, cy: 7.4, r: 1.8 }],
+])
+
+/** The `socks` icon, in the wellbeing category. */
+export const SocksIcon = /* #__PURE__ */ createIcon('socks', [
+  ['path', 's', { d: 'M7.5 5.5h7v6.5l4.8 4.8a3.3 3.3 0 0 1-4.7 4.7l-6.1-6.1a3.4 3.4 0 0 1-1-2.4z' }],
+  ['rect', 'p', { x: 7.5, y: 2.5, width: 7, height: 3, rx: 1 }],
+  ['path', 'p', { d: 'M19.3 16.8a3.3 3.3 0 0 1-4.7 4.7l-1.4-1.4 4.7-4.7z' }],
+])
+
+/** The `spa-stones` icon, in the wellbeing category. */
+export const SpaStonesIcon = /* #__PURE__ */ createIcon('spa-stones', [
+  ['ellipse', 's', { cx: 12, cy: 18, rx: 9, ry: 3.2 }],
+  ['ellipse', 'p', { cx: 12, cy: 12.3, rx: 6.4, ry: 2.4 }],
+  ['ellipse', 'p', { cx: 12, cy: 6.3, rx: 4, ry: 2.2 }],
+])
+
+/** The `spoon` icon, in the wellbeing category. */
+export const SpoonIcon = /* #__PURE__ */ createIcon('spoon', [
+  ['path', 'p', { transform: 'rotate(-45 12 12)', d: 'M12 0.5c2.6 0 4.4 2.5 4.4 5.3 0 2.8-1.8 5-4.4 5.3-2.6-0.3-4.4-2.5-4.4-5.3S9.4 0.5 12 0.5z' }],
+  ['path', 'p', { transform: 'rotate(-45 12 12)', d: 'M11.2 10.6h1.6l.9 10a1.7 1.7 0 0 1-3.4 0z' }],
+])
+
+/** The `spoon-check` icon, in the wellbeing category. */
+export const SpoonCheckIcon = /* #__PURE__ */ createIcon('spoon-check', [
+  ['path', 'p', { transform: 'rotate(-45 12 12)', d: 'M12 2.6c2.3 0 3.9 2.3 3.9 4.8 0 2.5-1.6 4.5-3.9 4.8-2.3-0.3-3.9-2.3-3.9-4.8S9.7 2.6 12 2.6z' }],
+  ['path', 'p', { transform: 'rotate(-45 12 12)', d: 'M11.3 12h1.4l.8 8.2a1.5 1.5 0 0 1-3 0z' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M14.8 6.4l2 2 3.6-3.8' }],
+])
+
+/** The `spoon-minus` icon, in the wellbeing category. */
+export const SpoonMinusIcon = /* #__PURE__ */ createIcon('spoon-minus', [
+  ['path', 'p', { transform: 'rotate(-45 12 12)', d: 'M12 2.6c2.3 0 3.9 2.3 3.9 4.8 0 2.5-1.6 4.5-3.9 4.8-2.3-0.3-3.9-2.3-3.9-4.8S9.7 2.6 12 2.6z' }],
+  ['path', 'p', { transform: 'rotate(-45 12 12)', d: 'M11.3 12h1.4l.8 8.2a1.5 1.5 0 0 1-3 0z' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M15.2 6.2h5.6' }],
+])
+
+/** The `spoon-plus` icon, in the wellbeing category. */
+export const SpoonPlusIcon = /* #__PURE__ */ createIcon('spoon-plus', [
+  ['path', 'p', { transform: 'rotate(-45 12 12)', d: 'M12 2.6c2.3 0 3.9 2.3 3.9 4.8 0 2.5-1.6 4.5-3.9 4.8-2.3-0.3-3.9-2.3-3.9-4.8S9.7 2.6 12 2.6z' }],
+  ['path', 'p', { transform: 'rotate(-45 12 12)', d: 'M11.3 12h1.4l.8 8.2a1.5 1.5 0 0 1-3 0z' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M18 3.4v5.6M15.2 6.2h5.6' }],
+])
+
+/** The `spoon-x` icon, in the wellbeing category. */
+export const SpoonXIcon = /* #__PURE__ */ createIcon('spoon-x', [
+  ['path', 'p', { transform: 'rotate(-45 12 12)', d: 'M12 2.6c2.3 0 3.9 2.3 3.9 4.8 0 2.5-1.6 4.5-3.9 4.8-2.3-0.3-3.9-2.3-3.9-4.8S9.7 2.6 12 2.6z' }],
+  ['path', 'p', { transform: 'rotate(-45 12 12)', d: 'M11.3 12h1.4l.8 8.2a1.5 1.5 0 0 1-3 0z' }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M15.8 4l4.4 4.4M20.2 4l-4.4 4.4' }],
+])
+
+/** The `spoons` icon, in the wellbeing category. */
+export const SpoonsIcon = /* #__PURE__ */ createIcon('spoons', [
+  ['path', 's', { d: 'M8 2.5c2.1 0 3.5 2.1 3.5 4.4 0 2.3-1.5 4.1-3.5 4.4-2-0.3-3.5-2.1-3.5-4.4S5.9 2.5 8 2.5z' }],
+  ['path', 's', { d: 'M7.4 11h1.2l.8 7.6a1.4 1.4 0 0 1-2.8 0z' }],
+  ['path', 'p', { d: 'M16 3.5c2.1 0 3.5 2.1 3.5 4.4 0 2.3-1.5 4.1-3.5 4.4-2-0.3-3.5-2.1-3.5-4.4S13.9 3.5 16 3.5z' }],
+  ['path', 'p', { d: 'M15.4 12h1.2l.8 7.6a1.4 1.4 0 0 1-2.8 0z' }],
+])
+
+/** The `stress-ball` icon, in the wellbeing category. */
+export const StressBallIcon = /* #__PURE__ */ createIcon('stress-ball', [
+  ['path', 's', { d: 'M12 7.4c2-1.2 4-1.6 6-1 2.4.8 3.5 3 3.5 5.6s-1.1 4.8-3.5 5.6c-2 .6-4 .2-6-1-2 1.2-4 1.6-6 1-2.4-.8-3.5-3-3.5-5.6S3.6 7.2 6 6.4c2-.6 4-.2 6 1z' }],
+  ['path', 'p', { d: 'M8.5 2.5h7L12 5.6z' }],
+  ['path', 'p', { d: 'M8.5 21.5h7L12 18.4z' }],
+])
+
+/** The `sunglasses` icon, in the wellbeing category. */
+export const SunglassesIcon = /* #__PURE__ */ createIcon('sunglasses', [
+  ['path', 'p', { d: 'M2.5 9h8v3.5A3.5 3.5 0 0 1 7 16H6a3.5 3.5 0 0 1-3.5-3.5z' }],
+  ['path', 'p', { d: 'M13.5 9h8v3.5a3.5 3.5 0 0 1-3.5 3.5h-1a3.5 3.5 0 0 1-3.5-3.5z' }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M2.5 8.5h19' }],
+])
+
+/** The `sunscreen` icon, in the wellbeing category. */
+export const SunscreenIcon = /* #__PURE__ */ createIcon('sunscreen', [
+  ['rect', 's', { x: 3, y: 9, width: 10, height: 12.5, rx: 2.5 }],
+  ['rect', 'p', { x: 5.5, y: 4.5, width: 5, height: 3.5, rx: 1 }],
+  ['rect', 'p', { x: 5.5, y: 13, width: 5, height: 4, rx: 1 }],
+  ['circle', 'p', { cx: 16.8, cy: 7.2, r: 1.8 }],
+  ['path', 'pk', { strokeWidth: 2, d: 'M16.8 3v0M16.8 11.4v0M12.6 7.2h0M21 7.2h0M13.8 4.2h0M19.8 4.2h0M13.8 10.2h0M19.8 10.2h0' }],
+])
+
+/** The `swimsuit` icon, in the wellbeing category. */
+export const SwimsuitIcon = /* #__PURE__ */ createIcon('swimsuit', [
+  ['path', 's', { d: 'M7.5 7.5c1.5 1.4 3 2 4.5 2s3-.6 4.5-2c0 2.2-.7 3.6-1.5 4.8.4 2.4 1.8 4.4 3.5 6.2L15.5 21.5c-1.4-1-2.2-2-3.5-2s-2.1 1-3.5 2L6 18.5c1.7-1.8 3.1-3.8 3.5-6.2-.8-1.2-1.5-2.6-1.5-4.8z' }],
+  ['path', 'pk', { strokeWidth: 2.2, d: 'M8.6 8.4 12 3l3.4 5.4' }],
+])
+
+/** The `therapy-couch` icon, in the wellbeing category. */
+export const TherapyCouchIcon = /* #__PURE__ */ createIcon('therapy-couch', [
+  ['rect', 's', { x: 3, y: 13, width: 18, height: 5, rx: 1.5 }],
+  ['path', 'p', { d: 'M3 13V8.5a3 3 0 0 1 6 0V13z' }],
+  ['path', 'pk', { strokeWidth: 2.4, d: 'M5 18v3M19 18v3' }],
+])
+
+/** The `toilet` icon, in the wellbeing category. */
+export const ToiletIcon = /* #__PURE__ */ createIcon('toilet', [
+  ['rect', 's', { x: 4, y: 2.5, width: 6.5, height: 8, rx: 1.5 }],
+  ['path', 's', { d: 'M5 12.5h14c0 3.6-2.4 6-5.5 6.6l.8 2.4H7.6l.7-3C6.2 17.4 5 15.2 5 12.5z' }],
+  ['rect', 'p', { x: 6, y: 4.5, width: 2.5, height: 2, rx: 1 }],
+  ['path', 'pk', { strokeWidth: 2.6, d: 'M3.5 12h17' }],
+])
+
+/** The `toilet-paper` icon, in the wellbeing category. */
+export const ToiletPaperIcon = /* #__PURE__ */ createIcon('toilet-paper', [
+  ['path', 's', { d: 'M8 3h11a1 1 0 0 1 1 1v16.5a1 1 0 0 1-1 1h-6.5V14H8z' }],
+  ['path', 'p', { fillRule: 'evenodd', d: 'M8 3a5.5 5.5 0 1 1 0 11A5.5 5.5 0 0 1 8 3zm0 3.8a1.7 1.7 0 1 0 0 3.4 1.7 1.7 0 0 0 0-3.4z' }],
+])
+
+/** The `toothbrush` icon, in the wellbeing category. */
+export const ToothbrushIcon = /* #__PURE__ */ createIcon('toothbrush', [
+  ['rect', 's', { transform: 'rotate(-30 12 12)', x: 2.5, y: 14, width: 19, height: 4, rx: 2 }],
+  ['rect', 'p', { transform: 'rotate(-30 12 12)', x: 13.2, y: 8, width: 8, height: 4.6, rx: 1 }],
+])
+
+/** The `toothpaste` icon, in the wellbeing category. */
+export const ToothpasteIcon = /* #__PURE__ */ createIcon('toothpaste', [
+  ['path', 's', { d: 'M5 5h14l-2.6 12.2a1.5 1.5 0 0 1-1.5 1.3H9.1a1.5 1.5 0 0 1-1.5-1.3z' }],
+  ['rect', 'p', { x: 4, y: 2.5, width: 16, height: 3, rx: 1.2 }],
+  ['rect', 'p', { x: 9.5, y: 17.5, width: 5, height: 4, rx: 1 }],
+])
+
+/** The `towel` icon, in the wellbeing category. */
+export const TowelIcon = /* #__PURE__ */ createIcon('towel', [
+  ['path', 's', { d: 'M6 4.5h12v14.5a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2z' }],
+  ['rect', 'p', { x: 6, y: 14, width: 12, height: 2.8 }],
+  ['path', 'pk', { strokeWidth: 2.8, d: 'M3 4.5h18' }],
+])
+
+/** The `trousers` icon, in the wellbeing category. */
+export const TrousersIcon = /* #__PURE__ */ createIcon('trousers', [
+  ['path', 's', { d: 'M5.5 5.5h13L20 21a.5.5 0 0 1-.5.5H15L12 10.5 9 21.5H4.5A.5.5 0 0 1 4 21z' }],
+  ['rect', 'p', { x: 5.5, y: 2.5, width: 13, height: 3, rx: 1 }],
+])
+
+/** The `yoga-mat` icon, in the wellbeing category. */
+export const YogaMatIcon = /* #__PURE__ */ createIcon('yoga-mat', [
+  ['rect', 's', { x: 8, y: 15.5, width: 13.5, height: 3, rx: 1 }],
+  ['path', 'p', { fillRule: 'evenodd', d: 'M8 7.5a5.5 5.5 0 1 1 0 11 5.5 5.5 0 0 1 0-11zm0 3.3a2.2 2.2 0 1 0 0 4.4 2.2 2.2 0 0 0 0-4.4z' }],
 ])
