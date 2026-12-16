@@ -30,7 +30,8 @@ export interface BannerProps extends ComponentProps<'div'> {
  * expired plan. Put it above the page header. Danger and warning banners are announced at once (`role="alert"`);
  * the other tones are polite (`role="status"`). For a message inside the content, use an `Alert`. To animate a
  * dismissed banner, wrap it in `<Presence present={shown} animation='expand'>`: it collapses out like the other
- * verogic rows.
+ * verogic rows. When the text has less than 12rem beside the action (a narrow screen, a large text size), the action
+ * moves under the text, at the end.
  *
  * @param props - `tone`, `icon`, the text as children, `action`, `onDismiss`, `dismissLabel` and any `div` props.
  * @returns The banner.
@@ -42,12 +43,12 @@ export function Banner ({ tone = 'info', icon, action, onDismiss, dismissLabel =
     <div
       data-slot='banner'
       role={tone === 'danger' || tone === 'warning' ? 'alert' : 'status'}
-      className={cn('flex w-full items-center gap-3 border-b px-4 py-2 text-sm text-foreground', box, className)}
+      className={cn('flex w-full flex-wrap items-center gap-x-3 gap-y-2 border-b px-4 py-2 text-sm text-foreground', box, className)}
       {...props}
     >
       <span aria-hidden='true' className={cn('flex shrink-0 [&_svg]:size-4', iconClass)}>{icon ?? <Icon />}</span>
-      <div className='min-w-0 flex-1'>{children}</div>
-      {action && <div className='shrink-0'>{action}</div>}
+      <div className='min-w-0 flex-[1_1_12rem]'>{children}</div>
+      {action && <div className='ms-auto max-w-full shrink-0'>{action}</div>}
       {onDismiss && (
         <Button variant='ghost' size='icon-sm' aria-label={dismissLabel} className='-me-2 shrink-0' onClick={onDismiss}>
           <X aria-hidden='true' />
