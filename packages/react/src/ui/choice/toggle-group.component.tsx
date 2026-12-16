@@ -39,7 +39,7 @@ export function ToggleGroupItem ({ className, ...props }: ComponentProps<typeof 
     <ToggleGroupPrimitive.Item
       data-slot='toggle-group-item'
       className={cn(
-        'inline-flex h-[calc(var(--control-h)-6px)] cursor-pointer items-center justify-center gap-1.5 whitespace-nowrap rounded-sm px-3 text-[13px] font-medium text-muted-foreground outline-none',
+        'inline-flex h-[calc(var(--control-h)-6px)] cursor-pointer items-center justify-center gap-1.5 whitespace-nowrap rounded-sm px-3 text-[0.8125rem] font-medium text-muted-foreground outline-none',
         'hover:text-foreground focus-visible:ring-2 focus-visible:ring-ring disabled:opacity-50 [&_svg]:size-4',
         'relative transition-colors duration-150 data-[state=on]:text-foreground motion-reduce:transition-none',
         'in-data-[mode=multiple]:data-[state=on]:bg-background in-data-[mode=multiple]:data-[state=on]:shadow-xs',

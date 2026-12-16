@@ -149,7 +149,7 @@ export function RecordsTable<Row> ({ rows, columns, getRowId, selected, onSelect
       className={cn('relative w-full overflow-x-auto', maxHeight !== undefined && 'overflow-y-auto')}
       style={maxHeight === undefined ? undefined : { maxHeight }}
     >
-      <table data-slot='records-table' aria-label={label} aria-rowcount={isVirtual ? rows.length + 1 : undefined} className={cn('w-full min-w-[760px] caption-bottom border-collapse text-[13px]', className)}>
+      <table data-slot='records-table' aria-label={label} aria-rowcount={isVirtual ? rows.length + 1 : undefined} className={cn('w-full min-w-[760px] caption-bottom border-collapse text-[0.8125rem]', className)}>
         <TableHeader className={cn(maxHeight !== undefined && 'sticky top-0 z-10 bg-background shadow-[inset_0_-1px_0_var(--border)]')}>
           <TableRow className='hover:bg-transparent'>
             {selectable && <TableHead className='w-9'><Checkbox aria-label='Select all rows' checked={allState} onCheckedChange={(state) => toggleAll(state === true)} /></TableHead>}

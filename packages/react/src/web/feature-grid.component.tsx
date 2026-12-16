@@ -38,7 +38,7 @@ export function FeatureGrid ({ title, lead, features, className }: FeatureGridPr
             <li key={feature.title} className='flex flex-col gap-3 rounded-2xl border bg-card p-6 shadow-xs'>
               <span aria-hidden='true' className='grid size-11 place-items-center rounded-xl bg-brand-soft text-brand-text [&_svg]:size-6'>{feature.icon}</span>
               <h3 className='m-0 type-h3'>{feature.title}</h3>
-              <p className='m-0 text-[15px] text-muted-foreground'>{feature.body}</p>
+              <p className='m-0 text-[0.9375rem] text-muted-foreground'>{feature.body}</p>
             </li>
           ))}
         </ul>

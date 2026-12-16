@@ -26,7 +26,7 @@ export function FormSection ({ title, description, children, actions, className 
     <section data-slot='form-section' className={cn('grid gap-6 md:grid-cols-[minmax(0,1fr)_minmax(0,2fr)]', className)}>
       <div className='flex flex-col gap-1'>
         <h2 className='m-0 type-h4'>{title}</h2>
-        {description && <p className='m-0 text-[13px] text-muted-foreground'>{description}</p>}
+        {description && <p className='m-0 text-[0.8125rem] text-muted-foreground'>{description}</p>}
       </div>
       <div className='flex flex-col overflow-hidden rounded-xl border bg-card shadow-xs'>
         <div className='flex flex-col gap-4 p-5'>{children}</div>

@@ -12,6 +12,7 @@
  *   data-product="pargic"         the product's accent (verogic, pargic, daygic, ingic, loregic, loomgic, ennegic, heagic, voigic)
  *   data-hue="pink"               any family hue; wins over data-product on the same element
  *   .d-web .d-app .d-desk .d-mob  control density for the surface
+ *   --text-scale: 1.2             scales all text and control sizes (rem); followDynamicType() sets it from iOS Text Size
  */
 
 @custom-variant dark (&:where(.dark, .dark *));
@@ -655,9 +656,9 @@
   --elevation-md: 0 2px 4px rgb(20 18 26 / 0.05), 0 8px 20px rgb(20 18 26 / 0.08);
   --elevation-lg: 0 4px 8px rgb(20 18 26 / 0.06), 0 20px 44px rgb(20 18 26 / 0.14);
 
-  --control-h: 36px;
-  --control-px: 14px;
-  --control-fs: 14px;
+  --control-h: 2.25rem;
+  --control-px: 0.875rem;
+  --control-fs: 0.875rem;
 
   /* The accent hue: verogic violet unless data-product or data-hue says otherwise. */
   --hue-100: var(--color-violet-100);
@@ -965,27 +966,27 @@
 
 /* Density per surface: one recipe per component, sized by the surface. */
 .d-web {
-  --control-h: 44px;
-  --control-px: 20px;
-  --control-fs: 15px;
+  --control-h: 2.75rem;
+  --control-px: 1.25rem;
+  --control-fs: 0.9375rem;
 }
 
 .d-app {
-  --control-h: 36px;
-  --control-px: 14px;
-  --control-fs: 14px;
+  --control-h: 2.25rem;
+  --control-px: 0.875rem;
+  --control-fs: 0.875rem;
 }
 
 .d-desk {
-  --control-h: 28px;
-  --control-px: 10px;
-  --control-fs: 13px;
+  --control-h: 1.75rem;
+  --control-px: 0.625rem;
+  --control-fs: 0.8125rem;
 }
 
 .d-mob {
-  --control-h: 48px;
-  --control-px: 18px;
-  --control-fs: 16px;
+  --control-h: 3rem;
+  --control-px: 1.125rem;
+  --control-fs: 1rem;
 }
 
 /* Type scale. Headlines use DM Sans, content uses Inter, code uses Fira Code. */
@@ -999,7 +1000,7 @@
 @utility type-h1 {
   font-family: var(--font-display);
   font-weight: 700;
-  font-size: 40px;
+  font-size: 2.5rem;
   letter-spacing: -0.02em;
   line-height: 1.1;
 }
@@ -1007,25 +1008,25 @@
 @utility type-h2 {
   font-family: var(--font-display);
   font-weight: 700;
-  font-size: 28px;
+  font-size: 1.75rem;
   letter-spacing: -0.015em;
   line-height: 1.15;
 }
 
 @utility type-h3 {
   font-weight: 600;
-  font-size: 18px;
+  font-size: 1.125rem;
   line-height: 1.3;
 }
 
 @utility type-h4 {
   font-weight: 600;
-  font-size: 15px;
+  font-size: 0.9375rem;
   line-height: 1.35;
 }
 
 @utility type-lead {
-  font-size: 18px;
+  font-size: 1.125rem;
   line-height: 1.55;
   color: var(--muted-foreground);
 }
@@ -1047,6 +1048,11 @@
 }
 
 @layer base {
+  /* Text and control sizes are in rem, so this one root size scales them all (see followDynamicType). */
+  html {
+    font-size: calc(100% * var(--text-scale, 1));
+  }
+
   *,
   ::before,
   ::after {
@@ -1057,7 +1063,7 @@
     background-color: var(--background);
     color: var(--foreground);
     font-family: var(--font-sans);
-    font-size: 14px;
+    font-size: 0.875rem;
     line-height: 1.5;
     -webkit-font-smoothing: antialiased;
   }

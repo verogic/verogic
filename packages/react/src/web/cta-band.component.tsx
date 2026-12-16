@@ -36,7 +36,7 @@ export function CtaBand ({ title, body, onSubmit, inputLabel = 'Work email', sub
         <div className='grid grid-cols-[repeat(auto-fit,minmax(320px,1fr))] items-center gap-8 rounded-[28px] bg-primary p-[clamp(28px,5vw,56px)] text-primary-foreground'>
           <div className='flex flex-col gap-2.5'>
             <h2 className='m-0 type-h2 text-4xl text-inherit'>{title}</h2>
-            {body && <p className='m-0 text-[17px] opacity-90'>{body}</p>}
+            {body && <p className='m-0 text-[1.0625rem] opacity-90'>{body}</p>}
           </div>
           <form onSubmit={submit} className='flex flex-wrap gap-2.5'>
             <label htmlFor={id} className='sr-only'>{inputLabel}</label>

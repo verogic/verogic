@@ -207,7 +207,7 @@ export function AppShell ({ product, brand = 'switcher', workspace, onProductCha
           <div className='flex items-center gap-2.5 px-1'>
             <Avatar><AvatarFallback>{user.initials}</AvatarFallback></Avatar>
             <span className={cn('flex flex-col leading-tight', fadingLabelClassName)}>
-              <span className='text-[13px] font-semibold'>{user.name}</span>
+              <span className='text-[0.8125rem] font-semibold'>{user.name}</span>
               {user.role && <span className='text-xs text-muted-foreground'>{user.role}</span>}
             </span>
           </div>

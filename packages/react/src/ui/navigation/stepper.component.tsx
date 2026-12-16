@@ -62,7 +62,7 @@ export function Stepper ({ steps, current, orientation = 'horizontal', onStepSel
         )
         const text = (
           <span className='flex min-w-0 flex-col'>
-            <span className={cn('text-[13px] font-medium', state === 'upcoming' && 'text-muted-foreground')}>
+            <span className={cn('text-[0.8125rem] font-medium', state === 'upcoming' && 'text-muted-foreground')}>
               {step.title}
               {state === 'done' && <span className='sr-only'>, done</span>}
             </span>

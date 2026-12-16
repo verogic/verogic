@@ -31,9 +31,9 @@ export function StatCard ({ label, value, delta, tone = 'neutral', series, class
 
   return (
     <Card data-slot='stat-card' className={cn('gap-1.5 p-4', className)}>
-      <span className='text-[13px] text-muted-foreground'>{label}</span>
+      <span className='text-[0.8125rem] text-muted-foreground'>{label}</span>
       <div className='flex items-end justify-between gap-2'>
-        <span className='text-[26px] font-semibold tracking-tight tabular-nums'>{value}</span>
+        <span className='text-[1.625rem] font-semibold tracking-tight tabular-nums'>{value}</span>
         {path && (
           <svg viewBox='0 0 100 32' width='100' height='32' preserveAspectRatio='none' aria-hidden='true' className='overflow-visible'>
             <path d={path} fill='none' stroke='var(--brand)' strokeWidth='2' strokeLinejoin='round' vectorEffect='non-scaling-stroke' />

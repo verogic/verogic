@@ -53,12 +53,19 @@ Every switch is an attribute or a class, on `<html>` for a whole app or on any e
 | `data-hue` | the 12 family hues | An accent for a product with no name yet. It wins over `data-product` on the same element |
 | `.dark` | present or not | The dark theme |
 | `.d-web`, `.d-app`, `.d-desk`, `.d-mob` | one per surface | Control height 44, 36, 28 or 48 px, read by every component recipe |
+| `--text-scale` | a number, default `1` | Scales every text and control size: they are in rem, and `<html>` has `font-size: calc(100% * var(--text-scale, 1))` |
 
 ```tsx
 <ThemeRoot product='daygic' density='mob' scheme='dark'>…</ThemeRoot>
 ```
 
 Menus, dialogs and toasts render in a portal under `<body>`, so they follow the switches on `<html>`.
+
+To follow the iOS Text Size (Dynamic Type), call `followDynamicType()` once at start. It reads the size of
+`font: -apple-system-body`, turns it into a scale with `textScaleOf` (1 at the default size, kept from 0.85 to 1.5,
+`TEXT_SCALE_RANGE`), sets `--text-scale` on `<html>`, and reads it again each time the page comes back to the front.
+Other browsers keep scale 1. Sizes in px that an app sets itself, such as `[--control-h:20px]`, do not scale:
+write them in rem.
 
 Tokens use the shadcn/ui variable names (`--background`, `--primary`, `--muted-foreground`, `--sidebar-*`,
 `--chart-1` to `--chart-5`) plus verogic roles (`--brand`, `--brand-text`, `--brand-soft`, `--canvas`, the status

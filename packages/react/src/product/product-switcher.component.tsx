@@ -32,7 +32,7 @@ export function ProductSwitcher ({ product, workspace, products = PRODUCTS, onPr
         <Button variant='ghost' className={cn('h-12 w-full justify-start gap-2.5 px-2', className)} aria-label={`${PRODUCT_CATALOGUE[product].name}, switch product`}>
           <ProductLogo product={product} alt='' className='size-7' />
           <span className='flex min-w-0 flex-col items-start leading-tight'>
-            <span className='font-display text-[17px] font-extrabold italic text-brand-text'>{PRODUCT_CATALOGUE[product].name}</span>
+            <span className='font-display text-[1.0625rem] font-extrabold italic text-brand-text'>{PRODUCT_CATALOGUE[product].name}</span>
             {workspace && <span className='truncate text-xs font-normal text-muted-foreground'>{workspace}</span>}
           </span>
           <ChevronsUpDown className='ms-auto text-muted-foreground' aria-hidden='true' />

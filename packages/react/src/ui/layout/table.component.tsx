@@ -10,7 +10,7 @@ import { cn } from '../../class-names'
 export function Table ({ className, ...props }: ComponentProps<'table'>) {
   return (
     <div data-slot='table-container' className='relative w-full overflow-x-auto'>
-      <table data-slot='table' className={cn('w-full caption-bottom border-collapse text-[13px]', className)} {...props} />
+      <table data-slot='table' className={cn('w-full caption-bottom border-collapse text-[0.8125rem]', className)} {...props} />
     </div>
   )
 }

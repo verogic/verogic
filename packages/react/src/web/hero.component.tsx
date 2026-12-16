@@ -25,9 +25,9 @@ export function Hero ({ eyebrow, title, lead, actions, className }: HeroProps) {
   return (
     <section data-slot='hero' className={cn('pt-22 pb-14', className)}>
       <div className='mx-auto flex max-w-[1200px] flex-col items-start gap-5.5 px-6'>
-        {eyebrow && <Badge variant='brand' className='h-7 px-3 text-[13px]'>{eyebrow}</Badge>}
+        {eyebrow && <Badge variant='brand' className='h-7 px-3 text-[0.8125rem]'>{eyebrow}</Badge>}
         <h1 className='m-0 max-w-[980px] type-display text-[clamp(40px,6vw,72px)]'>{title}</h1>
-        {lead && <p className='m-0 max-w-[680px] type-lead text-[19px]'>{lead}</p>}
+        {lead && <p className='m-0 max-w-[680px] type-lead text-[1.1875rem]'>{lead}</p>}
         {actions && <div className='flex flex-wrap gap-3'>{actions}</div>}
       </div>
     </section>

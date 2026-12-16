@@ -1,5 +1,6 @@
 export { apcaContrast, LABEL_COLORS, readableLabel } from './apca-contrast.algorithm'
 export type { LabelColor } from './apca-contrast.algorithm'
+export { followDynamicType } from './dynamic-type.use-case'
 export { HUE_FILL } from './hue-fill.style'
 export { LOGO_RULE, logoColorForHue } from './logo-color.algorithm'
 export { FAMILY_PALETTE } from './palette.style'
@@ -8,5 +9,6 @@ export { COLOUR_SCHEMES, DENSITIES, HUES, PALETTE_STEPS, PRODUCTS } from './them
 export type { ColourScheme, Density, Hue, PaletteStep, Product, ThemeSettings } from './theme.contract'
 export { themeAttributes } from './theme-attributes.mapper'
 export type { ThemeAttributes } from './theme-attributes.mapper'
+export { TEXT_SCALE_RANGE, textScaleOf } from './text-scale.algorithm'
 export { ThemeRoot } from './theme-root.component'
 export type { ThemeRootProps } from './theme-root.component'

@@ -38,7 +38,7 @@ export function ProductCard ({ product, href, description, stage, className }: P
         <ProductLogo product={product} alt='' className='size-11' />
         <span className='flex flex-col gap-1'>
           <span className='font-display text-2xl font-extrabold italic text-brand-text'>{entry.name}</span>
-          <span className='text-[13px] leading-normal text-muted-foreground'>{description ?? entry.tagline}</span>
+          <span className='text-[0.8125rem] leading-normal text-muted-foreground'>{description ?? entry.tagline}</span>
         </span>
         {stage !== false && <Badge variant='outline' className='self-start'>{stage ?? entry.stage}</Badge>}
       </span>

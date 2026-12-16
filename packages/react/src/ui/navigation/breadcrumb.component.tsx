@@ -19,7 +19,7 @@ export function Breadcrumb ({ 'aria-label': label = 'Breadcrumb', ...props }: Co
  * @returns The list.
  */
 export function BreadcrumbList ({ className, ...props }: ComponentProps<'ol'>) {
-  return <ol data-slot='breadcrumb-list' className={cn('m-0 flex list-none flex-wrap items-center gap-2 p-0 text-[13px] text-muted-foreground', className)} {...props} />
+  return <ol data-slot='breadcrumb-list' className={cn('m-0 flex list-none flex-wrap items-center gap-2 p-0 text-[0.8125rem] text-muted-foreground', className)} {...props} />
 }
 
 /**

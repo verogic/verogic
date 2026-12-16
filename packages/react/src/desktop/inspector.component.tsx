@@ -33,7 +33,7 @@ export interface InspectorProps {
  */
 export function Inspector ({ title, subtitle, hue, tabs, footer, className }: InspectorProps) {
   return (
-    <aside data-slot='inspector' aria-label='Inspector' className={cn('flex h-full flex-col text-[13px]', className)}>
+    <aside data-slot='inspector' aria-label='Inspector' className={cn('flex h-full flex-col text-[0.8125rem]', className)}>
       <div className='flex items-center gap-2 border-b p-3'>
         {hue && <span aria-hidden='true' className={cn('size-2.5 shrink-0 rounded-[3px]', HUE_FILL[hue])} />}
         <h2 className='m-0 type-h4'>{title}</h2>
@@ -41,7 +41,7 @@ export function Inspector ({ title, subtitle, hue, tabs, footer, className }: In
       </div>
       <Tabs defaultValue={tabs[0]?.value} className='min-h-0 flex-1 gap-0'>
         <TabsList variant='underline' className='gap-4 px-3'>
-          {tabs.map((tab) => <TabsTrigger key={tab.value} value={tab.value} className='text-[13px] group-data-[variant=underline]/tabs-list:py-2'>{tab.label}</TabsTrigger>)}
+          {tabs.map((tab) => <TabsTrigger key={tab.value} value={tab.value} className='text-[0.8125rem] group-data-[variant=underline]/tabs-list:py-2'>{tab.label}</TabsTrigger>)}
         </TabsList>
         {tabs.map((tab) => <TabsContent key={tab.value} value={tab.value} className='flex flex-col gap-3 overflow-y-auto p-3'>{tab.content}</TabsContent>)}
       </Tabs>

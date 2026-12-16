@@ -47,7 +47,7 @@ export const NavigationMenuItem = NavigationMenuPrimitive.Item
 
 const triggerClassName = [
   // Layout and type.
-  'inline-flex h-[calc(var(--control-h)-6px)] cursor-pointer items-center gap-1 rounded-md px-3 text-[15px] font-medium no-underline',
+  'inline-flex h-[calc(var(--control-h)-6px)] cursor-pointer items-center gap-1 rounded-md px-3 text-[0.9375rem] font-medium no-underline',
   // Colour and states.
   'bg-transparent text-foreground outline-none hover:bg-accent focus-visible:ring-2 focus-visible:ring-ring data-[state=open]:bg-accent',
   // Motion.

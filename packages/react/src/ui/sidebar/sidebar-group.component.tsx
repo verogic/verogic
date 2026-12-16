@@ -57,7 +57,7 @@ export function SidebarGroup ({ title, count, forceOpen = false, defaultOpen = t
       >
         <ChevronRight aria-hidden='true' className='size-3.5 shrink-0 text-muted-foreground transition-transform duration-150 group-data-[state=open]/trigger:rotate-90 motion-reduce:transition-none' />
         <span className={titleClassName}>{title}</span>
-        {count !== undefined && <span className='ms-auto text-[11px] text-muted-foreground tabular-nums'>{count}</span>}
+        {count !== undefined && <span className='ms-auto text-[0.6875rem] text-muted-foreground tabular-nums'>{count}</span>}
       </Collapsible.Trigger>
       <Collapsible.Content className='flex flex-col gap-1' role='group' aria-label={title}>
         {children}

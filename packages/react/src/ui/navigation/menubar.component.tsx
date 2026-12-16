@@ -26,7 +26,7 @@ export function MenubarTrigger ({ className, ...props }: ComponentProps<typeof M
   return (
     <MenubarPrimitive.Trigger
       data-slot='menubar-trigger'
-      className={cn('flex h-[26px] cursor-default select-none items-center rounded-sm px-2 text-[13px] outline-none hover:bg-accent focus:bg-accent data-[state=open]:bg-accent', className)}
+      className={cn('flex h-[26px] cursor-default select-none items-center rounded-sm px-2 text-[0.8125rem] outline-none hover:bg-accent focus:bg-accent data-[state=open]:bg-accent', className)}
       {...props}
     />
   )
@@ -62,7 +62,7 @@ export function MenubarItem ({ className, ...props }: ComponentProps<typeof Menu
   return (
     <MenubarPrimitive.Item
       data-slot='menubar-item'
-      className={cn('relative flex cursor-default select-none items-center gap-2.5 rounded-sm px-2.5 py-1.5 text-[13px] outline-none focus:bg-accent data-disabled:pointer-events-none data-disabled:opacity-50', className)}
+      className={cn('relative flex cursor-default select-none items-center gap-2.5 rounded-sm px-2.5 py-1.5 text-[0.8125rem] outline-none focus:bg-accent data-disabled:pointer-events-none data-disabled:opacity-50', className)}
       {...props}
     />
   )

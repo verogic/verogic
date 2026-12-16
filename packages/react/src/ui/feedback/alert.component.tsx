@@ -34,7 +34,7 @@ export function Alert ({ tone = 'info', title, icon, children, className, ...pro
       <span aria-hidden='true' className={cn('mt-px flex shrink-0 [&_svg]:size-[18px]', iconClass)}>{icon ?? <Icon />}</span>
       <div className='flex flex-col gap-0.5'>
         <p className='m-0 type-h4'>{title}</p>
-        {children && <div className='text-[13px] text-muted-foreground'>{children}</div>}
+        {children && <div className='text-[0.8125rem] text-muted-foreground'>{children}</div>}
       </div>
     </div>
   )

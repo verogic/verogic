@@ -25,7 +25,7 @@ export function EmptyState ({ title, description, icon, action, className, ...pr
     <div data-slot='empty-state' className={cn('flex flex-col items-center gap-2 rounded-xl border-[1.5px] border-dashed border-input p-6 text-center', className)} {...props}>
       <span aria-hidden='true' className='grid size-10 place-items-center rounded-[10px] bg-brand-soft text-brand-text [&_svg]:size-5'>{icon ?? <Plus />}</span>
       <p className='m-0 type-h4'>{title}</p>
-      {description && <p className='m-0 max-w-sm text-[13px] text-muted-foreground'>{description}</p>}
+      {description && <p className='m-0 max-w-sm text-[0.8125rem] text-muted-foreground'>{description}</p>}
       {action && <div className='mt-1'>{action}</div>}
     </div>
   )

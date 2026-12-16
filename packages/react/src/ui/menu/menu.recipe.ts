@@ -9,7 +9,7 @@ export const menuContentClassName = [
  * turns the row and its icon red.
  */
 export const menuItemClassName = [
-  'relative flex cursor-default select-none items-center gap-2.5 rounded-sm px-2.5 py-[7px] text-[13.5px] outline-none transition-colors duration-150 motion-reduce:transition-none',
+  'relative flex cursor-default select-none items-center gap-2.5 rounded-sm px-2.5 py-[7px] text-[0.8438rem] outline-none transition-colors duration-150 motion-reduce:transition-none',
   'focus:bg-accent data-disabled:pointer-events-none data-disabled:opacity-50 data-[disabled=false]:pointer-events-auto data-[disabled=false]:opacity-100',
   '[&_svg]:size-4 [&_svg]:shrink-0 [&_svg]:text-muted-foreground',
   'data-[variant=destructive]:text-destructive data-[variant=destructive]:[&_svg]:text-destructive',
