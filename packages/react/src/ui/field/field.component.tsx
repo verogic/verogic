@@ -19,7 +19,9 @@ export interface FieldProps {
    * `vertical` (default) puts the label above the control. `horizontal` puts the label at the start and the control
    * at the end of one line, both centred on it, for short controls such as a number input, a select, a time input or
    * a switch. The label takes the free space (at least 40 %) and wraps; the control keeps its natural width, or the width its own
-   * `className` gives (for example `w-40` on an Input). The hint and the error go under both, across the full width.
+   * `className` gives (for example `w-40` on an Input). When both do not fit on one line (a narrow screen or a large
+   * text size), the control moves under the label, at the end, and never widens the page. The hint and the error go
+   * under both, across the full width.
    */
   orientation?: 'vertical' | 'horizontal'
   className?:   string
@@ -45,12 +47,12 @@ export function Field ({ label, hint, error, id, orientation = 'vertical', child
       <div
         data-slot='field'
         data-orientation={orientation}
-        className={cn(horizontal ? 'grid grid-cols-[minmax(40%,1fr)_auto] items-center gap-x-3 gap-y-1.5' : 'flex flex-col gap-1.5', className)}
+        className={cn(horizontal ? 'flex flex-wrap items-center gap-x-3 gap-y-1.5' : 'flex flex-col gap-1.5', className)}
       >
-        <Label id={`${controlId}-label`} htmlFor={controlId} className={horizontal ? 'leading-snug' : undefined}>{label}</Label>
-        {horizontal ? <div data-slot='field-control' className='flex min-w-0 justify-end'>{children}</div> : children}
-        {hint && <p id={hintId} className={cn('m-0 text-xs text-muted-foreground', horizontal && 'col-span-full')}>{hint}</p>}
-        {error && <p id={errorId} className={cn('m-0 text-xs text-destructive', horizontal && 'col-span-full')}>{error}</p>}
+        <Label id={`${controlId}-label`} htmlFor={controlId} className={horizontal ? 'min-w-0 flex-[1_1_40%] leading-snug' : undefined}>{label}</Label>
+        {horizontal ? <div data-slot='field-control' className='ms-auto flex max-w-full min-w-0 justify-end'>{children}</div> : children}
+        {hint && <p id={hintId} className={cn('m-0 text-xs text-muted-foreground', horizontal && 'basis-full')}>{hint}</p>}
+        {error && <p id={errorId} className={cn('m-0 text-xs text-destructive', horizontal && 'basis-full')}>{error}</p>}
       </div>
     </FieldControlContext>
   )
