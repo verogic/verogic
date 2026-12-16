@@ -43,9 +43,9 @@ describe('Field', () => {
     const field = container.querySelector('[data-slot=field]')
 
     expect(field).toHaveAttribute('data-orientation', 'horizontal')
-    expect(field).toHaveClass('grid', 'items-center')
-    expect(screen.getByText('For the whole week.')).toHaveClass('col-span-full')
-    expect(screen.getByText('Use 1 or more.')).toHaveClass('col-span-full')
+    expect(field).toHaveClass('flex', 'flex-wrap', 'items-center')
+    expect(screen.getByText('For the whole week.')).toHaveClass('basis-full')
+    expect(screen.getByText('Use 1 or more.')).toHaveClass('basis-full')
   })
 
   it('stacks the label above the control by default', () => {
