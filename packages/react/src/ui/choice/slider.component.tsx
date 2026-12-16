@@ -1,5 +1,5 @@
 import { Slider as SliderPrimitive } from 'radix-ui'
-import { type ComponentProps, type ReactNode, useState } from 'react'
+import { type ComponentProps, type CSSProperties, type ReactNode, useState } from 'react'
 import { cn } from '../../class-names'
 
 /** A mark on a {@link Slider} track: a value, with an optional label. */
@@ -22,7 +22,8 @@ export interface SliderProps extends ComponentProps<typeof SliderPrimitive.Root>
 const THUMB_INSET = '0.5rem'
 
 /**
- * The shadcn/ui Slider, with one thumb per value: give two values for a range. A click on the track, or within the
+ * The shadcn/ui Slider, with one thumb per value: give two values for a range. A value label stays inside the slider,
+ * also at the ends of the scale. A click on the track, or within the
  * 32 px band around it, glides the thumb and the fill to that point; a drag follows the pointer at once. Give it an `aria-label` or label it with a
  * {@link Label}. `orientation='vertical'` stands it up; give its container a height.
  *
@@ -73,6 +74,7 @@ export function Slider ({ className, value, defaultValue, min = 0, max = 100, ma
         />
       </SliderPrimitive.Track>
       {marks && <SliderMarks marks={marks} min={min} max={max} vertical={vertical} />}
+      {showValue && !vertical && <SliderValues values={values} min={min} max={max} formatValue={formatValue} />}
       {values.map((thumb, index) => (
         <SliderPrimitive.Thumb
           key={index}
@@ -80,7 +82,7 @@ export function Slider ({ className, value, defaultValue, min = 0, max = 100, ma
           aria-valuetext={formatValue === String ? undefined : formatValue(thumb)}
           className='relative block size-4 cursor-grab rounded-full border border-primary bg-background shadow-xs outline-none focus-visible:ring-3 focus-visible:ring-ring/25'
         >
-          {showValue && (
+          {showValue && vertical && (
             <span aria-hidden='true' data-slot='slider-value' className='pointer-events-none absolute bottom-full left-1/2 mb-1.5 -translate-x-1/2 whitespace-nowrap text-xs font-medium tabular-nums text-foreground'>
               {formatValue(thumb)}
             </span>
@@ -88,6 +90,41 @@ export function Slider ({ className, value, defaultValue, min = 0, max = 100, ma
         </SliderPrimitive.Thumb>
       ))}
     </SliderPrimitive.Root>
+  )
+}
+
+/**
+ * The value labels of a horizontal {@link Slider}, in a layer as wide as the slider. Each label stands at its value's
+ * share of the width and moves back by the same share of its own width: centred in the middle, flush with the start
+ * at the lowest value and flush with the end at the highest. A long label therefore never reaches past the slider,
+ * where a panel would cut it off.
+ *
+ * @param props - The values, the scale bounds and the text of each value.
+ * @returns The labels layer.
+ */
+function SliderValues ({ values, min, max, formatValue }: { values: readonly number[], min: number, max: number, formatValue: (value: number) => string }) {
+  const span = max - min || 1
+
+  return (
+    <span aria-hidden='true' data-slot='slider-values' className='pointer-events-none absolute inset-x-0 bottom-[calc(50%+0.875rem)]'>
+      {values.map((value, index) => {
+        const share = `${String(Math.min(100, Math.max(0, ((value - min) / span) * 100)))}%`
+
+        return (
+          <span
+            key={index}
+            data-slot='slider-value'
+            className={cn(
+              'absolute bottom-0 -translate-x-(--share) whitespace-nowrap text-xs font-medium tabular-nums text-foreground rtl:translate-x-(--share)',
+              'transition-[inset-inline-start,translate] duration-200 ease-emphasised group-data-dragging/slider:transition-none motion-reduce:transition-none',
+            )}
+            style={{ 'insetInlineStart': share, '--share': share } as CSSProperties}
+          >
+            {formatValue(value)}
+          </span>
+        )
+      })}
+    </span>
   )
 }
 
