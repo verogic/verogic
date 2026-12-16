@@ -37,7 +37,7 @@ describe('Button', () => {
     render(<Button variant='link'>How it works</Button>)
 
     expect(screen.getByRole('button')).toHaveClass('h-auto', 'px-0')
-    expect(screen.getByRole('button')).not.toHaveClass('h-(--control-h)')
+    expect(screen.getByRole('button')).not.toHaveClass('min-h-(--control-h)')
   })
 
   it('takes the extra-small sizes for dense panels', () => {
