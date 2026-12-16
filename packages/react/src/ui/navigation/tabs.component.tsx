@@ -1,6 +1,6 @@
 import { X } from 'lucide-react'
 import { Slot, Tabs as TabsPrimitive } from 'radix-ui'
-import { type ComponentProps, createContext, use, type KeyboardEvent, type RefObject, type SyntheticEvent, useCallback, useLayoutEffect, useRef, useState } from 'react'
+import { type ComponentProps, createContext, use, type KeyboardEvent, type RefObject, type SyntheticEvent, useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { activeIndicatorClassName, useActiveIndicator } from '../active-indicator'
 import { cn } from '../../class-names'
 
@@ -54,6 +54,7 @@ export function Tabs ({ className, style, children, value, defaultValue, onValue
     const to = triggers.find((trigger) => trigger.dataset.value === next)
     currentRef.current = next
     setActive(next)
+    if (to) revealTab(to)
     if (!root || !from || !to || from === to) return
     // The old panel is the one the old tab controls. Radix can mark the new panel active before this runs.
     const old = root.ownerDocument.getElementById(from.getAttribute('aria-controls') ?? '')
@@ -82,7 +83,7 @@ export function Tabs ({ className, style, children, value, defaultValue, onValue
         if (value === undefined) follow(next)
         onValueChange?.(next)
       }}
-      className={cn('group/tabs flex gap-3 data-[orientation=horizontal]:flex-col has-[>[data-slot=tabs-list][data-variant=outline]]:gap-0', className)}
+      className={cn('group/tabs flex min-w-0 max-w-full gap-3 data-[orientation=horizontal]:flex-col has-[>[data-slot=tabs-list][data-variant=outline]]:gap-0', className)}
       {...props}
     >
       <TabsMotionContext value={{ active, fromHeightRef, ghostRef }}>{children}</TabsMotionContext>
@@ -113,7 +114,8 @@ export interface TabsListProps extends ComponentProps<typeof TabsPrimitive.List>
 const listVariantClassName: Record<TabsVariant, string> = {
   pill:      'gap-0.5 rounded-md bg-muted p-[3px]',
   underline: 'w-full gap-5 border-b data-[orientation=vertical]:w-auto data-[orientation=vertical]:gap-1 data-[orientation=vertical]:border-b-0 data-[orientation=vertical]:border-e',
-  outline:   'z-1 w-full gap-1 data-[orientation=vertical]:w-auto',
+  // The active card covers the panel's line by 1 px: the padding keeps that pixel inside the scrolling list.
+  outline:   'z-1 -mb-px w-full gap-1 pb-px data-[orientation=vertical]:mb-0 data-[orientation=vertical]:w-auto data-[orientation=vertical]:pb-0',
 }
 
 const indicatorVariantClassName: Record<TabsVariant, string> = {
@@ -127,25 +129,88 @@ const indicatorVariantClassName: Record<TabsVariant, string> = {
 }
 
 /**
+ * Scrolls a horizontal tab list so that this tab is in view, without scrolling the page.
+ * @param tab - The tab to show.
+ */
+function revealTab (tab: HTMLElement): void {
+  const list = tab.parentElement
+  if (!list || tab.dataset.orientation === 'vertical' || list.scrollWidth <= list.clientWidth) return
+  const start = tab.offsetLeft
+  const end = start + tab.offsetWidth
+  if (start < list.scrollLeft) list.scrollLeft = start
+  else if (end > list.scrollLeft + list.clientWidth) list.scrollLeft = end - list.clientWidth
+}
+
+/**
+ * Marks which ends of a horizontal tab list hide tabs (`data-overflow` start, end or both), so the list
+ * fades there, and shows the active tab when the list first lays out.
+ * @param list - The tab list, or `null` before it mounts.
+ */
+function useTabsOverflow (list: HTMLDivElement | null): void {
+  useEffect(() => {
+    if (!list || list.dataset.orientation === 'vertical') return
+    const active = list.querySelector<HTMLElement>(':scope > [data-slot=tabs-trigger][data-state=active]')
+    if (active) revealTab(active)
+    const tabs = [...list.querySelectorAll<HTMLElement>(':scope > [data-slot=tabs-trigger]')]
+    const first = tabs[0]
+    const last = tabs.at(-1)
+    if (!first || !last || typeof IntersectionObserver !== 'function') return
+    const hidden = { start: false, end: false }
+    const seen = new IntersectionObserver((entries) => {
+      for (const entry of entries) {
+        const out = entry.intersectionRatio < 0.99
+        if (entry.target === first) hidden.start = out
+        if (entry.target === last) hidden.end = out
+      }
+      if (hidden.start && hidden.end) list.dataset.overflow = 'both'
+      else if (hidden.start) list.dataset.overflow = 'start'
+      else if (hidden.end) list.dataset.overflow = 'end'
+      else delete list.dataset.overflow
+    }, { root: list, threshold: [0.99, 1] })
+    seen.observe(first)
+    if (last !== first) seen.observe(last)
+
+    return () => { seen.disconnect() }
+  }, [list])
+}
+
+/** A horizontal list never widens the page: it scrolls on its own, with no scroll bar, and fades the end that hides tabs. */
+const overflowClassName = [
+  'data-[orientation=horizontal]:max-w-full data-[orientation=horizontal]:overflow-x-auto data-[orientation=horizontal]:overscroll-x-contain',
+  '[scrollbar-width:none] [&::-webkit-scrollbar]:hidden data-[orientation=horizontal]:[&>[data-slot=tabs-trigger]]:shrink-0',
+  'data-[overflow=end]:[mask-image:linear-gradient(to_right,black_calc(100%-2rem),transparent)]',
+  'data-[overflow=start]:[mask-image:linear-gradient(to_left,black_calc(100%-2rem),transparent)]',
+  'data-[overflow=both]:[mask-image:linear-gradient(to_right,transparent,black_2rem,black_calc(100%-2rem),transparent)]',
+].join(' ')
+
+/**
  * The row of {@link TabsTrigger}s, or the column in a vertical {@link Tabs}. One indicator slides to the active tab
  * and takes its size: the raised background of `pill` or the brand line of `underline`. An `outline` tab raises its
- * own card instead.
+ * own card instead. A horizontal list that does not fit scrolls on its own and fades the end that hides tabs, so it
+ * never widens the page, and it scrolls the active tab into view.
  *
  * @param props - `variant`, `fitted`, `flap` and Radix Tabs list props.
  * @returns The tab list.
  */
 export function TabsList ({ className, variant = 'pill', fitted = false, flap = false, children, ...props }: TabsListProps) {
   const indicator = useActiveIndicator<HTMLDivElement>('[data-slot=tabs-trigger][data-state=active]')
+  const [list, setList] = useState<HTMLDivElement | null>(null)
+  const listRef = useCallback((node: HTMLDivElement | null) => {
+    indicator(node)
+    setList(node)
+  }, [indicator])
+  useTabsOverflow(list)
 
   return (
     <TabsPrimitive.List
-      ref={indicator}
+      ref={listRef}
       data-slot='tabs-list'
       data-variant={variant}
       data-motion={flap ? 'flap' : 'raise'}
       className={cn(
         'group/tabs-list group/indicator relative inline-flex w-fit items-center data-[orientation=vertical]:flex-col data-[orientation=vertical]:items-stretch',
         listVariantClassName[variant],
+        overflowClassName,
         fitted && 'w-full [&>[data-slot=tabs-trigger]]:flex-1',
         className,
       )}
@@ -390,7 +455,7 @@ export function TabsContent ({ className, bodyClassName, children, ...props }: T
   return (
     <TabsPrimitive.Content
       ref={frameRef} data-slot='tabs-content' className={cn(
-        'relative flex-1 overflow-clip outline-none',
+        'relative min-w-0 flex-1 overflow-clip outline-none',
         // The tab on a rounded corner of the panel joins it there, so that corner turns square while the tab is open.
         'group-has-[[data-variant=outline]>[data-state=active][data-edge=start]]/tabs:rounded-ss-none',
         'group-data-[orientation=horizontal]/tabs:group-has-[[data-variant=outline]>[data-state=active][data-edge=end]]/tabs:rounded-se-none',
