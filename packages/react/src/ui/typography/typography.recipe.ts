@@ -31,7 +31,7 @@ export const textVariants = cva('m-0', {
   variants: {
     size: {
       xs:   'text-xs',
-      sm:   'text-[13px]',
+      sm:   'text-[0.8125rem]',
       md:   'text-sm',
       lg:   'text-base',
       lead: 'type-lead',

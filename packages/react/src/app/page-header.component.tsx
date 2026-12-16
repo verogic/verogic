@@ -25,8 +25,8 @@ export function PageHeader ({ title, description, actions, tabs, className }: Pa
     <div data-slot='page-header' className={cn('flex flex-col gap-4', className)}>
       <div className='flex flex-wrap items-end gap-4'>
         <div className='flex flex-col gap-1'>
-          <h1 className='m-0 text-[22px] font-semibold tracking-tight'>{title}</h1>
-          {description && <p className='m-0 text-[13px] text-muted-foreground'>{description}</p>}
+          <h1 className='m-0 text-[1.375rem] font-semibold tracking-tight'>{title}</h1>
+          {description && <p className='m-0 text-[0.8125rem] text-muted-foreground'>{description}</p>}
         </div>
         {actions && <div className='ms-auto flex flex-wrap gap-2'>{actions}</div>}
       </div>

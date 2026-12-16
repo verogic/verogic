@@ -35,10 +35,10 @@ export function TitleBar ({ product, menus, title, onMinimise, onMaximise, onClo
   ].filter((control) => control.onClick)
 
   return (
-    <div data-slot='title-bar' data-tauri-drag-region='' className={cn('flex h-9 shrink-0 items-center gap-3 border-b bg-sidebar ps-3 text-[13px]', className)}>
+    <div data-slot='title-bar' data-tauri-drag-region='' className={cn('flex h-9 shrink-0 items-center gap-3 border-b bg-sidebar ps-3 text-[0.8125rem]', className)}>
       <ProductLogo product={product} alt='' className='size-[18px]' />
       {menus && <Menubar>{menus}</Menubar>}
-      <span data-tauri-drag-region='' className='flex-1 truncate text-center text-[12.5px] text-muted-foreground'>{title}</span>
+      <span data-tauri-drag-region='' className='flex-1 truncate text-center text-[0.7812rem] text-muted-foreground'>{title}</span>
       {controls.length > 0 && (
         <div className='flex h-full'>
           {controls.map((control) => (

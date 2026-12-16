@@ -48,7 +48,7 @@ export function CaptureFrame ({ title, children, checksTitle, checks, onClose, a
       </div>
       <section aria-label='Checks' className='flex flex-col gap-3 rounded-t-3xl bg-background px-5 pt-5 pb-[max(env(safe-area-inset-bottom),24px)]'>
         <div className='flex items-center gap-2.5'>
-          <h2 className='m-0 type-h3 text-[19px]'>{checksTitle}</h2>
+          <h2 className='m-0 type-h3 text-[1.1875rem]'>{checksTitle}</h2>
           {failed > 0
             ? <Badge variant='danger' dot className='ms-auto'>{failed} failed</Badge>
             : <Badge variant='success' dot className='ms-auto'>All passed</Badge>}
@@ -59,7 +59,7 @@ export function CaptureFrame ({ title, children, checksTitle, checks, onClose, a
               <span className={cn('grid size-6 shrink-0 place-items-center rounded-full [&_svg]:size-3.5', check.passed ? 'bg-success-soft text-success' : 'bg-destructive-soft text-destructive')}>
                 {check.passed ? <Check strokeWidth={3} aria-label='Passed' /> : <X strokeWidth={3} aria-label='Failed' />}
               </span>
-              <span className='flex-1 text-[15px]'>{check.label}</span>
+              <span className='flex-1 text-[0.9375rem]'>{check.label}</span>
               <span className='text-xs text-muted-foreground'>{check.detail}</span>
             </li>
           ))}

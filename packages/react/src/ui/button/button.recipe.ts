@@ -32,7 +32,7 @@ export const buttonVariants = cva(
       size: {
         'default': 'h-(--control-h) px-(--control-px) text-(length:--control-fs)',
         'xs':      'h-[max(20px,calc(var(--control-h)-10px))] gap-1 rounded-sm px-[max(6px,calc(var(--control-px)-6px))] text-xs [&_svg]:size-3.5',
-        'sm':      'h-[calc(var(--control-h)-6px)] px-[calc(var(--control-px)-4px)] text-[13px]',
+        'sm':      'h-[calc(var(--control-h)-6px)] px-[calc(var(--control-px)-4px)] text-[0.8125rem]',
         'lg':      'h-[calc(var(--control-h)+8px)] px-[calc(var(--control-px)+6px)] text-base',
         'icon':    'size-(--control-h)',
         'icon-sm': 'size-[calc(var(--control-h)-6px)]',

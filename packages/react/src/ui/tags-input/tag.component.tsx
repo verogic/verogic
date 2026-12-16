@@ -25,7 +25,7 @@ export function Tag ({ className, children, onRemove, removeLabel = 'Remove', hi
       data-slot='tag'
       data-highlighted={highlighted || undefined}
       className={cn(
-        'inline-flex h-6 max-w-full items-center gap-0.5 rounded-sm bg-brand-soft ps-2 text-[13px] font-medium text-brand-text animate-zoom-in motion-reduce:animate-none',
+        'inline-flex h-6 max-w-full items-center gap-0.5 rounded-sm bg-brand-soft ps-2 text-[0.8125rem] font-medium text-brand-text animate-zoom-in motion-reduce:animate-none',
         'data-highlighted:ring-2 data-highlighted:ring-brand',
         onRemove ? 'pe-0.5' : 'pe-2',
         className,

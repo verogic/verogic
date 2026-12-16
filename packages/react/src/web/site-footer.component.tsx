@@ -33,10 +33,10 @@ export function SiteFooter ({ tagline, columns, legal, className }: SiteFooterPr
             <ProductLogo product='verogic' alt='' className='size-7' />
             <span className='font-display text-xl font-extrabold tracking-tight'>verogic</span>
           </span>
-          {tagline && <p className='m-0 max-w-[300px] text-[13px] text-muted-foreground'>{tagline}</p>}
+          {tagline && <p className='m-0 max-w-[300px] text-[0.8125rem] text-muted-foreground'>{tagline}</p>}
         </div>
         {columns.map((column) => (
-          <nav key={column.title} aria-label={column.title} className='flex flex-col gap-2 text-[13px]'>
+          <nav key={column.title} aria-label={column.title} className='flex flex-col gap-2 text-[0.8125rem]'>
             <h2 className='m-0 type-h4'>{column.title}</h2>
             {column.links.map((link) => <a key={link.href} href={link.href} className='text-muted-foreground no-underline hover:text-foreground'>{link.label}</a>)}
           </nav>

@@ -21,7 +21,7 @@ export const sidebarNoteClassName = [
 ].join(' ')
 
 export const navRowClassName = [
-  'flex h-9 w-full shrink-0 cursor-pointer items-center gap-3 rounded-md px-3 text-[13.5px] font-medium text-muted-foreground no-underline outline-none transition-colors duration-150 motion-reduce:transition-none',
+  'flex h-9 w-full shrink-0 cursor-pointer items-center gap-3 rounded-md px-3 text-[0.8438rem] font-medium text-muted-foreground no-underline outline-none transition-colors duration-150 motion-reduce:transition-none',
   'hover:bg-sidebar-accent hover:text-foreground focus-visible:ring-2 focus-visible:ring-sidebar-ring [&_svg]:size-4 [&_svg]:shrink-0',
   'aria-[current]:bg-brand-soft aria-[current]:text-brand-text',
 ].join(' ')

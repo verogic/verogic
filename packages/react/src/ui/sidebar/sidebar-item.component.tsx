@@ -57,10 +57,10 @@ export function SidebarItem ({ title, meta, icon, hue, color = 'var(--muted-fore
             ? <span aria-hidden='true' className='flex w-2.5 shrink-0 justify-center text-muted-foreground group-aria-[current]/item:text-brand-text [&_svg]:size-4'>{icon}</span>
             : <span aria-hidden='true' className={cn('h-6 w-2.5 shrink-0 rounded-[3px]', hue ? HUE_FILL[hue] : '')} style={hue ? undefined : { background: color }} />}
           <span className={cn('flex flex-col', fadingLabelClassName)}>
-            <span className='truncate text-[13px] font-medium'>{title}</span>
-            {meta && <span className='truncate font-mono text-[10.5px] leading-tight text-muted-foreground'>{meta}</span>}
+            <span className='truncate text-[0.8125rem] font-medium'>{title}</span>
+            {meta && <span className='truncate font-mono text-[0.6562rem] leading-tight text-muted-foreground'>{meta}</span>}
           </span>
-          {badge !== undefined && <span className={cn('ms-auto text-[11px] text-muted-foreground tabular-nums', fadingLabelClassName)}>{badge}</span>}
+          {badge !== undefined && <span className={cn('ms-auto text-[0.6875rem] text-muted-foreground tabular-nums', fadingLabelClassName)}>{badge}</span>}
         </>
       )
 

@@ -65,10 +65,10 @@ export function PricingTable ({ title, lead, plans, defaultBilling = 'monthly', 
                 <h3 className='m-0 type-h3'>{plan.name}</h3>
                 {plan.featured && <Badge>{featuredLabel}</Badge>}
               </div>
-              <span className='font-display text-[34px] font-extrabold tracking-tight'>{typeof plan.price === 'string' ? plan.price : plan.price[billing]}</span>
-              <p className='m-0 text-[15px] text-muted-foreground'>{plan.blurb}</p>
+              <span className='font-display text-[2.125rem] font-extrabold tracking-tight'>{typeof plan.price === 'string' ? plan.price : plan.price[billing]}</span>
+              <p className='m-0 text-[0.9375rem] text-muted-foreground'>{plan.blurb}</p>
               <hr className='m-0 h-px border-0 bg-border' />
-              <ul className='m-0 flex list-none flex-col gap-2.5 p-0 text-[15px]'>
+              <ul className='m-0 flex list-none flex-col gap-2.5 p-0 text-[0.9375rem]'>
                 {plan.features.map((feature) => (
                   <li key={feature} className='flex gap-2.5'><Check className='mt-0.5 size-4.5 shrink-0 text-brand-text' strokeWidth={2} aria-hidden='true' />{feature}</li>
                 ))}

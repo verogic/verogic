@@ -22,7 +22,7 @@ const countClassName = [
   // Layout: a pill on the top-end corner of the child.
   'pointer-events-none absolute -end-1 -top-1 flex h-4 min-w-4 items-center justify-center rounded-full px-1',
   // Type: small, bold digits of the same width.
-  'text-[10px] leading-none font-semibold tabular-nums',
+  'text-[0.625rem] leading-none font-semibold tabular-nums',
   // Colour: the destructive fill, with a ring in the page colour that cuts it from the child.
   'bg-destructive text-destructive-foreground ring-2 ring-background',
   // Motion: the count zooms in when it shows or changes.

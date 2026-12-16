@@ -52,7 +52,7 @@ export function SegmentedControlItem ({ className, ...props }: ComponentProps<ty
         // Layout: above the thumb, the text centred.
         'relative inline-flex cursor-pointer items-center justify-center gap-1.5 whitespace-nowrap rounded-sm px-3 [&_svg]:size-4',
         // Colour: muted until chosen.
-        'text-[13px] font-medium text-muted-foreground hover:text-foreground data-[state=checked]:text-foreground',
+        'text-[0.8125rem] font-medium text-muted-foreground hover:text-foreground data-[state=checked]:text-foreground',
         // States and motion.
         'outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:cursor-not-allowed disabled:opacity-50',
         'transition-colors duration-150 motion-reduce:transition-none',

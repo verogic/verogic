@@ -70,7 +70,7 @@ export function TimelineItem ({ title, time, dateTime, description, icon, tone =
           <span data-slot='timeline-title' className='font-medium text-foreground'>{title}</span>
           {time && <time dateTime={dateTime} className='text-xs text-muted-foreground tabular-nums'>{time}</time>}
         </div>
-        {description && <p data-slot='timeline-description' className='m-0 text-[13px] text-muted-foreground'>{description}</p>}
+        {description && <p data-slot='timeline-description' className='m-0 text-[0.8125rem] text-muted-foreground'>{description}</p>}
         {children}
       </div>
     </li>

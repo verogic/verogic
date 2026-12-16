@@ -38,7 +38,7 @@ export function HowItWorks ({ title, lead, link, steps, className }: HowItWorksP
               <span aria-hidden='true' className='grid size-11 place-items-center rounded-full border-[1.5px] border-brand font-bold text-brand-text'>{index + 1}</span>
               <span className='flex flex-col gap-1'>
                 <span className='type-h3'>{step.title}</span>
-                <span className='text-[15px] text-muted-foreground'>{step.body}</span>
+                <span className='text-[0.9375rem] text-muted-foreground'>{step.body}</span>
               </span>
             </li>
           ))}

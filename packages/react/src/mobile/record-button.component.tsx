@@ -41,7 +41,7 @@ export function RecordButton ({ state, elapsed, levels = [], onStart, onPause, o
         {state === 'recording' && <Badge variant='danger' dot className='bg-card'>Recording</Badge>}
         {state === 'paused' && <Badge variant='warning' className='bg-card'>Paused</Badge>}
         {state === 'idle' && <Badge variant='outline' className='bg-card'>Not recording</Badge>}
-        <span className='ms-auto text-[13px] font-semibold tabular-nums' aria-label='Recorded time'>{formatTimecode(elapsed, true)}</span>
+        <span className='ms-auto text-[0.8125rem] font-semibold tabular-nums' aria-label='Recorded time'>{formatTimecode(elapsed, true)}</span>
       </div>
       {levels.length > 0 && (
         <div aria-hidden='true' className='flex h-10 items-center gap-[3px]'>

@@ -30,7 +30,7 @@ export function Faq ({ title, items, className }: FaqProps) {
           {items.map((item) => (
             <AccordionItem key={item.question} value={item.question}>
               <AccordionTrigger>{item.question}</AccordionTrigger>
-              <AccordionContent className='text-[15px]'>{item.answer}</AccordionContent>
+              <AccordionContent className='text-[0.9375rem]'>{item.answer}</AccordionContent>
             </AccordionItem>
           ))}
         </Accordion>

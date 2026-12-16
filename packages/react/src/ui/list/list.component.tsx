@@ -63,9 +63,9 @@ export function ListItem ({ title, description, start, end, asChild = false, cla
       {start && <span data-slot='list-item-start' className='flex shrink-0 items-center text-muted-foreground [&_svg]:size-[18px]'>{start}</span>}
       <span className='flex min-w-0 flex-1 flex-col'>
         <span data-slot='list-item-title' className='truncate font-medium'>{title}</span>
-        {description && <span data-slot='list-item-description' className='truncate text-[13px] text-muted-foreground'>{description}</span>}
+        {description && <span data-slot='list-item-description' className='truncate text-[0.8125rem] text-muted-foreground'>{description}</span>}
       </span>
-      {end && <span data-slot='list-item-end' className='flex shrink-0 items-center gap-1 text-[13px] text-muted-foreground'>{end}</span>}
+      {end && <span data-slot='list-item-end' className='flex shrink-0 items-center gap-1 text-[0.8125rem] text-muted-foreground'>{end}</span>}
     </>
   )
 

@@ -38,7 +38,7 @@ export function CardTitle ({ className, children, ...props }: ComponentProps<'h3
  * @returns The description.
  */
 export function CardDescription ({ className, ...props }: ComponentProps<'p'>) {
-  return <p data-slot='card-description' className={cn('m-0 text-[13px] text-muted-foreground', className)} {...props} />
+  return <p data-slot='card-description' className={cn('m-0 text-[0.8125rem] text-muted-foreground', className)} {...props} />
 }
 
 /**

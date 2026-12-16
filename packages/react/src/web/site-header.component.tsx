@@ -72,7 +72,7 @@ export function SiteHeader ({ nav, actions, brand, className, menuSeparators }: 
                               <li key={link.href}>
                                 <NavigationMenuLink href={link.href} className='flex h-auto flex-col items-start gap-0.5 py-2'>
                                   <span className='text-sm font-semibold'>{link.label}</span>
-                                  {link.description && <span className='text-[13px] font-normal text-muted-foreground'>{link.description}</span>}
+                                  {link.description && <span className='text-[0.8125rem] font-normal text-muted-foreground'>{link.description}</span>}
                                 </NavigationMenuLink>
                               </li>
                             ))}

@@ -55,7 +55,7 @@ export function Sidebar ({ label, variant = 'panel', side = 'start', collapsed, 
         data-collapsed={isCollapsed || undefined}
         aria-label={label}
         className={cn(
-          'group/sidebar flex h-full min-h-0 shrink-0 flex-col overflow-hidden bg-sidebar text-[13px] text-sidebar-foreground',
+          'group/sidebar flex h-full min-h-0 shrink-0 flex-col overflow-hidden bg-sidebar text-[0.8125rem] text-sidebar-foreground',
           side === 'start' ? 'border-e border-sidebar-border' : 'border-s border-sidebar-border',
           'relative transition-[width] duration-150 ease-out motion-reduce:transition-none',
           isCollapsed ? widths[variant].collapsed : widths[variant].open,

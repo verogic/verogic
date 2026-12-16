@@ -48,7 +48,7 @@ export function BottomNav ({ items, translucent = false, className }: BottomNavP
           className='flex min-h-12 flex-col items-center justify-center gap-0.5 rounded-xl text-muted-foreground no-underline outline-none focus-visible:ring-2 focus-visible:ring-ring aria-[current=page]:text-brand-text [&_svg]:size-[22px]'
         >
           <span aria-hidden='true' className='flex'>{item.icon}</span>
-          <span className='text-[11px] font-medium'>{item.label}</span>
+          <span className='text-[0.6875rem] font-medium'>{item.label}</span>
         </a>
       ))}
     </nav>

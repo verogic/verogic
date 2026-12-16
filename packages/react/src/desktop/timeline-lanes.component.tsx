@@ -53,7 +53,7 @@ export function TimelineLanes ({ duration, lanes, playhead, tickCount = 8, start
   const head = playhead === undefined ? undefined : timelineBox(0, playhead, duration).width
 
   return (
-    <div data-slot='timeline-lanes' role='group' aria-label='Timeline' className={cn('relative flex flex-col text-[13px]', className)}>
+    <div data-slot='timeline-lanes' role='group' aria-label='Timeline' className={cn('relative flex flex-col text-[0.8125rem]', className)}>
       <div className='flex h-[26px] items-center border-b ps-[118px] pe-2.5' aria-hidden='true'>
         {timelineTicks(duration, tickCount).map((tick) => <span key={tick} className='flex-1 text-xs tabular-nums text-muted-foreground'>{label(tick)}</span>)}
       </div>
