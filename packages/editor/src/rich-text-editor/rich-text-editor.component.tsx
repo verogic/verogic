@@ -85,6 +85,7 @@ export function RichTextEditor ({ tools = RICH_TEXT_PRESETS.standard, value, def
  */
 function readContent (editor: Editor, format: RichTextFormat): string {
   if (format === 'json') return JSON.stringify(editor.getJSON())
+
   return format === 'markdown' ? editor.getMarkdown() : editor.getHTML()
 }
 
@@ -98,5 +99,6 @@ function readContent (editor: Editor, format: RichTextFormat): string {
  */
 function toEditorContent (value: string, format: RichTextFormat): { content: Content, contentType: 'markdown' | 'html' | 'json' } {
   if (format !== 'json') return { content: value, contentType: format }
+
   return { content: value === '' ? null : JSON.parse(value) as JSONContent, contentType: 'json' }
 }
