@@ -29,6 +29,23 @@ describe('RichTextEditor', () => {
     expect(screen.getByRole('button', { name: 'Bold' })).toHaveAttribute('aria-pressed', 'true')
   })
 
+  it('reads the JSON document and writes the change back as JSON, with underline kept', async () => {
+    const onChange = jest.fn()
+    let editor: Editor | undefined
+    const doc = { type: 'doc', content: [{ type: 'paragraph', content: [{ type: 'text', text: 'Today', marks: [{ type: 'underline' }] }] }] }
+    render(<RichTextEditor aria-label='Note' tools={['bold']} format='json' defaultValue={JSON.stringify(doc)} onChange={onChange} onEditorReady={(ready) => { editor = ready }} />)
+
+    expect(screen.getByRole('textbox', { name: 'Note' }).querySelector('u')).toHaveTextContent('Today')
+
+    await waitFor(() => { expect(editor).toBeDefined() })
+    act(() => { editor?.commands.setTextSelection({ from: 1, to: 6 }) })
+    await userEvent.click(screen.getByRole('button', { name: 'Bold' }))
+
+    await waitFor(() => { expect(onChange).toHaveBeenCalled() })
+    const written = JSON.parse(onChange.mock.lastCall[0] as string) as typeof doc
+    expect(written.content[0]?.content[0]?.marks.map((mark) => mark.type).sort()).toEqual(['bold', 'underline'])
+  })
+
   it('takes translated labels', () => {
     render(<RichTextEditor tools={['undo']} labels={{ toolbar: 'Formatação', undo: 'Desfazer' }} />)
 
