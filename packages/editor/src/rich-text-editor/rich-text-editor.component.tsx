@@ -1,12 +1,12 @@
 import { cn } from '@verogic/react'
-import { type Editor, EditorContent, type Extensions, useEditor } from '@tiptap/react'
+import { type Content, type Editor, EditorContent, type Extensions, type JSONContent, useEditor } from '@tiptap/react'
 import { useEffect } from 'react'
 import { DEFAULT_RICH_TEXT_LABELS, EditorToolbar, RICH_TEXT_PRESETS, type RichTextLabels, type RichTextToolbarItem } from '../toolbar'
 import { createEditorExtensions } from './editor-extensions.config'
 import { editorContentClassName } from './editor-content.recipe'
 
-/** The text format the editor reads and writes. */
-export type RichTextFormat = 'markdown' | 'html'
+/** The text format the editor reads and writes. `json` is the TipTap document as a JSON string, which keeps every format. */
+export type RichTextFormat = 'markdown' | 'html' | 'json'
 
 /** Props of {@link RichTextEditor}. */
 export interface RichTextEditorProps {
@@ -39,7 +39,7 @@ export interface RichTextEditorProps {
 
 /**
  * The verogic rich-text editor, on TipTap: a toolbar with the tools you choose and the text under it. It reads and
- * writes Markdown (default) or HTML. Every format the full toolbar offers is always loaded, so content keeps its
+ * writes Markdown (default), HTML or the TipTap JSON document. Every format the full toolbar offers is always loaded, so content keeps its
  * formats whatever tools show: pick tools for the task, not for the content.
  *
  * @param props - `tools`, `value` or `defaultValue`, `format`, `onChange`, `placeholder`, `editable`, `labels`,
@@ -49,8 +49,7 @@ export interface RichTextEditorProps {
 export function RichTextEditor ({ tools = RICH_TEXT_PRESETS.standard, value, defaultValue, format = 'markdown', onChange, placeholder, editable = true, labels, extensions = [], onEditorReady, 'aria-label': label, className, contentClassName }: RichTextEditorProps) {
   const editor = useEditor({
     extensions:                  [...createEditorExtensions(placeholder), ...extensions],
-    content:                     value ?? defaultValue ?? '',
-    contentType:                 format,
+    ...toEditorContent(value ?? defaultValue ?? '', format),
     editable,
     immediatelyRender:           true,
     shouldRerenderOnTransaction: false,
@@ -61,7 +60,8 @@ export function RichTextEditor ({ tools = RICH_TEXT_PRESETS.standard, value, def
 
   useEffect(() => {
     if (value === undefined || value === readContent(editor, format)) return
-    editor.commands.setContent(value, { contentType: format, emitUpdate: false })
+    const { content, contentType } = toEditorContent(value, format)
+    editor.commands.setContent(content, { contentType, emitUpdate: false })
   }, [editor, value, format])
 
   useEffect(() => { editor.setEditable(editable) }, [editor, editable])
@@ -80,9 +80,23 @@ export function RichTextEditor ({ tools = RICH_TEXT_PRESETS.standard, value, def
  * The editor's content in a format.
  *
  * @param editor - The editor.
- * @param format - `markdown` or `html`.
+ * @param format - `markdown`, `html` or `json`.
  * @returns The content.
  */
 function readContent (editor: Editor, format: RichTextFormat): string {
+  if (format === 'json') return JSON.stringify(editor.getJSON())
   return format === 'markdown' ? editor.getMarkdown() : editor.getHTML()
+}
+
+/**
+ * The content and content type that TipTap takes for a value in a format. An empty JSON value is an empty document.
+ *
+ * @param value - The value in `format`.
+ * @param format - `markdown`, `html` or `json`.
+ * @returns The content and its TipTap content type.
+ * @throws SyntaxError when a `json` value is not valid JSON.
+ */
+function toEditorContent (value: string, format: RichTextFormat): { content: Content, contentType: 'markdown' | 'html' | 'json' } {
+  if (format !== 'json') return { content: value, contentType: format }
+  return { content: value === '' ? null : JSON.parse(value) as JSONContent, contentType: 'json' }
 }
