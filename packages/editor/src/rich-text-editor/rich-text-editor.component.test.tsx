@@ -52,6 +52,29 @@ describe('RichTextEditor', () => {
     expect(screen.getByRole('toolbar', { name: 'Formatação' })).toContainElement(screen.getByRole('button', { name: 'Desfazer' }))
   })
 
+  it('folds related tools into menus on a phone, and a choice in a menu formats the text', async () => {
+    const wide = matchMedia
+    globalThis.matchMedia = (query) => ({ ...wide(query), matches: query === '(width < 40rem)' })
+    try {
+      const onChange = jest.fn()
+      let editor: Editor | undefined
+      render(<RichTextEditor aria-label='Note' tools={['bold', 'italic', '|', 'bulletList', 'blockquote', '|', 'undo']} defaultValue='Today' onChange={onChange} onEditorReady={(ready) => { editor = ready }} />)
+
+      const names = [...screen.getByRole('toolbar').querySelectorAll('button')].map((button) => button.getAttribute('aria-label'))
+      expect(names).toEqual(['Text format', 'Lists and blocks', 'Undo'])
+
+      await waitFor(() => { expect(editor).toBeDefined() })
+      act(() => { editor?.commands.setTextSelection({ from: 1, to: 6 }) })
+      await userEvent.click(screen.getByRole('button', { name: 'Text format' }))
+      await userEvent.click(await screen.findByRole('menuitemcheckbox', { name: 'Italic' }))
+
+      await waitFor(() => { expect(onChange).toHaveBeenLastCalledWith(expect.stringMatching(/^\*Today\*\s*$/)) })
+      expect(await screen.findByRole('button', { name: 'Text format: Italic' })).toBeInTheDocument()
+    } finally {
+      globalThis.matchMedia = wide
+    }
+  })
+
   it('hides the toolbar when read-only', () => {
     render(<RichTextEditor editable={false} defaultValue='Read me' />)
 
