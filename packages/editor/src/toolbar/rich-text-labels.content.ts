@@ -3,6 +3,12 @@ import type { RichTextTool } from './rich-text-tool.contract'
 /** The words of the toolbar: a name for each tool, and for the actions inside its menus and popovers. */
 export type RichTextLabels = Record<RichTextTool, string> & {
   toolbar:           string
+  /** The menu of the text formats, on a phone. */
+  formats:           string
+  /** The menu of the lists, quote and other blocks, on a phone. */
+  blocks:            string
+  /** The menu of the alignments, on a phone. */
+  alignment:         string
   paragraph:         string
   heading1:          string
   heading2:          string
@@ -31,6 +37,9 @@ export type RichTextLabels = Record<RichTextTool, string> & {
 /** The English words of the toolbar. Pass `labels` to the editor to translate any of them. */
 export const DEFAULT_RICH_TEXT_LABELS: RichTextLabels = {
   toolbar:           'Formatting',
+  formats:           'Text format',
+  blocks:            'Lists and blocks',
+  alignment:         'Alignment',
   undo:              'Undo',
   redo:              'Redo',
   heading:           'Text style',

@@ -43,6 +43,11 @@ import { RICH_TEXT_PRESETS, RichTextEditor } from '@verogic/editor'
 | `extensions` | Extra TipTap extensions, for example mentions or wiki links. |
 | `onEditorReady` | Gets the TipTap editor once it exists, for example for a word count. |
 
+### On a phone
+
+Below 40 rem the toolbar is one row. The text formats fold into one menu, the lists, quote and other blocks into a second,
+and the alignments into a third. The labels `formats`, `blocks` and `alignment` name these menus.
+
 ### Tools
 
 | Group | Tools |
