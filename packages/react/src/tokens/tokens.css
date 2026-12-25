@@ -334,6 +334,7 @@
   --color-input: var(--input);
   --color-ring: var(--ring);
   --color-canvas: var(--canvas);
+  --color-surface-container: var(--surface-container);
   --color-brand: var(--brand);
   --color-brand-text: var(--brand-text);
   --color-brand-soft: var(--brand-soft);
@@ -623,6 +624,7 @@
 /* Light theme. Neutrals lean slightly toward the verogic violet. */
 :root {
   --background: #ffffff;
+  --surface-container: color-mix(in srgb, var(--foreground) 6%, var(--background));
   --foreground: #14121a;
   --card: #ffffff;
   --card-foreground: #14121a;
@@ -687,6 +689,7 @@
   color-scheme: dark;
 
   --background: #0e0d12;
+  --surface-container: color-mix(in srgb, var(--foreground) 8%, var(--background));
   --foreground: #f3f2f7;
   --card: #16151c;
   --card-foreground: #f3f2f7;
@@ -1147,6 +1150,28 @@
     &::before {
       content: none;
     }
+  }
+}
+
+/*
+ * The Material 3 top bar of Android: the background token, with no border, that turns to the tonal surface container
+ * (--surface-container) once the page scrolls 24 px, as Android top bars do. The change follows the nearest scroll
+ * container (a scroll-driven animation); where the browser has none, the bar stays on the background.
+ */
+@utility bar-tonal {
+  background-color: var(--background);
+  border-bottom-color: transparent;
+
+  @supports (animation-timeline: scroll()) {
+    animation: bar-tonal linear both;
+    animation-timeline: scroll();
+    animation-range: 0 24px;
+  }
+}
+
+@keyframes bar-tonal {
+  to {
+    background-color: var(--surface-container);
   }
 }
 

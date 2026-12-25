@@ -191,6 +191,12 @@ bar in a home-screen web app:
 3. Give the bar `pt-[env(safe-area-inset-top)]` and add the inset to its height, for example
    `h-[calc(3.5rem+env(safe-area-inset-top))]`.
 
+On Android, use the Material 3 bars instead of glass, because Android apps have no glass. `BottomNav` takes
+`material`: a solid tonal bar (`--surface-container`) with no border, and a pill behind the current tab's icon. The
+`bar-tonal` utility draws the Material top bar: the background colour, with no border, that turns to
+`--surface-container` once the page scrolls 24 px. Set `theme-color` to the background colour, with one meta tag for
+each colour scheme, so the status bar of an installed web app matches the top bar.
+
 ## 5. Replace Chakra UI
 
 pargic Studio uses Chakra UI v3 in about 375 files, with its own theme in `src/shared/pargic-theme`. Replace it
