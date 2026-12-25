@@ -1082,6 +1082,28 @@
   }
 }
 
+/*
+ * Liquid glass for overlay panels (dialogs, sheets, drawers, popovers, hover cards, menus, selects, the command palette,
+ * the navigation menu and toasts): the popover token at --glass-surface-opacity (64 %), blurred by 14 px and saturated
+ * behind, with a light rim on top of the panel's own shadow. In Chromium the panels also bend the backdrop at the rim
+ * (useGlassSurface). Over a modal's scrim the text keeps its contrast; for panels over busy content, raise
+ * --glass-surface-opacity. With reduced transparency, or without backdrop-filter, the panel is solid.
+ */
+@utility glass-surface {
+  background-color: color-mix(in srgb, var(--popover) var(--glass-surface-opacity, 64%), transparent);
+  -webkit-backdrop-filter: blur(14px) saturate(160%);
+  backdrop-filter: blur(14px) saturate(160%);
+  --tw-inset-shadow: inset 0 1px 0 rgb(255 255 255 / 0.22);
+
+  @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+    background-color: var(--popover);
+  }
+
+  @media (prefers-reduced-transparency: reduce) {
+    background-color: var(--popover);
+  }
+}
+
 @layer base {
   /* Text and control sizes are in rem, so this one root size scales them all (see followDynamicType). */
   html {

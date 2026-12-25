@@ -174,6 +174,13 @@ mid-tone content). The lens menu grows out of its corner instead of the circle r
 panel or a parent would hide the page behind the glass. For another glass element, use `useLiquidGlass` and
 `LiquidGlassFilter`.
 
+Every overlay panel is liquid glass too: dialogs, alert dialogs, sheets, drawers, popovers, hover cards, drop-down,
+context and menubar menus, selects, the command palette, the navigation menu panel and toasts. They use the
+`glass-surface` utility: the popover token at 64 % (`--glass-surface-opacity`), blurred by 14 px and saturated, with a
+light rim on top of the panel's own shadow, and the same lens bend in Chromium. Tooltips stay solid, because they are
+small and must stay legible. For another panel, give it `glass-surface` and use `useGlassSurface(ref, style)`, which
+returns the ref, the style and the filter to render inside it.
+
 ## 5. Replace Chakra UI
 
 pargic Studio uses Chakra UI v3 in about 375 files, with its own theme in `src/shared/pargic-theme`. Replace it

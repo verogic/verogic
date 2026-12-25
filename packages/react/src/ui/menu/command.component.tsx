@@ -3,6 +3,7 @@ import { Search } from 'lucide-react'
 import { Dialog as DialogPrimitive } from 'radix-ui'
 import type { ComponentProps, ReactNode } from 'react'
 import { cn } from '../../class-names'
+import { useGlassSurface } from '../liquid-glass'
 import { floatingMotionClassName, overlayClassName } from '../overlay'
 import { menuItemClassName, menuSeparatorClassName, menuShortcutClassName } from './menu.recipe'
 
@@ -30,14 +31,17 @@ export interface CommandDialogProps extends ComponentProps<typeof DialogPrimitiv
  * @returns The palette.
  */
 export function CommandDialog ({ title = 'Search', children, ...props }: CommandDialogProps) {
+  const glass = useGlassSurface<HTMLDivElement>()
+
   return (
     <DialogPrimitive.Root {...props}>
       <DialogPrimitive.Portal>
         <DialogPrimitive.Overlay className={overlayClassName} />
-        <DialogPrimitive.Content className={cn('fixed start-1/2 top-[18%] z-50 w-[calc(100%-2rem)] max-w-xl -translate-x-1/2 overflow-hidden rounded-xl border bg-popover shadow-lg outline-none rtl:translate-x-1/2', floatingMotionClassName)}>
+        <DialogPrimitive.Content ref={glass.ref} style={glass.style} className={cn('fixed start-1/2 top-[18%] z-50 w-[calc(100%-2rem)] max-w-xl -translate-x-1/2 overflow-hidden rounded-xl border glass-surface shadow-lg outline-none rtl:translate-x-1/2', floatingMotionClassName)}>
+          {glass.filter}
           <DialogPrimitive.Title className='sr-only'>{title}</DialogPrimitive.Title>
           <DialogPrimitive.Description className='sr-only'>Type to filter the commands.</DialogPrimitive.Description>
-          <Command>{children}</Command>
+          <Command className='bg-transparent'>{children}</Command>
         </DialogPrimitive.Content>
       </DialogPrimitive.Portal>
     </DialogPrimitive.Root>

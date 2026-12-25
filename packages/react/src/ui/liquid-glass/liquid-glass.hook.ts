@@ -6,8 +6,8 @@ export interface LiquidGlass<T extends HTMLElement> {
   ref:        (element: T | null) => void
   /** The id of the SVG filter that bends the backdrop. */
   filterId:   string
-  /** The size of the glass, once measured. */
-  size?:      { width: number, height: number }
+  /** The size and corner radius of the glass, once measured. */
+  size?:      { width: number, height: number, radius: number }
   /** True where the browser can bend the backdrop with an SVG filter (Chromium) and the person allows transparency. */
   refracting: boolean
 }
@@ -27,15 +27,15 @@ function canRefractBackdrop (): boolean {
 
 /**
  * The state of a liquid glass element: its filter id, its size (kept by a ResizeObserver, because the displacement map
- * must match the box) and whether the browser can refract the backdrop.
+ * must match the box), its corner radius and whether the browser can refract the backdrop.
  *
- * @returns The ref, the filter id, the size and the refraction switch.
+ * @returns The ref, the filter id, the size with the radius and the refraction switch.
  */
 export function useLiquidGlass<T extends HTMLElement> (): LiquidGlass<T> {
   const [element, setElement] = useState<T | null>(null)
   const ref = useCallback((next: T | null) => { setElement(next) }, [])
   const filterId = `liquid-glass-${useId().replaceAll(':', '')}`
-  const [size, setSize] = useState<{ width: number, height: number }>()
+  const [size, setSize] = useState<{ width: number, height: number, radius: number }>()
   const [refracting, setRefracting] = useState(false)
 
   useEffect(() => { setRefracting(canRefractBackdrop()) }, [])
@@ -46,7 +46,8 @@ export function useLiquidGlass<T extends HTMLElement> (): LiquidGlass<T> {
       if (!entry) return
       const { width, height } = entry.contentRect
       const box = element.getBoundingClientRect()
-      setSize({ width: Math.round(box.width || width), height: Math.round(box.height || height) })
+      const radius = Number(getComputedStyle(element).borderTopLeftRadius.replace('px', '')) || 0
+      setSize({ width: Math.round(box.width || width), height: Math.round(box.height || height), radius })
     })
     observer.observe(element)
 

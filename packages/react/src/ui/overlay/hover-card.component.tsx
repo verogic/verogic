@@ -1,6 +1,7 @@
 import { HoverCard as HoverCardPrimitive } from 'radix-ui'
 import type { ComponentProps } from 'react'
 import { cn } from '../../class-names'
+import { useGlassSurface } from '../liquid-glass'
 import { floatingMotionClassName } from './overlay.recipe'
 
 /**
@@ -19,16 +20,23 @@ export const HoverCardTrigger = HoverCardPrimitive.Trigger
  * @param props - Radix HoverCard content props.
  * @returns The card in a portal.
  */
-export function HoverCardContent ({ className, align = 'center', sideOffset = 6, ...props }: ComponentProps<typeof HoverCardPrimitive.Content>) {
+export function HoverCardContent ({ className, align = 'center', sideOffset = 6, ref, style, children, ...props }: ComponentProps<typeof HoverCardPrimitive.Content>) {
+  const glass = useGlassSurface(ref, style)
+
   return (
     <HoverCardPrimitive.Portal>
       <HoverCardPrimitive.Content
         data-slot='hover-card-content'
         align={align}
         sideOffset={sideOffset}
-        className={cn('z-50 w-72 origin-(--radix-hover-card-content-transform-origin) rounded-lg border bg-popover p-4 text-popover-foreground shadow-md outline-none', floatingMotionClassName, className)}
+        className={cn('z-50 w-72 origin-(--radix-hover-card-content-transform-origin) rounded-lg border glass-surface p-4 text-popover-foreground shadow-md outline-none', floatingMotionClassName, className)}
         {...props}
-      />
+        ref={glass.ref}
+        style={glass.style}
+      >
+        {glass.filter}
+        {children}
+      </HoverCardPrimitive.Content>
     </HoverCardPrimitive.Portal>
   )
 }

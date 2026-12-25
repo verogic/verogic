@@ -1,6 +1,6 @@
-/** The panel of a drop-down or context menu: popover colours, medium elevation, 4 px inset; it zooms in from its anchor. */
+/** The panel of a drop-down or context menu: popover glass (`glass-surface`), medium elevation, 4 px inset; it zooms in from its anchor. */
 export const menuContentClassName = [
-  'z-50 min-w-48 overflow-hidden rounded-lg border bg-popover p-1 text-popover-foreground shadow-md',
+  'z-50 min-w-48 overflow-hidden rounded-lg border glass-surface p-1 text-popover-foreground shadow-md',
   'data-[state=open]:animate-zoom-in data-[state=closed]:animate-zoom-out motion-reduce:data-[state=open]:animate-fade-in motion-reduce:data-[state=closed]:animate-fade-out',
 ].join(' ')
 

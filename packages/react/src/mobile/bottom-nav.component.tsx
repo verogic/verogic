@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react'
 import { cn } from '../class-names'
-import { LiquidGlassFilter, useLiquidGlass } from '../ui'
+import { useGlassSurface } from '../ui'
 
 /** A tab of a {@link BottomNav}. */
 export interface BottomNavItem {
@@ -43,12 +43,10 @@ export interface BottomNavProps {
  * @returns The tab bar.
  */
 export function BottomNav ({ items, translucent = false, lens = false, className }: BottomNavProps) {
-  const glass = useLiquidGlass<HTMLElement>()
   const columns = { gridTemplateColumns: `repeat(${items.length}, minmax(0, 1fr))` }
+  const glass = useGlassSurface<HTMLElement>(undefined, columns)
 
   if (lens) {
-    const refracting = glass.refracting && glass.size !== undefined
-
     return (
       <div data-slot='bottom-nav-dock' className={cn('pointer-events-none flex shrink-0 justify-center px-4 pb-[max(env(safe-area-inset-bottom),12px)]', className)}>
         <nav
@@ -56,11 +54,11 @@ export function BottomNav ({ items, translucent = false, lens = false, className
           data-slot='bottom-nav'
           aria-label='Tabs'
           data-lens=''
-          data-refracting={refracting || undefined}
+          data-refracting={glass.filter === null ? undefined : true}
           className='glass-lens pointer-events-auto relative grid w-full max-w-md rounded-full px-1.5 py-1'
-          style={refracting ? { ...columns, backdropFilter: `url(#${glass.filterId}) blur(6px) saturate(150%)` } : columns}
+          style={glass.style}
         >
-          {refracting && glass.size !== undefined && <LiquidGlassFilter id={glass.filterId} width={glass.size.width} height={glass.size.height} />}
+          {glass.filter}
           {items.map((item) => <BottomNavLink key={item.href} item={item} pill />)}
         </nav>
       </div>

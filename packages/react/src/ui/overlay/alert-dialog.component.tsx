@@ -2,6 +2,7 @@ import { AlertDialog as AlertDialogPrimitive } from 'radix-ui'
 import type { ComponentProps } from 'react'
 import { buttonVariants, type ButtonVariants } from '../button'
 import { cn } from '../../class-names'
+import { useGlassSurface } from '../liquid-glass'
 import { floatingMotionClassName, overlayClassName } from './overlay.recipe'
 
 /** The shadcn/ui AlertDialog root: a dialog that needs an answer, such as a delete confirmation. */
@@ -16,15 +17,22 @@ export const AlertDialogTrigger = AlertDialogPrimitive.Trigger
  * @param props - Radix AlertDialog content props.
  * @returns The panel in a portal.
  */
-export function AlertDialogContent ({ className, ...props }: ComponentProps<typeof AlertDialogPrimitive.Content>) {
+export function AlertDialogContent ({ className, ref, style, children, ...props }: ComponentProps<typeof AlertDialogPrimitive.Content>) {
+  const glass = useGlassSurface(ref, style)
+
   return (
     <AlertDialogPrimitive.Portal>
       <AlertDialogPrimitive.Overlay className={overlayClassName} />
       <AlertDialogPrimitive.Content
         data-slot='alert-dialog-content'
-        className={cn('fixed start-1/2 top-1/2 z-50 grid w-[calc(100%-2rem)] max-w-md -translate-x-1/2 -translate-y-1/2 gap-4 rounded-xl border bg-popover p-6 text-popover-foreground shadow-lg outline-none rtl:translate-x-1/2', floatingMotionClassName, className)}
+        className={cn('fixed start-1/2 top-1/2 z-50 grid w-[calc(100%-2rem)] max-w-md -translate-x-1/2 -translate-y-1/2 gap-4 rounded-xl border glass-surface p-6 text-popover-foreground shadow-lg outline-none rtl:translate-x-1/2', floatingMotionClassName, className)}
         {...props}
-      />
+        ref={glass.ref}
+        style={glass.style}
+      >
+        {glass.filter}
+        {children}
+      </AlertDialogPrimitive.Content>
     </AlertDialogPrimitive.Portal>
   )
 }

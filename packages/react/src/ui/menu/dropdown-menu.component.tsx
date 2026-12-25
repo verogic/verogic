@@ -1,6 +1,7 @@
 import { DropdownMenu as DropdownMenuPrimitive } from 'radix-ui'
 import type { ComponentProps } from 'react'
 import { cn } from '../../class-names'
+import { useGlassSurface } from '../liquid-glass'
 import { menuContentClassName, menuItemClassName, menuLabelClassName, menuSeparatorClassName, menuShortcutClassName } from './menu.recipe'
 
 /** The shadcn/ui DropdownMenu root (Radix). */
@@ -21,10 +22,15 @@ export const DropdownMenuRadioGroup = DropdownMenuPrimitive.RadioGroup
  * @param props - Radix DropdownMenu content props.
  * @returns The panel.
  */
-export function DropdownMenuContent ({ className, sideOffset = 6, ...props }: ComponentProps<typeof DropdownMenuPrimitive.Content>) {
+export function DropdownMenuContent ({ className, sideOffset = 6, ref, style, children, ...props }: ComponentProps<typeof DropdownMenuPrimitive.Content>) {
+  const glass = useGlassSurface(ref, style)
+
   return (
     <DropdownMenuPrimitive.Portal>
-      <DropdownMenuPrimitive.Content data-slot='dropdown-menu-content' sideOffset={sideOffset} className={cn(menuContentClassName, 'origin-(--radix-dropdown-menu-content-transform-origin)', className)} {...props} />
+      <DropdownMenuPrimitive.Content data-slot='dropdown-menu-content' sideOffset={sideOffset} className={cn(menuContentClassName, 'origin-(--radix-dropdown-menu-content-transform-origin)', className)} {...props} ref={glass.ref} style={glass.style}>
+        {glass.filter}
+        {children}
+      </DropdownMenuPrimitive.Content>
     </DropdownMenuPrimitive.Portal>
   )
 }

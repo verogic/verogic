@@ -2,6 +2,7 @@ import { X } from 'lucide-react'
 import { Dialog as SheetPrimitive } from 'radix-ui'
 import type { ComponentProps } from 'react'
 import { cn } from '../../class-names'
+import { useGlassSurface } from '../liquid-glass'
 import { overlayClassName, sheetMotionClassName } from './overlay.recipe'
 
 /** The shadcn/ui Sheet root: a dialog that slides in from an edge. */
@@ -38,15 +39,20 @@ export interface SheetContentProps extends ComponentProps<typeof SheetPrimitive.
  * @param props - `side` and Radix Dialog content props.
  * @returns The panel in a portal.
  */
-export function SheetContent ({ className, children, side = 'end', ...props }: SheetContentProps) {
+export function SheetContent ({ className, children, side = 'end', ref, style, ...props }: SheetContentProps) {
+  const glass = useGlassSurface(ref, style)
+
   return (
     <SheetPrimitive.Portal>
       <SheetPrimitive.Overlay className={overlayClassName} />
       <SheetPrimitive.Content
         data-slot='sheet-content'
-        className={cn('fixed z-50 flex flex-col gap-4 bg-popover p-6 text-popover-foreground shadow-lg outline-none', sideClassName[side], sheetMotionClassName[side], className)}
+        className={cn('fixed z-50 flex flex-col gap-4 glass-surface p-6 text-popover-foreground shadow-lg outline-none', sideClassName[side], sheetMotionClassName[side], className)}
         {...props}
+        ref={glass.ref}
+        style={glass.style}
       >
+        {glass.filter}
         {children}
         <SheetPrimitive.Close className='absolute end-4 top-4 cursor-pointer rounded-sm text-muted-foreground outline-none hover:text-foreground focus-visible:ring-2 focus-visible:ring-ring'>
           <X className='size-4' aria-hidden='true' />

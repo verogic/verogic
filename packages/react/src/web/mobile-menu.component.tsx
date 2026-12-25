@@ -1,7 +1,7 @@
 import { Dialog as DialogPrimitive } from 'radix-ui'
 import { type CSSProperties, type ReactNode, useEffect, useRef, useState } from 'react'
 import { cn } from '../class-names'
-import { Button, LiquidGlassFilter, MenuIcon, useLiquidGlass } from '../ui'
+import { Button, MenuIcon, useGlassSurface } from '../ui'
 
 /** The layer behind the open menu: it blurs and washes out the page. */
 const backdropClassName = [
@@ -48,9 +48,6 @@ const PANEL_MAX_VW = 0.86
 /** How far the panel's shadow reaches past its edge, so the reveal circle does not cut it off. */
 const SHADOW_PX = 64
 
-/** The corner radius of the lens panel, in pixels: the rounded-[28px] class of the panel. */
-const LENS_RADIUS_PX = 28
-
 /** Where the toggle is on screen when the menu opens. */
 interface ToggleBox {
   left:   number
@@ -70,8 +67,8 @@ interface ToggleBox {
  * @returns The toggle, and the menu while it is open.
  */
 export function MobileMenu ({ links, actions, label = 'Main', className, separators = false, lens = false }: MobileMenuProps) {
-  const glass = useLiquidGlass<HTMLDivElement>()
-  const refracting = lens && glass.refracting && glass.size !== undefined
+  const glass = useGlassSurface<HTMLDivElement>()
+  const refracting = lens && glass.filter !== null
   const [open, setOpen] = useState(false)
   const [toggle, setToggle] = useState<ToggleBox>()
   // True from the open until the close animation ends. The page's toggle hides its own icon all that time, so only
@@ -137,7 +134,7 @@ export function MobileMenu ({ links, actions, label = 'Main', className, separat
               ref={lens ? glass.ref : undefined}
               data-lens={lens ? '' : undefined}
               data-refracting={refracting || undefined}
-              style={refracting ? { backdropFilter: `url(#${glass.filterId}) blur(6px) saturate(150%)` } : undefined}
+              style={refracting ? glass.style : undefined}
               className={cn(
                 'pointer-events-auto absolute flex flex-col gap-1 overflow-y-auto overscroll-contain px-5 pt-14 pb-8 text-popover-foreground',
                 lens
@@ -145,7 +142,7 @@ export function MobileMenu ({ links, actions, label = 'Main', className, separat
                   : 'inset-y-0 end-0 w-[min(340px,86vw)] border-s bg-popover shadow-[0_0_1px_rgb(20_18_26/0.4),-12px_16px_36px_rgb(20_18_26/0.4)] dark:shadow-[0_0_1px_rgb(255_255_255/0.45),-12px_16px_36px_rgb(0_0_0/0.7)]',
               )}
             >
-              {refracting && glass.size !== undefined && <LiquidGlassFilter id={glass.filterId} width={glass.size.width} height={glass.size.height} radius={LENS_RADIUS_PX} />}
+              {refracting && glass.filter}
               <nav aria-label={label} className={cn('flex flex-col', separators ? 'divide-y divide-border' : 'gap-px')}>
                 {links.map((link, index) => (
                   <a
