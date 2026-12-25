@@ -51,10 +51,11 @@ export const Tabs: Story = { render: () => <div className='w-[390px]'><BottomNav
  * @param props - `lens` for the floating liquid glass pill.
  * @returns The phone with the feed and the bar.
  */
-function GlassTabs ({ lens = false }: { lens?: boolean }) {
+function GlassTabs ({ lens = false, edge = false }: { lens?: boolean, edge?: boolean }) {
   return (
     <Phone>
       <div className='relative min-h-0 flex-1'>
+        {edge && <header className='glass-edge absolute inset-x-0 top-0 z-10 flex h-14 items-center justify-center border-b text-[15px] font-semibold'>Timeline</header>}
         <div className='flex h-full flex-col gap-3 overflow-y-auto px-4 pt-14 pb-[calc(4rem+env(safe-area-inset-bottom))]'>
           <span className='type-display text-[32px]'>Timeline</span>
           {HUE_CARDS.map((card) => (
@@ -90,6 +91,31 @@ export const LensTabs: Story = { parameters: { layout: 'centered' }, render: () 
 
 /** The liquid glass pill in the dark scheme. */
 export const LensTabsDark: Story = { parameters: { layout: 'centered' }, globals: { theme: 'dark' }, render: () => <GlassTabs lens /> }
+
+/** The iOS scroll edge: a top bar with no border whose glass fades out below it, over the feed, with the lens pill. */
+export const ScrollEdge: Story = { parameters: { layout: 'centered' }, render: () => <GlassTabs lens edge /> }
+
+/** Android: the Material navigation bar, and a top bar that turns tonal once the feed scrolls under it. */
+export const MaterialBars: Story = {
+  parameters: { layout: 'centered' },
+  render:     () => (
+    <Phone>
+      <div className='flex min-h-0 flex-1 flex-col'>
+        <div className='min-h-0 flex-1 overflow-y-auto'>
+          <header className='bar-tonal sticky top-0 z-10 flex h-16 items-center px-4 text-[22px]'>Timeline</header>
+          <div className='flex flex-col gap-3 px-4 pb-4'>
+            {HUE_CARDS.map((card) => (
+              <div key={card.title} className={`flex h-28 shrink-0 flex-col justify-end rounded-2xl p-4 ${card.className}`}>
+                <span className='text-[15px] font-semibold'>{card.title}</span>
+              </div>
+            ))}
+          </div>
+        </div>
+        <BottomNav items={TABS} material />
+      </div>
+    </Phone>
+  ),
+}
 
 /** The recording card, in each state. */
 export const Recording: Story = {

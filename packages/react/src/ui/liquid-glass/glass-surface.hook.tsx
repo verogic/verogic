@@ -34,7 +34,7 @@ export function useGlassSurface<T extends HTMLElement> (forwarded?: Ref<T>, styl
 
   return {
     ref,
-    style:  { ...style, backdropFilter: `url(#${glass.filterId}) blur(6px) saturate(150%)` },
+    style:  { ...style, backdropFilter: `url(#${glass.filterId}) blur(4px) saturate(180%) brightness(1.05)` },
     filter: <LiquidGlassFilter id={glass.filterId} width={glass.size.width} height={glass.size.height} radius={glass.size.radius} />,
   }
 }

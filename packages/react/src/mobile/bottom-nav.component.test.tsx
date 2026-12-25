@@ -40,4 +40,14 @@ describe('BottomNav', () => {
     expect(nav.querySelector('filter')).toBeNull()
     expect(screen.getByRole('link', { name: 'Today' })).toHaveAttribute('aria-current', 'page')
   })
+
+  it('draws the Material navigation bar on a tonal surface, with a pill behind the current icon', () => {
+    render(<BottomNav items={[{ label: 'Today', href: '/today', icon: null, current: true }]} material />)
+
+    const nav = screen.getByRole('navigation')
+
+    expect(nav).toHaveClass('bg-surface-container')
+    expect(nav).not.toHaveClass('border-t')
+    expect(screen.getByRole('link', { name: 'Today' }).firstElementChild).toHaveClass('group-aria-[current=page]:bg-brand-soft')
+  })
 })
