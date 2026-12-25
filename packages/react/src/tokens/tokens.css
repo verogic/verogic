@@ -1059,19 +1059,22 @@
 }
 
 /*
- * Liquid glass for a floating pill (BottomNav lens): the background token at --glass-lens-opacity (36 %), blurred by
- * 14 px and saturated behind, with a light rim and a shadow. BottomNav adds the lens bend in Chromium as an inline
- * backdrop-filter. At 36 % labels can fall below WCAG AA over busy content: raise --glass-lens-opacity (70 % keeps AA
+ * Liquid glass for a floating pill (BottomNav lens), close to iOS Liquid Glass: the background token at
+ * --glass-lens-opacity (32 %), a light 6 px blur with more colour and light behind, a bright rim that is strongest at
+ * the top-left and bottom-right edges, and a soft shadow. BottomNav adds the lens bend in Chromium as an inline
+ * backdrop-filter. At 32 % labels can fall below WCAG AA over busy content: raise --glass-lens-opacity (70 % keeps AA
  * over mid-tone content). With reduced transparency, or without backdrop-filter, the pill is solid.
  */
 @utility glass-lens {
-  background-color: color-mix(in srgb, var(--background) var(--glass-lens-opacity, 36%), transparent);
-  -webkit-backdrop-filter: blur(14px) saturate(160%);
-  backdrop-filter: blur(14px) saturate(160%);
+  background-color: color-mix(in srgb, var(--background) var(--glass-lens-opacity, 32%), transparent);
+  -webkit-backdrop-filter: blur(6px) saturate(180%) brightness(1.05);
+  backdrop-filter: blur(6px) saturate(180%) brightness(1.05);
   box-shadow:
-    inset 0 1px 0 rgb(255 255 255 / 0.28),
-    inset 0 -1px 0 rgb(255 255 255 / 0.08),
-    0 12px 32px rgb(0 0 0 / var(--glass-lens-shadow, 0.35));
+    inset 1px 1px 0 rgb(255 255 255 / 0.6),
+    inset -1px -1px 0 rgb(255 255 255 / 0.3),
+    inset 0 0 12px rgb(255 255 255 / 0.12),
+    0 0 0 0.5px rgb(0 0 0 / 0.08),
+    0 8px 28px rgb(0 0 0 / var(--glass-lens-shadow, 0.18));
 
   @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
     background-color: var(--background);
@@ -1085,7 +1088,7 @@
 /*
  * Liquid glass for overlay panels (dialogs, sheets, drawers, popovers, hover cards, menus, selects, the command palette,
  * the navigation menu and toasts): the popover token at --glass-surface-opacity (64 %), blurred by 14 px and saturated
- * behind, with a light rim on top of the panel's own shadow. In Chromium the panels also bend the backdrop at the rim
+ * behind, with a bright rim (strongest at the top-left and bottom-right) on top of the panel's own shadow. In Chromium the panels also bend the backdrop at the rim
  * (useGlassSurface). Over a modal's scrim the text keeps its contrast; for panels over busy content, raise
  * --glass-surface-opacity. With reduced transparency, or without backdrop-filter, the panel is solid.
  */
@@ -1093,7 +1096,7 @@
   background-color: color-mix(in srgb, var(--popover) var(--glass-surface-opacity, 64%), transparent);
   -webkit-backdrop-filter: blur(14px) saturate(160%);
   backdrop-filter: blur(14px) saturate(160%);
-  --tw-inset-shadow: inset 0 1px 0 rgb(255 255 255 / 0.22);
+  --tw-inset-shadow: inset 1px 1px 0 rgb(255 255 255 / 0.4), inset -1px -1px 0 rgb(255 255 255 / 0.15);
 
   @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
     background-color: var(--popover);
@@ -1101,6 +1104,49 @@
 
   @media (prefers-reduced-transparency: reduce) {
     background-color: var(--popover);
+  }
+}
+
+/*
+ * The iOS scroll edge for a top bar that content scrolls under: no border, and a glass layer that reaches 24 px below
+ * the bar and fades out, so the content blurs softly into the bar. Give the bar `sticky top-0` (or `fixed`) and a z-index.
+ * In a home-screen web app with `viewport-fit=cover` and the `black-translucent` status bar, add
+ * `pt-[env(safe-area-inset-top)]` and the bar's height to that padding: the glass then also covers the status bar.
+ * With reduced transparency, or without backdrop-filter, the bar is solid and keeps a border.
+ */
+@utility glass-edge {
+  isolation: isolate;
+  border-bottom-color: transparent;
+
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0 0 -24px;
+    z-index: -1;
+    pointer-events: none;
+    background: linear-gradient(to bottom, color-mix(in srgb, var(--background) var(--glass-bar-opacity, 70%), transparent) calc(100% - 24px), transparent);
+    -webkit-backdrop-filter: blur(var(--glass-bar-blur, 10px)) saturate(180%);
+    backdrop-filter: blur(var(--glass-bar-blur, 10px)) saturate(180%);
+    -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - 24px), transparent);
+    mask-image: linear-gradient(to bottom, #000 calc(100% - 24px), transparent);
+  }
+
+  @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+    background-color: var(--background);
+    border-bottom-color: var(--border);
+
+    &::before {
+      content: none;
+    }
+  }
+
+  @media (prefers-reduced-transparency: reduce) {
+    background-color: var(--background);
+    border-bottom-color: var(--border);
+
+    &::before {
+      content: none;
+    }
   }
 }
 

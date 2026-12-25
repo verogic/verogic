@@ -27,7 +27,7 @@ export function displacementMapUrl ({ width, height, radius, bevel }: Displaceme
     '<defs>' +
     '<linearGradient id="x" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#000"/><stop offset="1" stop-color="#f00"/></linearGradient>' +
     '<linearGradient id="y" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#000"/><stop offset="1" stop-color="#0f0"/></linearGradient>' +
-    `<filter id="b"><feGaussianBlur stdDeviation="${inset / 2}"/></filter>` +
+    `<filter id="b"><feGaussianBlur stdDeviation="${inset / 3}"/></filter>` +
     '</defs>' +
     `<rect width="${w}" height="${h}" fill="#000"/>` +
     `<rect width="${w}" height="${h}" fill="url(#x)"/>` +

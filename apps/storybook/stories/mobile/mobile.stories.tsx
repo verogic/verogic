@@ -51,10 +51,11 @@ export const Tabs: Story = { render: () => <div className='w-[390px]'><BottomNav
  * @param props - `lens` for the floating liquid glass pill.
  * @returns The phone with the feed and the bar.
  */
-function GlassTabs ({ lens = false }: { lens?: boolean }) {
+function GlassTabs ({ lens = false, edge = false }: { lens?: boolean, edge?: boolean }) {
   return (
     <Phone>
       <div className='relative min-h-0 flex-1'>
+        {edge && <header className='glass-edge absolute inset-x-0 top-0 z-10 flex h-14 items-center justify-center border-b text-[15px] font-semibold'>Timeline</header>}
         <div className='flex h-full flex-col gap-3 overflow-y-auto px-4 pt-14 pb-[calc(4rem+env(safe-area-inset-bottom))]'>
           <span className='type-display text-[32px]'>Timeline</span>
           {HUE_CARDS.map((card) => (
@@ -90,6 +91,9 @@ export const LensTabs: Story = { parameters: { layout: 'centered' }, render: () 
 
 /** The liquid glass pill in the dark scheme. */
 export const LensTabsDark: Story = { parameters: { layout: 'centered' }, globals: { theme: 'dark' }, render: () => <GlassTabs lens /> }
+
+/** The iOS scroll edge: a top bar with no border whose glass fades out below it, over the feed, with the lens pill. */
+export const ScrollEdge: Story = { parameters: { layout: 'centered' }, render: () => <GlassTabs lens edge /> }
 
 /** The recording card, in each state. */
 export const Recording: Story = {

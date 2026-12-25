@@ -163,13 +163,14 @@ The content must scroll under the bar:
 ### Liquid glass
 
 `BottomNav` takes `lens`, and `MobileMenu` takes `lens` (`SiteHeader` passes it as `menuLens`). The tab bar becomes a
-floating pill, and the menu a floating panel, of liquid glass like iOS: the background token at 36 %
-(`--glass-lens-opacity`), blurred by 14 px and saturated behind, with a light rim and a shadow (`--glass-lens-shadow`).
-In Chromium the rim also bends what is behind it, like a lens: an SVG displacement map made to the element's size, in
+floating pill, and the menu a floating panel, of liquid glass like iOS: the background token at 32 %
+(`--glass-lens-opacity`), a light 6 px blur with more colour and light behind, a bright rim that is strongest at the
+top-left and bottom-right edges, and a soft shadow (`--glass-lens-shadow`). In Chromium the rim also bends what is
+behind it, like a lens, and splits the colours a little there: an SVG displacement map made to the element's size, in
 `backdrop-filter`. Safari and Firefox show the same glass without the bend. With reduced transparency in the system,
 or without `backdrop-filter`, the glass is solid.
 
-At 36 % the labels can fall below WCAG AA over busy content. Raise `--glass-lens-opacity` (70 % keeps AA over
+At 32 % the labels can fall below WCAG AA over busy content. Raise `--glass-lens-opacity` (70 % keeps AA over
 mid-tone content). The lens menu grows out of its corner instead of the circle reveal, because a clip path on the
 panel or a parent would hide the page behind the glass. For another glass element, use `useLiquidGlass` and
 `LiquidGlassFilter`.
@@ -177,9 +178,18 @@ panel or a parent would hide the page behind the glass. For another glass elemen
 Every overlay panel is liquid glass too: dialogs, alert dialogs, sheets, drawers, popovers, hover cards, drop-down,
 context and menubar menus, selects, the command palette, the navigation menu panel and toasts. They use the
 `glass-surface` utility: the popover token at 64 % (`--glass-surface-opacity`), blurred by 14 px and saturated, with a
-light rim on top of the panel's own shadow, and the same lens bend in Chromium. Tooltips stay solid, because they are
+bright rim on top of the panel's own shadow, and the same lens bend in Chromium. Tooltips stay solid, because they are
 small and must stay legible. For another panel, give it `glass-surface` and use `useGlassSurface(ref, style)`, which
 returns the ref, the style and the filter to render inside it.
+
+For a top bar that content scrolls under, `glass-edge` draws the iOS scroll edge: no border, and glass that reaches
+24 px below the bar and fades out, so the content blurs softly into the bar. To let that glass also cover the status
+bar in a home-screen web app:
+
+1. Add `viewport-fit=cover` to the viewport meta tag.
+2. Add `<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />`.
+3. Give the bar `pt-[env(safe-area-inset-top)]` and add the inset to its height, for example
+   `h-[calc(3.5rem+env(safe-area-inset-top))]`.
 
 ## 5. Replace Chakra UI
 
