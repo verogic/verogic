@@ -1,6 +1,7 @@
 import type { ComponentProps } from 'react'
 import { Drawer as DrawerPrimitive } from 'vaul'
 import { cn } from '../../class-names'
+import { useGlassSurface } from '../liquid-glass'
 import { overlayClassName } from './overlay.recipe'
 
 /** The shadcn/ui Drawer root (vaul): a bottom sheet the user can drag down to close. */
@@ -18,15 +19,20 @@ export const DrawerClose = DrawerPrimitive.Close
  * @param props - vaul content props.
  * @returns The sheet in a portal.
  */
-export function DrawerContent ({ className, children, ...props }: ComponentProps<typeof DrawerPrimitive.Content>) {
+export function DrawerContent ({ className, children, ref, style, ...props }: ComponentProps<typeof DrawerPrimitive.Content>) {
+  const glass = useGlassSurface(ref, style)
+
   return (
     <DrawerPrimitive.Portal>
       <DrawerPrimitive.Overlay className={overlayClassName} />
       <DrawerPrimitive.Content
         data-slot='drawer-content'
-        className={cn('fixed inset-x-0 bottom-0 z-50 flex max-h-[85vh] flex-col gap-3.5 rounded-t-3xl border-t bg-popover px-5 pt-2.5 pb-8 text-popover-foreground outline-none', className)}
+        className={cn('fixed inset-x-0 bottom-0 z-50 flex max-h-[85vh] flex-col gap-3.5 rounded-t-3xl border-t glass-surface px-5 pt-2.5 pb-8 text-popover-foreground outline-none', className)}
         {...props}
+        ref={glass.ref}
+        style={glass.style}
       >
+        {glass.filter}
         <div aria-hidden='true' className='mx-auto h-[5px] w-10 shrink-0 rounded-full bg-input' />
         {children}
       </DrawerPrimitive.Content>

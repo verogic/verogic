@@ -14,7 +14,7 @@ export function Toaster (props: ComponentProps<typeof Sonner>) {
       className='toaster group'
       toastOptions={{
         classNames: {
-          toast:       'group flex w-[360px] items-start gap-3 rounded-lg border bg-popover px-4 py-3.5 font-sans text-popover-foreground shadow-lg',
+          toast:       'group flex w-[360px] items-start gap-3 rounded-lg border glass-surface px-4 py-3.5 font-sans text-popover-foreground shadow-lg',
           title:       'text-[0.9375rem] font-semibold',
           description: 'text-[0.8125rem] text-muted-foreground',
           success:     '[&_[data-icon]]:text-success',

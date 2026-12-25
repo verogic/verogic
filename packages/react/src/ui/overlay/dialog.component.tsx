@@ -2,6 +2,7 @@ import { X } from 'lucide-react'
 import { Dialog as DialogPrimitive } from 'radix-ui'
 import type { ComponentProps } from 'react'
 import { cn } from '../../class-names'
+import { useGlassSurface } from '../liquid-glass'
 import { floatingMotionClassName, overlayClassName } from './overlay.recipe'
 
 /** The shadcn/ui Dialog root (Radix). */
@@ -25,15 +26,20 @@ export interface DialogContentProps extends ComponentProps<typeof DialogPrimitiv
  * @param props - `showClose` and Radix Dialog content props.
  * @returns The dialog panel in a portal.
  */
-export function DialogContent ({ className, children, showClose = true, ...props }: DialogContentProps) {
+export function DialogContent ({ className, children, showClose = true, ref, style, ...props }: DialogContentProps) {
+  const glass = useGlassSurface(ref, style)
+
   return (
     <DialogPrimitive.Portal>
       <DialogPrimitive.Overlay className={overlayClassName} />
       <DialogPrimitive.Content
         data-slot='dialog-content'
-        className={cn('fixed start-1/2 top-1/2 z-50 grid w-[calc(100%-2rem)] max-w-lg -translate-x-1/2 -translate-y-1/2 gap-4 rounded-xl border bg-popover p-6 text-popover-foreground shadow-lg outline-none rtl:translate-x-1/2', floatingMotionClassName, className)}
+        className={cn('fixed start-1/2 top-1/2 z-50 grid w-[calc(100%-2rem)] max-w-lg -translate-x-1/2 -translate-y-1/2 gap-4 rounded-xl border glass-surface p-6 text-popover-foreground shadow-lg outline-none rtl:translate-x-1/2', floatingMotionClassName, className)}
         {...props}
+        ref={glass.ref}
+        style={glass.style}
       >
+        {glass.filter}
         {children}
         {showClose && (
           <DialogPrimitive.Close className='absolute end-4 top-4 cursor-pointer rounded-sm text-muted-foreground outline-none hover:text-foreground focus-visible:ring-2 focus-visible:ring-ring'>

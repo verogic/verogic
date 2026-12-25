@@ -26,7 +26,7 @@ const viewportClassName = [
   // Layout: Radix measures the open content and sets the viewport size.
   'relative mt-2 h-(--radix-navigation-menu-viewport-height) w-full overflow-hidden md:w-(--radix-navigation-menu-viewport-width)',
   // Colour and elevation.
-  'rounded-xl border bg-popover text-popover-foreground shadow-lg',
+  'rounded-xl border glass-surface text-popover-foreground shadow-lg',
   // Motion: the size follows the content, and the panel drops in from the top.
   'origin-top transition-[width,height] duration-200 data-[state=open]:animate-drop-in data-[state=closed]:animate-drop-out',
   'motion-reduce:transition-none motion-reduce:data-[state=open]:animate-fade-in motion-reduce:data-[state=closed]:animate-fade-out',

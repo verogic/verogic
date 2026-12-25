@@ -2,6 +2,7 @@ import { Check, ChevronDown } from 'lucide-react'
 import { Select as SelectPrimitive } from 'radix-ui'
 import type { ComponentProps } from 'react'
 import { cn } from '../../class-names'
+import { useGlassSurface } from '../liquid-glass'
 import { controlClassName } from './control.recipe'
 import { useFieldControl } from './field-control.hook'
 
@@ -42,20 +43,25 @@ export function SelectTrigger ({ className, children, ...props }: ComponentProps
  * @param props - Radix Select content props.
  * @returns The list.
  */
-export function SelectContent ({ className, children, position = 'popper', ...props }: ComponentProps<typeof SelectPrimitive.Content>) {
+export function SelectContent ({ className, children, position = 'popper', ref, style, ...props }: ComponentProps<typeof SelectPrimitive.Content>) {
+  const glass = useGlassSurface(ref, style)
+
   return (
     <SelectPrimitive.Portal>
       <SelectPrimitive.Content
         data-slot='select-content'
         position={position}
         className={cn(
-          'relative z-50 max-h-(--radix-select-content-available-height) min-w-32 origin-(--radix-select-content-transform-origin) overflow-hidden rounded-lg border bg-popover text-popover-foreground shadow-md',
+          'relative z-50 max-h-(--radix-select-content-available-height) min-w-32 origin-(--radix-select-content-transform-origin) overflow-hidden rounded-lg border glass-surface text-popover-foreground shadow-md',
           'data-[state=open]:animate-zoom-in data-[state=closed]:animate-zoom-out motion-reduce:data-[state=open]:animate-fade-in motion-reduce:data-[state=closed]:animate-fade-out',
           position === 'popper' && 'w-full min-w-(--radix-select-trigger-width) data-[side=bottom]:translate-y-1 data-[side=top]:-translate-y-1',
           className,
         )}
         {...props}
+        ref={glass.ref}
+        style={glass.style}
       >
+        {glass.filter}
         <SelectPrimitive.Viewport className='p-1'>{children}</SelectPrimitive.Viewport>
       </SelectPrimitive.Content>
     </SelectPrimitive.Portal>

@@ -1,7 +1,7 @@
 import { Dialog as DialogPrimitive } from 'radix-ui'
 import { type CSSProperties, type ReactNode, useEffect, useRef, useState } from 'react'
 import { cn } from '../class-names'
-import { Button, MenuIcon } from '../ui'
+import { Button, MenuIcon, useGlassSurface } from '../ui'
 
 /** The layer behind the open menu: it blurs and washes out the page. */
 const backdropClassName = [
@@ -29,6 +29,13 @@ export interface MobileMenuProps {
   className?:  string
   /** Draw a thin line between the links. Default false. */
   separators?: boolean
+  /**
+   * A floating panel of liquid glass, like iOS: the page shows through the panel, blurred, and in Chromium the rim
+   * bends it like a lens. The panel grows out of the corner and fades, in place of the circle reveal, because a clip
+   * path would hide what is behind the glass. With reduced transparency, or without backdrop-filter, it is solid.
+   * Default false.
+   */
+  lens?:       boolean
 }
 
 /** How long the menu takes to close: the hold animation of its content (menu-hold, 400 ms). */
@@ -54,10 +61,14 @@ interface ToggleBox {
  * grey, and the links fade in one after another. The toggle twirls into an X and back. With reduced motion, the
  * panel and the backdrop only fade.
  *
- * @param props - Links, actions, the navigation label, the toggle's classes and the separators option.
+ * With `lens`, the panel floats as liquid glass and grows out of the corner instead.
+ *
+ * @param props - Links, actions, the navigation label, the toggle's classes, the separators option and the lens switch.
  * @returns The toggle, and the menu while it is open.
  */
-export function MobileMenu ({ links, actions, label = 'Main', className, separators = false }: MobileMenuProps) {
+export function MobileMenu ({ links, actions, label = 'Main', className, separators = false, lens = false }: MobileMenuProps) {
+  const glass = useGlassSurface<HTMLDivElement>()
+  const refracting = lens && glass.filter !== null
   const [open, setOpen] = useState(false)
   const [toggle, setToggle] = useState<ToggleBox>()
   // True from the open until the close animation ends. The page's toggle hides its own icon all that time, so only
@@ -114,11 +125,24 @@ export function MobileMenu ({ links, actions, label = 'Main', className, separat
           <DialogPrimitive.Title className='sr-only'>Menu</DialogPrimitive.Title>
           <div
             className={cn(
-              'fixed inset-0 animate-menu-reveal group-data-[state=closed]/menu:animate-menu-conceal',
-              'motion-reduce:animate-fade-in motion-reduce:group-data-[state=closed]/menu:animate-fade-out',
+              'fixed inset-0',
+              !lens && 'animate-menu-reveal group-data-[state=closed]/menu:animate-menu-conceal',
+              !lens && 'motion-reduce:animate-fade-in motion-reduce:group-data-[state=closed]/menu:animate-fade-out',
             )}
           >
-            <div className='pointer-events-auto absolute inset-y-0 end-0 flex w-[min(340px,86vw)] flex-col gap-1 overflow-y-auto overscroll-contain border-s bg-popover px-5 pt-14 pb-8 text-popover-foreground shadow-[0_0_1px_rgb(20_18_26/0.4),-12px_16px_36px_rgb(20_18_26/0.4)] dark:shadow-[0_0_1px_rgb(255_255_255/0.45),-12px_16px_36px_rgb(0_0_0/0.7)]'>
+            <div
+              ref={lens ? glass.ref : undefined}
+              data-lens={lens ? '' : undefined}
+              data-refracting={refracting || undefined}
+              style={refracting ? glass.style : undefined}
+              className={cn(
+                'pointer-events-auto absolute flex flex-col gap-1 overflow-y-auto overscroll-contain px-5 pt-14 pb-8 text-popover-foreground',
+                lens
+                  ? 'glass-lens end-2 top-2 max-h-[calc(100dvh-1rem)] w-[min(340px,calc(100vw-1rem))] origin-top-right animate-lens-in rounded-[28px] group-data-[state=closed]/menu:animate-lens-out motion-reduce:animate-fade-in motion-reduce:group-data-[state=closed]/menu:animate-fade-out'
+                  : 'inset-y-0 end-0 w-[min(340px,86vw)] border-s bg-popover shadow-[0_0_1px_rgb(20_18_26/0.4),-12px_16px_36px_rgb(20_18_26/0.4)] dark:shadow-[0_0_1px_rgb(255_255_255/0.45),-12px_16px_36px_rgb(0_0_0/0.7)]',
+              )}
+            >
+              {refracting && glass.filter}
               <nav aria-label={label} className={cn('flex flex-col', separators ? 'divide-y divide-border' : 'gap-px')}>
                 {links.map((link, index) => (
                   <a

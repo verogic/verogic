@@ -28,4 +28,16 @@ describe('BottomNav', () => {
     expect(screen.getByRole('navigation')).toHaveClass('glass-bar')
     expect(screen.getByRole('navigation')).not.toHaveClass('bg-background')
   })
+
+  it('floats as a lens pill without the refraction filter where the browser cannot draw it', () => {
+    render(<BottomNav items={[{ label: 'Today', href: '/today', icon: null, current: true }]} lens translucent />)
+
+    const nav = screen.getByRole('navigation')
+
+    expect(nav).toHaveClass('glass-lens', 'rounded-full')
+    expect(nav).not.toHaveClass('glass-bar')
+    expect(nav).not.toHaveAttribute('data-refracting')
+    expect(nav.querySelector('filter')).toBeNull()
+    expect(screen.getByRole('link', { name: 'Today' })).toHaveAttribute('aria-current', 'page')
+  })
 })

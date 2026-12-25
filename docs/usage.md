@@ -160,6 +160,27 @@ The content must scroll under the bar:
 <BottomNav items={tabs} translucent className='fixed inset-x-0 bottom-0' />
 ```
 
+### Liquid glass
+
+`BottomNav` takes `lens`, and `MobileMenu` takes `lens` (`SiteHeader` passes it as `menuLens`). The tab bar becomes a
+floating pill, and the menu a floating panel, of liquid glass like iOS: the background token at 36 %
+(`--glass-lens-opacity`), blurred by 14 px and saturated behind, with a light rim and a shadow (`--glass-lens-shadow`).
+In Chromium the rim also bends what is behind it, like a lens: an SVG displacement map made to the element's size, in
+`backdrop-filter`. Safari and Firefox show the same glass without the bend. With reduced transparency in the system,
+or without `backdrop-filter`, the glass is solid.
+
+At 36 % the labels can fall below WCAG AA over busy content. Raise `--glass-lens-opacity` (70 % keeps AA over
+mid-tone content). The lens menu grows out of its corner instead of the circle reveal, because a clip path on the
+panel or a parent would hide the page behind the glass. For another glass element, use `useLiquidGlass` and
+`LiquidGlassFilter`.
+
+Every overlay panel is liquid glass too: dialogs, alert dialogs, sheets, drawers, popovers, hover cards, drop-down,
+context and menubar menus, selects, the command palette, the navigation menu panel and toasts. They use the
+`glass-surface` utility: the popover token at 64 % (`--glass-surface-opacity`), blurred by 14 px and saturated, with a
+light rim on top of the panel's own shadow, and the same lens bend in Chromium. Tooltips stay solid, because they are
+small and must stay legible. For another panel, give it `glass-surface` and use `useGlassSurface(ref, style)`, which
+returns the ref, the style and the filter to render inside it.
+
 ## 5. Replace Chakra UI
 
 pargic Studio uses Chakra UI v3 in about 375 files, with its own theme in `src/shared/pargic-theme`. Replace it

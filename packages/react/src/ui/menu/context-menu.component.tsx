@@ -1,6 +1,7 @@
 import { ContextMenu as ContextMenuPrimitive } from 'radix-ui'
 import type { ComponentProps } from 'react'
 import { cn } from '../../class-names'
+import { useGlassSurface } from '../liquid-glass'
 import { menuContentClassName, menuItemClassName, menuSeparatorClassName, menuShortcutClassName } from './menu.recipe'
 
 /** The shadcn/ui ContextMenu root: the right-click menu of apps and desktop. */
@@ -15,10 +16,15 @@ export const ContextMenuTrigger = ContextMenuPrimitive.Trigger
  * @param props - Radix ContextMenu content props.
  * @returns The panel.
  */
-export function ContextMenuContent ({ className, ...props }: ComponentProps<typeof ContextMenuPrimitive.Content>) {
+export function ContextMenuContent ({ className, ref, style, children, ...props }: ComponentProps<typeof ContextMenuPrimitive.Content>) {
+  const glass = useGlassSurface(ref, style)
+
   return (
     <ContextMenuPrimitive.Portal>
-      <ContextMenuPrimitive.Content data-slot='context-menu-content' className={cn(menuContentClassName, 'origin-(--radix-context-menu-content-transform-origin)', className)} {...props} />
+      <ContextMenuPrimitive.Content data-slot='context-menu-content' className={cn(menuContentClassName, 'origin-(--radix-context-menu-content-transform-origin)', className)} {...props} ref={glass.ref} style={glass.style}>
+        {glass.filter}
+        {children}
+      </ContextMenuPrimitive.Content>
     </ContextMenuPrimitive.Portal>
   )
 }

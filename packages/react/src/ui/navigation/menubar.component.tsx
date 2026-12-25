@@ -1,6 +1,7 @@
 import { Menubar as MenubarPrimitive } from 'radix-ui'
 import type { ComponentProps } from 'react'
 import { cn } from '../../class-names'
+import { useGlassSurface } from '../liquid-glass'
 import { menuContentClassName, menuSeparatorClassName } from '../menu'
 
 /**
@@ -38,7 +39,9 @@ export function MenubarTrigger ({ className, ...props }: ComponentProps<typeof M
  * @param props - Radix Menubar content props.
  * @returns The menu panel.
  */
-export function MenubarContent ({ className, align = 'start', sideOffset = 6, ...props }: ComponentProps<typeof MenubarPrimitive.Content>) {
+export function MenubarContent ({ className, align = 'start', sideOffset = 6, ref, style, children, ...props }: ComponentProps<typeof MenubarPrimitive.Content>) {
+  const glass = useGlassSurface(ref, style)
+
   return (
     <MenubarPrimitive.Portal>
       <MenubarPrimitive.Content
@@ -47,7 +50,12 @@ export function MenubarContent ({ className, align = 'start', sideOffset = 6, ..
         sideOffset={sideOffset}
         className={cn(menuContentClassName, 'origin-(--radix-menubar-content-transform-origin)', className)}
         {...props}
-      />
+        ref={glass.ref}
+        style={glass.style}
+      >
+        {glass.filter}
+        {children}
+      </MenubarPrimitive.Content>
     </MenubarPrimitive.Portal>
   )
 }
