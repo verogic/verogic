@@ -37,6 +37,8 @@ export interface SiteHeaderProps {
   className?:      string
   /** Draw a thin line between the links of the mobile menu. Default false. */
   menuSeparators?: boolean
+  /** Show the mobile menu as a floating panel of liquid glass (MobileMenu `lens`). Default false. */
+  menuLens?:       boolean
 }
 
 /**
@@ -46,7 +48,7 @@ export interface SiteHeaderProps {
  * @param props - Navigation, actions, brand and the mobile menu's separators option.
  * @returns The header.
  */
-export function SiteHeader ({ nav, actions, brand, className, menuSeparators }: SiteHeaderProps) {
+export function SiteHeader ({ nav, actions, brand, className, menuSeparators, menuLens }: SiteHeaderProps) {
   const home = brand ?? (
     <a href='/' className='flex items-center gap-2 no-underline' aria-label='verogic home'>
       <ProductLogo product='verogic' alt='' className='size-7' />
@@ -91,6 +93,7 @@ export function SiteHeader ({ nav, actions, brand, className, menuSeparators }: 
           links={nav.flatMap((entry) => entry.links ?? [{ label: entry.label, href: entry.href ?? '#' }])}
           actions={actions}
           separators={menuSeparators}
+          lens={menuLens}
         />
       </div>
     </header>

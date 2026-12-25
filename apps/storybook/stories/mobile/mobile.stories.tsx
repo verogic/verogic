@@ -48,9 +48,10 @@ export const Tabs: Story = { render: () => <div className='w-[390px]'><BottomNav
  * <BottomNav items={tabs} translucent className='fixed inset-x-0 bottom-0' />
  * ```
  *
+ * @param props - `lens` for the floating liquid glass pill.
  * @returns The phone with the feed and the bar.
  */
-function GlassTabs () {
+function GlassTabs ({ lens = false }: { lens?: boolean }) {
   return (
     <Phone>
       <div className='relative min-h-0 flex-1'>
@@ -62,7 +63,7 @@ function GlassTabs () {
             </div>
           ))}
         </div>
-        <BottomNav items={TABS} translucent className='absolute inset-x-0 bottom-0' />
+        <BottomNav items={TABS} translucent lens={lens} className='absolute inset-x-0 bottom-0' />
       </div>
     </Phone>
   )
@@ -83,6 +84,12 @@ export const TranslucentTabs: Story = { parameters: { layout: 'centered' }, rend
 
 /** The same glass tab bar in the dark scheme. */
 export const TranslucentTabsDark: Story = { parameters: { layout: 'centered' }, globals: { theme: 'dark' }, render: () => <GlassTabs /> }
+
+/** The liquid glass pill over the feed, in the light scheme. In Chromium its rim bends the cards like a lens. */
+export const LensTabs: Story = { parameters: { layout: 'centered' }, render: () => <GlassTabs lens /> }
+
+/** The liquid glass pill in the dark scheme. */
+export const LensTabsDark: Story = { parameters: { layout: 'centered' }, globals: { theme: 'dark' }, render: () => <GlassTabs lens /> }
 
 /** The recording card, in each state. */
 export const Recording: Story = {

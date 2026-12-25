@@ -29,6 +29,18 @@ describe('MobileMenu', () => {
     expect(screen.getByRole('navigation', { name: 'Main' })).toHaveClass('divide-y')
   })
 
+  it('floats the panel as liquid glass with lens, growing out of the corner in place of the circle reveal', async () => {
+    render(<MobileMenu links={links} lens />)
+    await userEvent.click(screen.getByRole('button', { name: 'Open menu' }))
+
+    const panel = screen.getByRole('navigation', { name: 'Main' }).parentElement
+
+    expect(panel).toHaveClass('glass-lens', 'rounded-[28px]', 'animate-lens-in')
+    expect(panel).not.toHaveClass('bg-popover')
+    expect(panel?.parentElement).not.toHaveClass('animate-menu-reveal')
+    expect(panel?.querySelector('filter')).toBeNull()
+  })
+
   it('reveals the panel from the toggle', async () => {
     render(<MobileMenu links={links} />)
     await userEvent.click(screen.getByRole('button', { name: 'Open menu' }))

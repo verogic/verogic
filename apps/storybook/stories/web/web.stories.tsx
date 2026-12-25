@@ -104,6 +104,29 @@ export const MobileMenu: Story = {
   ),
 }
 
+/**
+ * The mobile menu as liquid glass. The panel floats and grows out of the corner, the page shows through it blurred,
+ * and in Chromium its rim bends the page like a lens.
+ */
+export const MobileMenuLens: Story = {
+  parameters: { docs: { story: { inline: false, iframeHeight: 640 } } },
+  globals:    { viewport: { value: 'mobile2', isRotated: false } },
+  render:     () => (
+    <div className='text-base'>
+      <SiteHeader nav={NAV} actions={ACTIONS} menuLens />
+      <Hero
+        eyebrow='Human focused automations'
+        title='Automation people can read, check and trust.'
+        lead='verogic builds tools that turn messy work into clear records. Every product shows what it did and why.'
+        actions={<Button size='lg'>See the products</Button>}
+      />
+      <div className='grid gap-4 px-6 pb-12'>
+        {PRODUCT_LIST.map((product) => <ProductCard key={product} product={product} href={`/${product}`} />)}
+      </div>
+    </div>
+  ),
+}
+
 /** The hero of the institutional site. */
 export const HeroSection: Story = {
   render: () => (
