@@ -23,7 +23,7 @@ export interface BottomNavProps {
    */
   translucent?: boolean
   /**
-   * A floating pill of liquid glass, like the iOS tab bar: the background token at 16 % (`--glass-lens-opacity`),
+   * A floating pill of liquid glass, like the iOS tab bar: the background token at 12 % (`--glass-lens-opacity`),
    * blurred and saturated behind, with a light rim and a shadow. In Chromium the rim also bends what is behind it, like
    * a lens (an SVG displacement filter); other browsers show the same glass without the bend. The pill sits above the
    * home indicator safe area. With reduced transparency, or without backdrop-filter, it is solid. Fix it to the bottom

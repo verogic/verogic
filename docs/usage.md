@@ -163,14 +163,14 @@ The content must scroll under the bar:
 ### Liquid glass
 
 `BottomNav` takes `lens`, and `MobileMenu` takes `lens` (`SiteHeader` passes it as `menuLens`). The tab bar becomes a
-floating pill, and the menu a floating panel, of liquid glass like iOS: the background token at 16 %
-(`--glass-lens-opacity`), a 1 px blur with more colour and light behind, a bright rim that is strongest at the
+floating pill, and the menu a floating panel, of liquid glass like iOS: the background token at 12 %
+(`--glass-lens-opacity`), a 4 px blur with more colour behind, a thin rim that is strongest at the
 top-left and bottom-right edges, and a soft shadow (`--glass-lens-shadow`). In Chromium the rim also bends what is
 behind it, like a lens, and splits the colours a little there: an SVG displacement map made to the element's size, in
 `backdrop-filter`. Safari and Firefox show the same glass without the bend. With reduced transparency in the system,
 or without `backdrop-filter`, the glass is solid.
 
-At 16 % the labels can fall below WCAG AA over busy content. Raise `--glass-lens-opacity` (70 % keeps AA over
+At 12 % the labels can fall below WCAG AA over busy content. Raise `--glass-lens-opacity` (70 % keeps AA over
 mid-tone content). The lens menu grows out of its corner instead of the circle reveal, because a clip path on the
 panel or a parent would hide the page behind the glass. For another glass element, use `useLiquidGlass` and
 `LiquidGlassFilter`.
