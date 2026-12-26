@@ -138,7 +138,7 @@ export function MobileMenu ({ links, actions, label = 'Main', className, separat
               className={cn(
                 'pointer-events-auto absolute flex flex-col gap-1 overflow-y-auto overscroll-contain px-5 pt-14 pb-8 text-popover-foreground',
                 lens
-                  ? 'glass-lens end-2 top-2 max-h-[calc(100dvh-1rem)] w-[min(340px,calc(100vw-1rem))] origin-top-right animate-lens-in rounded-[28px] group-data-[state=closed]/menu:animate-lens-out motion-reduce:animate-fade-in motion-reduce:group-data-[state=closed]/menu:animate-fade-out'
+                  ? 'glass-lens [--glass-lens-opacity:60%] end-2 top-2 max-h-[calc(100dvh-1rem)] w-[min(340px,calc(100vw-1rem))] origin-top-right animate-lens-in rounded-[28px] group-data-[state=closed]/menu:animate-lens-out motion-reduce:animate-fade-in motion-reduce:group-data-[state=closed]/menu:animate-fade-out'
                   : 'inset-y-0 end-0 w-[min(340px,86vw)] border-s bg-popover shadow-[0_0_1px_rgb(20_18_26/0.4),-12px_16px_36px_rgb(20_18_26/0.4)] dark:shadow-[0_0_1px_rgb(255_255_255/0.45),-12px_16px_36px_rgb(0_0_0/0.7)]',
               )}
             >
