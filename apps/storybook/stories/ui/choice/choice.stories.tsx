@@ -3,7 +3,7 @@ import { Label } from '@verogic/react'
 import { Checkbox } from '@verogic/react'
 import { RadioGroup, RadioGroupItem } from '@verogic/react'
 import { SegmentedControl, SegmentedControlItem, Slider } from '@verogic/react'
-import { Switch } from '@verogic/react'
+import { ColorSwatchPicker, HueSlider, List, Switch, SwitchRow } from '@verogic/react'
 import { ToggleGroup, ToggleGroupItem } from '@verogic/react'
 
 const meta = {
@@ -86,6 +86,31 @@ export const Segmented: Story = {
         <SegmentedControlItem value='gain'>Gains spoons</SegmentedControlItem>
         <SegmentedControlItem value='use'>Uses spoons</SegmentedControlItem>
       </SegmentedControl>
+    </div>
+  ),
+}
+
+/** Settings with a switch and an explanation each, in a list: a click on the label flips the switch. */
+export const SwitchRows: Story = {
+  render: () => (
+    <List dividers className='max-w-lg'>
+      <li><SwitchRow label='Energy' description='How much the home made and used each day.' defaultChecked /></li>
+      <li><SwitchRow label='TV use' description='Which app was on, and for how long. It shows what other people in the home do, so it is off until you turn it on.' /></li>
+      <li><SwitchRow label='Presence' description='Not available until a device reports it.' disabled /></li>
+    </List>
+  ),
+}
+
+/** Preset colours as a radio group, and a slider over the colour wheel for any colour. */
+export const Colours: Story = {
+  render: () => (
+    <div className='flex max-w-sm flex-col gap-6'>
+      <ColorSwatchPicker
+        aria-label='Colour'
+        defaultValue='#ffd27a'
+        colors={[{ value: '#ffd27a', label: 'Warm white' }, { value: '#ffffff', label: 'White' }, { value: '#cfe4ff', label: 'Cool white' }, { value: '#ff6b6b', label: 'Red' }, { value: '#5ad17a', label: 'Green' }, { value: '#6ba8ff', label: 'Blue' }]}
+      />
+      <HueSlider defaultValue={210} showValue aria-label='Hue' />
     </div>
   ),
 }

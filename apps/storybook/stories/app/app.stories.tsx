@@ -3,7 +3,7 @@ import { Bell, Calendar, CircleHelp, CreditCard, Download, FileText, LayoutGrid,
 import { useState } from 'react'
 import { type RunStatus, StatusBadge } from '@verogic/react'
 import { Breadcrumb, BreadcrumbItem, BreadcrumbLink, BreadcrumbList, BreadcrumbPage, BreadcrumbSeparator, Button, DropdownMenuItem, Field, Input, Pagination, Progress, Select, SelectContent, SelectItem, SelectTrigger, SelectValue, Switch, Tabs, TabsList, TabsTrigger, Label, ToggleGroup, ToggleGroupItem } from '@verogic/react'
-import { AppShell, AppShellBody, AppShellHeader, Badge, SplitView, type AppNavItem } from '@verogic/react'
+import { AppShell, AppShellBody, AppShellHeader, Badge, CardGrid, SplitView, type AppNavItem } from '@verogic/react'
 import { FilterBar, FilterChip } from '@verogic/react'
 import { FormSection } from '@verogic/react'
 import { PageHeader } from '@verogic/react'
@@ -104,6 +104,17 @@ function RunsTable () {
 
 /** Stat cards with brand sparklines. */
 export const Stats: Story = { render: () => STATS }
+
+/** Stat cards that are links: each one opens the page of its number. They sit in a CardGrid. */
+export const LinkedStats: Story = {
+  render: () => (
+    <CardGrid>
+      <StatCard label='Solar power' value='1.8 kW' series={[0.2, 0.6, 1.1, 1.6, 1.8]} href='#solar' />
+      <StatCard label='Devices' value='14' delta='1 offline' tone='negative' href='#devices' />
+      <StatCard label='Engine' value='Running' href='#settings' />
+    </CardGrid>
+  ),
+}
 
 /** The page header, with actions and section tabs. */
 export const Header: Story = {

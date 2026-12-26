@@ -214,6 +214,17 @@ const SETUP_STEPS = [
   { title: 'Privacy' },
 ]
 
+/** A step that runs by itself is busy, and a step that failed says so: for a setup that downloads and installs something. */
+export const StepperStatus: Story = {
+  render: () => (
+    <div className='flex flex-col gap-8'>
+      <Stepper orientation='vertical' current={1} steps={[{ title: 'Download', description: '1.1 GB' }, { title: 'Check the files', description: '212 of 480 files', status: 'busy' }, { title: 'Start the engine' }]} />
+      <Stepper orientation='vertical' current={1} steps={[{ title: 'Download', description: '1.1 GB' }, { title: 'Check the files', description: 'A file does not match its hash.', status: 'error' }, { title: 'Start the engine' }]} />
+      <Stepper current={0} steps={[{ title: 'Connect', status: 'busy' }, { title: 'Sign in' }, { title: 'Done' }]} />
+    </div>
+  ),
+}
+
 /** A stepper shows the progress of a setup flow. Pick a done step to go back to it. */
 export const Steppers: Story = {
   render: function Render () {

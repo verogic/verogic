@@ -4,6 +4,7 @@ import type { Product } from '../tokens'
 import daygic from './logos/daygic.svg'
 import ennegic from './logos/ennegic.svg'
 import heagic from './logos/heagic.svg'
+import homgic from './logos/homgic.svg'
 import ingic from './logos/ingic.svg'
 import loomgicDark from './logos/loomgic-dark.svg'
 import loomgic from './logos/loomgic.svg'
@@ -23,6 +24,7 @@ const LOGOS: Record<Product, { light: string, dark?: string }> = {
   ennegic: { light: ennegic },
   heagic:  { light: heagic },
   voigic:  { light: voigic },
+  homgic:  { light: homgic },
 }
 
 /** Props of {@link ProductLogo}. */

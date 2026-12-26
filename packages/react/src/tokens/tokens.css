@@ -9,7 +9,7 @@
  *
  * Switches, all on any element (usually <html>):
  *   .dark                         dark theme
- *   data-product="pargic"         the product's accent (verogic, pargic, daygic, ingic, loregic, loomgic, ennegic, heagic, voigic)
+ *   data-product="pargic"         the product's accent (verogic, pargic, daygic, ingic, loregic, loomgic, ennegic, heagic, voigic, homgic)
  *   data-hue="pink"               any family hue; wins over data-product on the same element
  *   .d-web .d-app .d-desk .d-mob  control density for the surface
  *   --text-scale: 1.2             scales all text and control sizes (rem); followDynamicType() sets it from iOS Text Size
@@ -396,6 +396,7 @@
   --animate-accordion-down: accordion-down 240ms var(--ease-emphasised) both;
   --animate-accordion-up: accordion-up 200ms var(--ease-emphasised) both;
   --animate-sidebar-label-in: sidebar-label-in 220ms ease-out 140ms both;
+  --animate-flow-dash: flow-dash 900ms linear infinite;
   --animate-sheet-in-start: sheet-in-start 320ms var(--ease-emphasised) both;
   --animate-sheet-out-start: sheet-out-start 240ms ease-in both;
   --animate-sheet-in-end: sheet-in-end 320ms var(--ease-emphasised) both;
@@ -505,6 +506,13 @@
     to {
       height: 0;
       opacity: 0;
+    }
+  }
+
+  /* The dashes of a flow line move from its start to its end (EnergyFlow). The dash pattern is 16 px long. */
+  @keyframes flow-dash {
+    to {
+      stroke-dashoffset: -16;
     }
   }
 
@@ -825,6 +833,16 @@
   --hue-on-500: var(--color-on-pink-500);
   --hue-700: var(--color-pink-700);
   --hue-950: var(--color-pink-950);
+}
+[data-product="homgic"] {
+  --hue-100: var(--color-cyan-100);
+  --hue-300: var(--color-cyan-300);
+  --hue-400: var(--color-cyan-400);
+  --hue-500: var(--color-cyan-500);
+  --hue-on-400: var(--color-on-cyan-400);
+  --hue-on-500: var(--color-on-cyan-500);
+  --hue-700: var(--color-cyan-700);
+  --hue-950: var(--color-cyan-950);
 }
 
 [data-hue="red"] {

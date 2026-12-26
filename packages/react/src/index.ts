@@ -13,7 +13,11 @@ export * from './mobile'
 export * from './web'
 
 // Shared patterns
+export * from './camera'
+export * from './chart'
+export * from './device'
 export * from './product'
+export * from './rule'
 export * from './status'
 
 // Building blocks

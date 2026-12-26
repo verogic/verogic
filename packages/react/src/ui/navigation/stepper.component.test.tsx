@@ -38,4 +38,18 @@ describe('Stepper', () => {
     expect(screen.getByRole('list')).toHaveAttribute('data-orientation', 'vertical')
     expect(screen.getAllByRole('listitem').every((item) => item.dataset.state === 'done')).toBe(true)
   })
+
+  it('says that the current step is busy or failed, and ignores the status of other steps', () => {
+    const install = [{ title: 'Download', status: 'error' as const }, { title: 'Check', status: 'busy' as const }, { title: 'Start', status: 'error' as const }]
+    const { rerender } = render(<Stepper steps={install} current={1} />)
+    const items = screen.getAllByRole('listitem')
+
+    expect(items.map((item) => item.dataset.status)).toEqual([undefined, 'busy', undefined])
+    expect(items[1]).toHaveTextContent('Check, in progress')
+
+    rerender(<Stepper steps={install} current={0} />)
+
+    expect(screen.getAllByRole('listitem')[0]).toHaveAttribute('data-status', 'error')
+    expect(screen.getAllByRole('listitem')[0]).toHaveTextContent('Download, failed')
+  })
 })

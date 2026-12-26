@@ -1,14 +1,23 @@
+import { Slot } from 'radix-ui'
 import type { ComponentProps } from 'react'
 import { cn } from '../../class-names'
+
+/** Props of {@link Card}. */
+export interface CardProps extends ComponentProps<'div'> {
+  /** Renders the child element, such as a link, with the card styles, so the whole card is that element. */
+  asChild?: boolean
+}
 
 /**
  * The shadcn/ui Card: card colours, a border, 14 px radius and the lowest elevation.
  *
- * @param props - Any `div` props.
+ * @param props - `asChild` and any `div` props.
  * @returns The card.
  */
-export function Card ({ className, ...props }: ComponentProps<'div'>) {
-  return <div data-slot='card' className={cn('flex flex-col overflow-hidden rounded-xl border bg-card text-card-foreground shadow-xs', className)} {...props} />
+export function Card ({ className, asChild = false, ...props }: CardProps) {
+  const Component = asChild ? Slot.Root : 'div'
+
+  return <Component data-slot='card' className={cn('flex flex-col overflow-hidden rounded-xl border bg-card text-card-foreground shadow-xs', className)} {...props} />
 }
 
 /**
