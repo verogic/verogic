@@ -41,7 +41,7 @@ const ACTIONS = (
   </>
 )
 
-const PRODUCT_LIST: Product[] = ['pargic', 'daygic', 'ingic', 'loregic', 'loomgic', 'ennegic', 'heagic', 'voigic']
+const PRODUCT_LIST: Product[] = ['pargic', 'daygic', 'ingic', 'loregic', 'loomgic', 'ennegic', 'heagic', 'voigic', 'homgic']
 
 const FEATURES = [
   { icon: <FileText />, title: 'Recipes you can read', body: 'Every automation is a plain JSON recipe. You can review it, diff it and keep it in git.' },

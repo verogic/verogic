@@ -25,4 +25,5 @@ export const PRODUCT_CATALOGUE: Readonly<Record<Product, ProductEntry>> = {
   ennegic: { name: 'ennegic', tagline: 'Logs your energy through the day, with the context daygic keeps.', stage: 'Concept', logoColor: '#20b6a4', logoAccents: ['#058393'] },
   heagic:  { name: 'heagic', tagline: 'A journal for your days, with the context daygic keeps.', stage: 'Concept', logoColor: '#3aabdc', logoAccents: ['#017db2'] },
   voigic:  { name: 'voigic', tagline: 'Designs an original voice and narrates your scripts with it, on your computer.', stage: 'Early', logoColor: '#dd3c92' },
+  homgic:  { name: 'homgic', tagline: 'One app for the devices of your home: solar, car charger, cameras, TVs and speakers.', stage: 'Early', logoColor: '#22b1c3' },
 }
