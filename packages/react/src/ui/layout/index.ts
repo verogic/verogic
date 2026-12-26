@@ -1,5 +1,6 @@
 export { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from './accordion.component'
 export { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from './card.component'
+export type { CardProps } from './card.component'
 export { Collapsible, CollapsibleContent, CollapsibleTrigger } from './collapsible.component'
 export { Container } from './container.component'
 export type { ContainerProps, ContainerSize } from './container.component'

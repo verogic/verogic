@@ -396,6 +396,7 @@
   --animate-accordion-down: accordion-down 240ms var(--ease-emphasised) both;
   --animate-accordion-up: accordion-up 200ms var(--ease-emphasised) both;
   --animate-sidebar-label-in: sidebar-label-in 220ms ease-out 140ms both;
+  --animate-flow-dash: flow-dash 900ms linear infinite;
   --animate-sheet-in-start: sheet-in-start 320ms var(--ease-emphasised) both;
   --animate-sheet-out-start: sheet-out-start 240ms ease-in both;
   --animate-sheet-in-end: sheet-in-end 320ms var(--ease-emphasised) both;
@@ -505,6 +506,13 @@
     to {
       height: 0;
       opacity: 0;
+    }
+  }
+
+  /* The dashes of a flow line move from its start to its end (EnergyFlow). The dash pattern is 16 px long. */
+  @keyframes flow-dash {
+    to {
+      stroke-dashoffset: -16;
     }
   }
 

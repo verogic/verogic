@@ -11,11 +11,15 @@ export interface SliderMark {
 /** Props of {@link Slider}. */
 export interface SliderProps extends ComponentProps<typeof SliderPrimitive.Root> {
   /** Ticks on the track, such as the steps of a scale. A mark with a label shows the label beside the track. */
-  marks?:       readonly (number | SliderMark)[]
+  marks?:          readonly (number | SliderMark)[]
   /** Shows the value above each thumb. */
-  showValue?:   boolean
+  showValue?:      boolean
   /** Turns a value into text, for the value label and for assistive technology. Default `String`. */
-  formatValue?: (value: number) => string
+  formatValue?:    (value: number) => string
+  /** Classes for the track, such as a gradient for a scale of colours. */
+  trackClassName?: string
+  /** Hides the fill from the start to the thumb, for a scale where only the position has a meaning, such as a hue. */
+  hideRange?:      boolean
 }
 
 /** Half the thumb size: Radix keeps the thumb inside the track, so the ends of the scale sit this far in. */
@@ -27,10 +31,10 @@ const THUMB_INSET = '0.5rem'
  * 32 px band around it, glides the thumb and the fill to that point; a drag follows the pointer at once. Give it an `aria-label` or label it with a
  * {@link Label}. `orientation='vertical'` stands it up; give its container a height.
  *
- * @param props - `marks`, `showValue`, `formatValue` and any Radix Slider props.
+ * @param props - `marks`, `showValue`, `formatValue`, `trackClassName`, `hideRange` and any Radix Slider props.
  * @returns The slider.
  */
-export function Slider ({ className, value, defaultValue, min = 0, max = 100, marks, showValue = false, formatValue = String, onValueChange, onPointerDown, onPointerMove, onPointerUp, ...props }: SliderProps) {
+export function Slider ({ className, value, defaultValue, min = 0, max = 100, marks, showValue = false, formatValue = String, trackClassName, hideRange = false, onValueChange, onPointerDown, onPointerMove, onPointerUp, ...props }: SliderProps) {
   const [dragging, setDragging] = useState(false)
   const [own, setOwn] = useState(defaultValue ?? [min])
   const values = value ?? own
@@ -65,10 +69,11 @@ export function Slider ({ className, value, defaultValue, min = 0, max = 100, ma
       )}
       {...props}
     >
-      <SliderPrimitive.Track className='relative grow overflow-hidden rounded-full bg-muted data-[orientation=horizontal]:h-1.5 data-[orientation=vertical]:w-1.5'>
+      <SliderPrimitive.Track className={cn('relative grow overflow-hidden rounded-full bg-muted data-[orientation=horizontal]:h-1.5 data-[orientation=vertical]:w-1.5', trackClassName)}>
         <SliderPrimitive.Range
           className={cn(
             'absolute bg-primary data-[orientation=horizontal]:h-full data-[orientation=vertical]:w-full',
+            hideRange && 'hidden',
             'transition-[left,right,top,bottom] duration-200 ease-emphasised group-data-dragging/slider:transition-none motion-reduce:transition-none',
           )}
         />
