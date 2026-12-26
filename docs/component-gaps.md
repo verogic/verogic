@@ -8,8 +8,10 @@ Date of the comparison: 2026-12-06.
 
 ## Status
 
-The high and medium gaps below are now built, except charts and the time-and-date picker (a native `TimeInput`
-exists). Charts wait until a product needs them. The format helpers already existed in `@verogic/i18n`
+The high and medium gaps below are now built, except the time-and-date picker (a native `TimeInput` exists).
+homgic needed charts, so `TimeSeriesChart` (lines and areas over time) and `EnergyFlow` now exist; bar and pie
+charts wait until a product needs them. `Stack`, `CardGrid`, `FormRow`, `ColorSwatchPicker` and `HueSlider` also
+came with homgic: see [homgic-coverage.md](homgic-coverage.md). The format helpers already existed in `@verogic/i18n`
 (`FormatNumber`, `FormatDate`, `FormatRelativeTime`, `FormatList`), and `FormatBytes` is now there too. Every field
 control already shows the invalid style inside a `Field` with an error.
 

@@ -62,6 +62,16 @@ const CELLS: Record<EnergyFlowPosition, string> = {
   bottom: 'col-start-2 row-start-3',
 }
 
+/** Where the text of each node sits, so that no line crosses it: above the top node, beside the centre, below the others. */
+const BELOW = 'start-1/2 top-full mt-1 -translate-x-1/2 items-center text-center rtl:translate-x-1/2'
+const LABELS: Record<EnergyFlowPosition, string> = {
+  top:    'bottom-full start-1/2 mb-1 -translate-x-1/2 items-center text-center rtl:translate-x-1/2',
+  start:  BELOW,
+  center: 'bottom-full start-full items-start text-start',
+  end:    BELOW,
+  bottom: BELOW,
+}
+
 /**
  * A view of where the energy goes now: up to five nodes (for example solar at the top, the grid at the start, the
  * home in the centre, a battery at the end and a car at the bottom) and lines between them. The dashes of an
@@ -113,7 +123,7 @@ export function EnergyFlow ({ label, nodes, flows, className }: EnergyFlowProps)
             >
               {node.icon}
             </span>
-            <span className='absolute start-1/2 top-full mt-1 flex w-28 -translate-x-1/2 flex-col items-center text-center leading-tight rtl:translate-x-1/2'>
+            <span className={cn('absolute flex w-28 flex-col leading-tight', LABELS[node.position])}>
               {node.value !== undefined && <span className='text-sm font-semibold tabular-nums'>{node.value}</span>}
               <span className='text-xs text-muted-foreground'>{node.label}</span>
             </span>

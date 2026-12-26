@@ -77,8 +77,12 @@ the file and the rule disagree. `--primary-foreground`, `--sidebar-primary-foreg
 | Slice | Contents |
 |---|---|
 | `tokens` | `tokens.css`, `fonts.css`, `ThemeRoot`, `themeAttributes`, product and hue lists, `PRODUCT_HUES`, `FAMILY_PALETTE`, `HUE_FILL` |
-| `ui` | shadcn/ui primitives: button, badge, avatar, field (label, input, textarea, select), choice (checkbox, radio group, switch, slider, toggle group), navigation (tabs, breadcrumb, pagination, stepper, navigation menu, menubar), overlay (dialog, alert dialog, sheet, drawer, popover, tooltip), menu (dropdown menu, context menu, command), feedback (alert, toaster, progress, skeleton, spinner, empty state), layout (card, separator, scroll area, resizable, accordion, table, kbd) |
+| `ui` | shadcn/ui primitives: button, badge, avatar, field (label, input, textarea, select), choice (checkbox, radio group, switch, slider, toggle group), navigation (tabs, breadcrumb, pagination, stepper, navigation menu, menubar), overlay (dialog, alert dialog, sheet, drawer, popover, tooltip), menu (dropdown menu, context menu, command), feedback (alert, toaster, progress, skeleton, spinner, empty state), layout (card, separator, scroll area, resizable, accordion, table, kbd), grid (`CardGrid`, `FormRow`, `Stack`), `SwitchRow`, `ColorSwatchPicker`, `HueSlider`, `LogViewer`, `SchemaForm` |
 | `product` | `ProductLogo`, `ProductSwitcher`, `PRODUCT_CATALOGUE` |
+| `device` | `DeviceTile` (a device with its state and one quick control), `SetpointControl` (a target value with minus and plus, such as a thermostat), `MediaControls` (transport, progress and volume of a speaker or a TV) |
+| `chart` | `TimeSeriesChart` (lines over a day, a week or a month, drawn in SVG, with a cursor and a readout), `EnergyFlow` (where the energy goes now), and the scale algorithms `niceTicks` and `timeTicks` |
+| `rule` | `RuleCard`: an automation in words (when, if, then), with its switch and why it ran |
+| `camera` | `CameraTile`, `CameraGrid`, `FootageTimeline` (recorded spans, event marks and a scrubber) |
 | `status` | `StatusBadge` and the run statuses, with the same word and colour in every product |
 | `web` | `SiteHeader`, `Hero`, `ProductCard`, `FeatureGrid`, `HowItWorks`, `PricingTable`, `Faq`, `CtaBand`, `SiteFooter` |
 | `app` | `AppShell` (with the ⌘K palette), `PageHeader`, `StatCard`, `FilterBar`, `FilterChip`, `RecordsTable`, `FormSection` |

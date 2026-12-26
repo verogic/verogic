@@ -161,7 +161,7 @@ export function TimeSeriesChart ({ label, series, from, to, unit, yMin, yMax, he
             </g>
           ))}
           {timeTicks(start, end, Math.max(2, Math.floor(plotWidth / 90))).map((tick) => (
-            <text key={tick} x={x(tick)} y={height - 6} textAnchor='middle' fill='var(--muted-foreground)' className='tabular-nums'>{tickLabel(new Date(tick))}</text>
+            <text key={tick} x={x(tick)} y={height - 6} textAnchor={x(tick) > width - MARGIN.end - 24 ? 'end' : 'middle'} fill='var(--muted-foreground)' className='tabular-nums'>{tickLabel(new Date(tick))}</text>
           ))}
           {series.map((line, index) => {
             const pixels = line.points.map((point) => point.value === null ? null : { x: x(millis(point.time)), y: y(point.value) })
