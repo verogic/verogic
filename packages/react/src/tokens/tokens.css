@@ -1063,33 +1063,31 @@
 
 /*
  * Liquid glass for a floating pill (BottomNav lens), close to iOS Liquid Glass: the background token at
- * --glass-lens-opacity (16 %), a 1 px blur with more colour and light behind, a bright 1.5 px rim (::after) that is
- * strongest at the top-left and bottom-right edges, and a soft shadow. BottomNav adds the lens bend in Chromium as an inline
- * backdrop-filter. At 16 % labels can fall below WCAG AA over busy content: raise --glass-lens-opacity (70 % keeps AA
+ * --glass-lens-opacity (12 %), a 4 px blur with more colour behind, a thin 1 px rim (::after) that is strongest at
+ * the top-left and bottom-right edges, and a soft shadow. BottomNav adds the lens bend in Chromium as an inline
+ * backdrop-filter. At 12 % labels can fall below WCAG AA over busy content: raise --glass-lens-opacity (70 % keeps AA
  * over mid-tone content). With reduced transparency, or without backdrop-filter, the pill is solid.
  */
 @utility glass-lens {
-  background-color: color-mix(in srgb, var(--background) var(--glass-lens-opacity, 16%), transparent);
-  -webkit-backdrop-filter: blur(1px) saturate(200%) brightness(1.08);
-  backdrop-filter: blur(1px) saturate(200%) brightness(1.08);
+  background-color: color-mix(in srgb, var(--background) var(--glass-lens-opacity, 12%), transparent);
+  -webkit-backdrop-filter: blur(4px) saturate(180%);
+  backdrop-filter: blur(4px) saturate(180%);
 
   &::after {
     content: "";
     position: absolute;
     inset: 0;
     border-radius: inherit;
-    padding: 1.5px;
+    padding: 1px;
     pointer-events: none;
-    background: linear-gradient(135deg, rgb(255 255 255 / 0.95), rgb(255 255 255 / 0.15) 35%, rgb(255 255 255 / 0.05) 60%, rgb(255 255 255 / 0.7));
+    background: linear-gradient(135deg, rgb(255 255 255 / 0.6), rgb(255 255 255 / 0.1) 30%, transparent 50%, rgb(255 255 255 / 0.1) 70%, rgb(255 255 255 / 0.4));
     -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
     -webkit-mask-composite: xor;
     mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
   }
 
   box-shadow:
-    inset 1px 1px 0 rgb(255 255 255 / 0.6),
-    inset -1px -1px 0 rgb(255 255 255 / 0.3),
-    inset 0 0 12px rgb(255 255 255 / 0.12),
+    inset 0 1px 1px rgb(255 255 255 / 0.25),
     0 0 0 0.5px rgb(0 0 0 / 0.08),
     0 8px 28px rgb(0 0 0 / var(--glass-lens-shadow, 0.18));
 
