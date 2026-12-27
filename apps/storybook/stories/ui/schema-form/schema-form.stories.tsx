@@ -56,3 +56,22 @@ export const MultiStep: Story = {
     )
   },
 }
+
+/** A picture that stands for a code to scan. */
+const CODE = `data:image/svg+xml,${encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 5 5"><path d="M0 0h2v2H0zM3 0h2v2H3zM0 3h2v2H0zM3 3h1v1H3zM4 4h1v1H4z"/></svg>')}`
+
+/** The kinds for a set-up with more than plain values: long and open lists, a time, a file, a picture and groups. */
+const DETAILS: SchemaField[] = [
+  { name: 'code', label: 'Scan this code', kind: 'picture', hint: 'Open the app of the maker and scan the code.', src: CODE },
+  { name: 'rooms', label: 'Rooms', kind: 'multiselect', options: ['Hall', 'Kitchen', 'Attic'].map((label) => ({ value: label.toLowerCase(), label })), defaultValue: ['hall'] },
+  { name: 'port', label: 'Serial port', kind: 'select', allowCustom: true, placeholder: 'Choose or type a port', options: [{ value: 'COM3', label: 'COM3 (USB meter)' }], required: true },
+  { name: 'start', label: 'Start', kind: 'time', defaultValue: '08:30' },
+  { name: 'key', label: 'Key file', kind: 'file', accept: '.pem,.crt' },
+  {
+    name: 'place', label: 'Place', kind: 'group', inline: true, fields: [{ name: 'latitude', label: 'Latitude', kind: 'number', step: 0.1, required: true }, { name: 'longitude', label: 'Longitude', kind: 'number', step: 0.1, required: true }],
+  },
+  { name: 'more', label: 'Advanced settings', kind: 'group', required: true, collapsed: true, fields: [{ name: 'timeout', label: 'Timeout', kind: 'number', defaultValue: 30 }] },
+]
+
+/** The kinds with more than plain values. */
+export const Details: Story = { args: { fields: DETAILS, onSubmit: () => {}, className: 'max-w-md' } }
