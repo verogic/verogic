@@ -81,4 +81,79 @@ describe('SchemaForm', () => {
 
     expect(screen.getByRole('combobox', { name: 'Mode' })).toHaveTextContent('TCP')
   })
+
+  it('takes several choices, text that is not in the list, a time and a file', async () => {
+    const onSubmit = jest.fn()
+    const file = new File(['key'], 'key.pem')
+    render(
+      <SchemaForm
+        fields={[
+          { name: 'rooms', label: 'Rooms', kind: 'multiselect', options: [{ value: 'hall', label: 'Hall' }, { value: 'attic', label: 'Attic' }] },
+          { name: 'port', label: 'Port', kind: 'select', allowCustom: true, options: [{ value: 'COM1', label: 'COM1' }] },
+          { name: 'start', label: 'Start', kind: 'time' },
+          { name: 'key', label: 'Key file', kind: 'file', accept: '.pem' },
+          { name: 'code', label: 'Scan this code', kind: 'picture', src: 'data:image/svg+xml,x' },
+        ]}
+        onSubmit={onSubmit}
+      />,
+    )
+    await userEvent.type(screen.getByRole('combobox', { name: 'Rooms' }), 'att{Enter}')
+    await userEvent.type(screen.getByRole('combobox', { name: 'Port' }), 'COM7{Enter}')
+    await userEvent.type(screen.getByLabelText('Start'), '08:30')
+    await userEvent.upload(screen.getByLabelText('Key file'), file)
+    await userEvent.click(screen.getByRole('button', { name: 'Continue' }))
+
+    expect(screen.getByRole('img', { name: 'Scan this code' })).toBeInTheDocument()
+    expect(onSubmit).toHaveBeenCalledWith({ rooms: ['attic'], port: 'COM7', start: '08:30', key: file })
+  })
+
+  it('gives a long list a search box', () => {
+    const options = Array.from({ length: 13 }, (_, index) => ({ value: String(index), label: `Country ${index}` }))
+    render(<SchemaForm fields={[{ name: 'country', label: 'Country', kind: 'select', options, defaultValue: '3' }]} onSubmit={() => {}} />)
+
+    expect(screen.getByRole('combobox', { name: 'Country' })).toHaveValue('Country 3')
+  })
+
+  describe('a group', () => {
+    const place: SchemaField = {
+      name: 'place', label: 'Place', kind: 'group', inline: true, fields: [{ name: 'latitude', label: 'Latitude', kind: 'number', required: true }, { name: 'longitude', label: 'Longitude', kind: 'number', required: true }],
+    }
+
+    it('gives its values under its own name', async () => {
+      const onSubmit = jest.fn()
+      render(<SchemaForm fields={[{ ...place, defaultValue: { latitude: 1 } }]} onSubmit={onSubmit} />)
+      await userEvent.click(screen.getByRole('button', { name: 'Continue' }))
+
+      expect(onSubmit).not.toHaveBeenCalled()
+      expect(screen.getByRole('spinbutton', { name: /Longitude/ })).toBeInvalid()
+
+      await userEvent.type(screen.getByRole('spinbutton', { name: /Longitude/ }), '2')
+      await userEvent.click(screen.getByRole('button', { name: 'Continue' }))
+
+      expect(onSubmit).toHaveBeenCalledWith({ place: { latitude: 1, longitude: 2 } })
+    })
+
+    it('is null when it is optional and empty', async () => {
+      const onSubmit = jest.fn()
+      render(<SchemaForm fields={[place]} onSubmit={onSubmit} />)
+      await userEvent.click(screen.getByRole('button', { name: 'Continue' }))
+
+      expect(onSubmit).toHaveBeenCalledWith({ place: null })
+    })
+
+    it('stays folded until the person opens it or one of its fields has an error', async () => {
+      const advanced: SchemaField = { name: 'more', label: 'Advanced', kind: 'group', required: true, collapsed: true, fields: [{ name: 'port', label: 'Port', kind: 'number' }] }
+      const { rerender } = render(<SchemaForm fields={[advanced]} onSubmit={() => {}} />)
+
+      expect(screen.queryByRole('spinbutton')).not.toBeInTheDocument()
+
+      rerender(<SchemaForm fields={[advanced]} errors={{ 'more.port': 'The port is closed.' }} onSubmit={() => {}} />)
+
+      expect(await screen.findByRole('spinbutton', { name: 'Port' })).toBeInvalid()
+
+      await userEvent.click(screen.getByRole('button', { name: 'Advanced' }))
+
+      expect(screen.queryByRole('spinbutton')).not.toBeInTheDocument()
+    })
+  })
 })
