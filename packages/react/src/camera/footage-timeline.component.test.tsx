@@ -58,7 +58,8 @@ describe('FootageTimeline', () => {
     const onPositionCommit = jest.fn()
     render(<FootageTimeline {...base} position={at(8)} onPositionChange={onPositionChange} onPositionCommit={onPositionCommit} />)
     const slider = screen.getByRole('slider')
-    slider.getBoundingClientRect = () => ({ left: 100, width: 400, top: 0, height: 32, right: 500, bottom: 32, x: 100, y: 0, toJSON: () => ({}) })
+    // The track measures itself, and the slider fills it.
+    slider.parentElement!.getBoundingClientRect = () => ({ left: 100, width: 400, top: 0, height: 32, right: 500, bottom: 32, x: 100, y: 0, toJSON: () => ({}) })
     // jsdom's pointer events carry no position, so a mouse event with the pointer event's name stands in.
     const pointer = (type: string, clientX: number): boolean => fireEvent(slider, new MouseEvent(type, { bubbles: true, clientX }))
     pointer('pointermove', 300)
@@ -81,5 +82,38 @@ describe('FootageTimeline', () => {
     rerender(<FootageTimeline {...base} position={at(8)} tickCount={2} formatTime={(time) => `h${String(time.getHours())}`} onPositionChange={() => {}} />)
 
     expect(container.querySelector('[data-slot=footage-timeline]')!.lastElementChild).toHaveTextContent('h8h10')
+  })
+
+  it('puts the motion and the sound in lanes of their own, and explains the colours', () => {
+    const moments = [{ start: at(8, 30), end: at(9), kind: 'motion' as const }, { start: at(9), end: at(9, 30), kind: 'sound' as const }, { start: at(11), end: at(12), kind: 'sound' as const }]
+    const { container } = render(<FootageTimeline {...base} moments={moments} legend={{ motion: 'Movement', sound: 'Sound' }} position={at(8)} onPositionChange={() => {}} />)
+    const marks = container.querySelectorAll('[data-slot=footage-moment]')
+
+    expect([...marks].map((mark) => (mark as HTMLElement).dataset.kind)).toEqual(['motion', 'sound'])
+    expect(marks[0]).toHaveStyle({ left: '25%', width: '25%' })
+    expect(screen.getAllByRole('listitem').map((item) => item.textContent)).toEqual(['Movement', 'Sound'])
+  })
+
+  it('moves the ends of a selection with the keys and with a drag, and keeps them apart', async () => {
+    const onSelectionChange = jest.fn()
+    const onSelectionCommit = jest.fn()
+    const onPositionChange = jest.fn()
+    render(<FootageTimeline {...base} selection={{ start: at(9), end: at(9, 0, 2) }} onSelectionChange={onSelectionChange} onSelectionCommit={onSelectionCommit} position={at(8)} onPositionChange={onPositionChange} />)
+    const first = screen.getByRole('slider', { name: 'Start of the clip' })
+    const last = screen.getByRole('slider', { name: 'End of the clip' })
+
+    expect(last).toHaveAttribute('aria-valuetext', '09:00:02')
+
+    first.focus()
+    await userEvent.keyboard('{ArrowLeft}{PageUp}')
+
+    expect(onSelectionChange.mock.calls.map(([range]) => range)).toEqual([{ start: at(8, 59, 59), end: at(9, 0, 2) }, { start: at(9, 0, 1), end: at(9, 0, 2) }])
+
+    last.parentElement!.getBoundingClientRect = () => ({ left: 100, width: 400, top: 0, height: 56, right: 500, bottom: 56, x: 100, y: 0, toJSON: () => ({}) })
+    for (const type of ['pointerdown', 'pointermove', 'pointerup']) fireEvent(last, new MouseEvent(type, { bubbles: true, clientX: 400 }))
+
+    expect(onSelectionChange).toHaveBeenLastCalledWith({ start: at(9), end: at(9, 30) })
+    expect(onSelectionCommit).toHaveBeenCalledTimes(1)
+    expect(onPositionChange).not.toHaveBeenCalled()
   })
 })

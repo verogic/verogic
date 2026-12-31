@@ -85,6 +85,38 @@ export const Footage: Story = {
   },
 }
 
+/** The timeline with the motion and the sound in their own colours, and a clip that the person selects with two handles. */
+export const TimelineWithMoments: Story = {
+  render: function TimelineWithMomentsStory () {
+    const [position, setPosition] = useState(new Date(2026, 11, 26, 12, 40))
+    const [clip, setClip] = useState({ start: new Date(2026, 11, 26, 12, 35), end: new Date(2026, 11, 26, 13, 5) })
+    const time = (hour: number, minute: number): Date => new Date(2026, 11, 26, hour, minute)
+
+    return (
+      <Stack className='max-w-3xl'>
+        <FootageTimeline
+          from={time(8, 10)}
+          to={time(16, 10)}
+          spans={[{ start: time(8, 10), end: time(11, 0) }, { start: time(11, 0), end: time(11, 40), protected: true }, { start: time(11, 50), end: time(16, 10) }]}
+          moments={[
+            { start: time(8, 40), end: time(8, 52), kind: 'motion' },
+            { start: time(8, 44), end: time(8, 48), kind: 'sound' },
+            { start: time(11, 10), end: time(11, 25), kind: 'motion' },
+            { start: time(12, 38), end: time(13, 0), kind: 'motion' },
+            { start: time(12, 50), end: time(13, 20), kind: 'sound' },
+            { start: time(15, 2), end: time(15, 3), kind: 'sound' },
+          ]}
+          legend={{ footage: 'Footage', motion: 'Movement', sound: 'Sound', protected: 'Protected' }}
+          position={position}
+          onPositionChange={setPosition}
+          selection={clip}
+          onSelectionChange={setClip}
+        />
+      </Stack>
+    )
+  },
+}
+
 /** The clips of a camera, as a List, with the protect and export actions of each clip. */
 export const Clips: Story = {
   render: () => (

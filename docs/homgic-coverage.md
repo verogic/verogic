@@ -64,7 +64,7 @@ covers each part. The audit read ADR 0065 and the app's window code (`apps/homgi
 | Automations | "Why it ran" | `RuleCard lastRun` (`null` says that it did not run yet) | new |
 | Cameras | Live view tile | `CameraTile` (states `live`, `recording`, `loading`, `offline`); the app gives the `video` element | new |
 | Cameras | Camera grid | `CameraGrid` | new |
-| Cameras | Footage timeline with a scrubber and event marks | `FootageTimeline` (`spans`, `events`, `position`) | new |
+| Cameras | Footage timeline with a scrubber, event marks, motion and sound, and a clip range | `FootageTimeline` (`spans`, `events`, `moments`, `position`, `selection`) | new |
 | Cameras | Clip list | `List` and `ListItem` | |
 | Cameras | Protect and export actions | `Button`, `DropdownMenu`, `AlertDialog` to confirm; a protected span has its own colour on `FootageTimeline` | |
 | History | Date range | `DateRangePicker` with presets | |

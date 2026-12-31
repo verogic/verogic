@@ -89,7 +89,7 @@ the file and the rule disagree. `--primary-foreground`, `--sidebar-primary-foreg
 | `device` | `DeviceTile` (a device with its state and one quick control), `SetpointControl` (a target value with minus and plus, such as a thermostat), `MediaControls` (transport, progress and volume of a speaker or a TV) |
 | `chart` | `TimeSeriesChart` (lines over a day, a week or a month, drawn in SVG, with a cursor and a readout), `EnergyFlow` (where the energy goes now), and the scale algorithms `niceTicks` and `timeTicks` |
 | `rule` | `RuleCard`: an automation in words (when, if, then), with its switch and why it ran |
-| `camera` | `CameraTile`, `CameraGrid`, `FootageTimeline` (recorded spans, event marks and a scrubber) |
+| `camera` | `CameraTile`, `CameraGrid`, `FootageTimeline` (recorded spans, motion and sound in their own colours, event marks, a scrubber and a clip range) |
 | `status` | `StatusBadge` and the run statuses, with the same word and colour in every product |
 | `web` | `SiteHeader`, `Hero`, `ProductCard`, `FeatureGrid`, `HowItWorks`, `PricingTable`, `Faq`, `CtaBand`, `SiteFooter` |
 | `app` | `AppShell` (with the ⌘K palette, a status bar, and the `AppShellHeader` and `AppShellBody` parts that pin a page header), `SplitView` (a list and a detail that scroll apart under the pinned header), `PageHeader`, `StatCard` (a link with `href`), `FilterBar`, `FilterChip`, `RecordsTable` (sortable headings, a pinned heading row and virtual rows), `FormSection` |
